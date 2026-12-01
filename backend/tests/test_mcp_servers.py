@@ -167,8 +167,8 @@ def test_prefixes_and_counts(stub):
         device_mcp: [t.name for t in device_mcp.build_tools()],
         app_mcp: [t.name for t in app_mcp.build_tools()],
     }
-    assert len(names[flight_mcp]) == 38 and {"relay_sticks_for", "relay_refly"} <= set(names[flight_mcp])
-    assert len(flight_mcp.STICKS_TOOL_NAMES) == 29 and TWIN_TOOLS <= flight_mcp.STICKS_TOOL_NAMES
+    assert len(names[flight_mcp]) == 39 and {"relay_sticks_for", "relay_refly"} <= set(names[flight_mcp])
+    assert len(flight_mcp.STICKS_TOOL_NAMES) == 30 and TWIN_TOOLS <= flight_mcp.STICKS_TOOL_NAMES
     assert all(n.startswith("relay_") for n in names[flight_mcp])
     assert all(n.startswith("device_") for n in names[device_mcp])
     # WP-4b: the program tools keep the names of the 06 §6 table
@@ -675,6 +675,7 @@ TWIN_CASES = [
         {"from_vehicle": "real-1", "profile": "tp-1"},
     ),
     ("relay_twin_status", {"vehicle": "sim-2"}, "GET", "/sims/sim-2/twin", None),
+    ("relay_frames", {"id": "mark4"}, "GET", "/library/frames/mark4", None),
     (
         "relay_sim_frame",
         {"vehicle": "sim-2", "preset": "large-450", "mass_kg": 1.2},

@@ -1132,6 +1132,18 @@ class RelayClient:
     def remove_sims(self, ids: list[str] | None = None) -> list[str]:
         return self._app("DELETE", "/sims", query={"id": ids} if ids else None)["removed"]
 
+    def library_frames(self, **filters: Any) -> dict:
+        """The airframe library (15 §3): ``{count, frames, source, notes}``. Filters: ``q`` (name, tag, designer),
+        ``layout`` (true-x | wide-x | deadcat | x8 | hex | rocket), ``prop_min`` / ``prop_max`` (inches),
+        ``stack`` / ``motor`` (mounting pattern, mm), ``open_only``. Each frame carries ``sim_frame``, a body
+        for the ``frame`` of a new simulator (or pass ``{"library": id}``)."""
+        return self._get("/library/frames", **{k: v for k, v in filters.items() if v is not None})
+
+    def library_frame(self, frame_id: str) -> dict:
+        """One frame of the library in full: parts with sizes, motor positions (forward, left, up; mm),
+        measured values, designer and where the files are published."""
+        return self._get(f"/library/frames/{_q(frame_id)}")
+
     def set_frame(
         self,
         sim_id: str,
@@ -1141,11 +1153,14 @@ class RelayClient:
         prop_in: float | None = None,
         cells: int | None = None,
         capacity_mah: float | None = None,
+        library: str | None = None,
     ) -> dict:
         """A new frame for a disarmed simulator on the ground (11 §8.1), a fast simulator or a firmware twin:
         ``preset`` micro-120 | small-250 | large-450 and any of its values; omitted values keep the current
-        frame's. Returns ``{id, engine, frame}``; ``armed`` while armed or airborne."""
+        frame's. ``library``: a frame of the airframe library (``library_frames``), its wheelbase and propeller
+        with a typical build. Returns ``{id, engine, frame}``; ``armed`` while armed or airborne."""
         body = _drop_none(
+            library=library,
             preset=preset,
             mass_kg=mass_kg,
             wheelbase_m=wheelbase_m,

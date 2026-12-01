@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hmac
 from dataclasses import dataclass
+from typing import Any
 
 from fastapi import Request
 
@@ -93,3 +94,16 @@ def actor(
         return Actor.operator(input, pad)
     assert who.session is not None
     return Actor.session(who.session.session_id, who.session.name)
+
+
+def library_frame(body: Any) -> dict[str, Any] | None:
+    """A FrameBody as the frame spec the fleet takes: ``library`` (15 §3) replaced by that frame's values."""
+    if body is None:
+        return None
+    from .. import framelib
+
+    spec = body if isinstance(body, dict) else body.model_dump(exclude_none=True)
+    try:
+        return framelib.expand({k: v for k, v in spec.items() if v is not None})
+    except KeyError as exc:
+        raise err("invalid_request", reason=f"the airframe library has no frame {exc.args[0]}") from None

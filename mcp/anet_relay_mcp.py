@@ -167,6 +167,7 @@ STICKS_TOOL_NAMES = frozenset(
         "relay_twin_start",
         "relay_twin_status",
         "relay_sim_frame",
+        "relay_frames",  # 15 §3: reading the airframe library flies nothing
         # 12 §5.2: the pod is not a flight action; the session that controls the aircraft may use it at any level
         "relay_gimbal_status",
         "relay_gimbal_control",
@@ -621,10 +622,34 @@ TOOLS = [
     _tool(
         "relay_sim_frame",
         "Change the physics frame of a disarmed simulator or firmware twin on the ground: a preset "
-        "(anet-du7, micro-120, small-250, large-450) and any of mass, wheelbase, propeller, cells, capacity. A twin "
+        "(anet-du7, micro-120, small-250, large-450) and any of mass, wheelbase, propeller, cells, capacity, or "
+        "`library` (a frame of relay_frames). A twin "
         "recomputes the motor thrust from its parameters. Fails with armed while armed or airborne.",
         {"vehicle": VID, **FRAME["properties"]},
         ["vehicle"],
+    ),
+    # 15 §3: the airframe library
+    _tool(
+        "relay_frames",
+        "The airframe library: FPV frames collected from the Wren Frame Archive. Without `id` the list, filtered "
+        "by q (name, tag, designer), layout (true-x, wide-x, deadcat, x8, hex, rocket), prop_min / prop_max "
+        "(inches), stack or motor (mounting pattern, mm) and open_only (the designer published the files): "
+        "wheelbase_mm, prop_in, mounting patterns, camera width, internal height, measured (arm and plate "
+        "thickness, carbon weight, motor span and track), designer, source (status, url, licence) and sim_frame. "
+        "With `id` one frame in full: every part with its size, the motor positions in body axes. To fly one in "
+        "the simulator pass frame {library: id} to relay_twin_start or relay_sim_frame (weight and pack are those "
+        "of a typical build, an estimate).",
+        {
+            "id": {"type": "string", "description": "one frame in full, e.g. mark4"},
+            "q": {"type": "string"},
+            "layout": {"type": "string", "enum": ["true-x", "wide-x", "deadcat", "x8", "hex", "rocket"]},
+            "prop_min": {"type": "number"},
+            "prop_max": {"type": "number"},
+            "stack": {"type": "number", "description": "stack mounting pattern, mm (20, 25.5, 30.5)"},
+            "motor": {"type": "number", "description": "motor mounting pattern, mm (9, 12, 16, 19)"},
+            "open_only": {"type": "boolean"},
+        },
+        read_only=True,
     ),
     # 12 §5: the gimbal pod; the session that controls the aircraft may use it at every flight level
     _tool(
@@ -891,6 +916,11 @@ def _dispatch(r: RelayClient, name: str, a: dict) -> Any:
         return r.twin(vid)
     if name == "relay_sim_frame":
         return r.set_frame(vid, **{k: a.get(k) for k in FRAME["properties"]})
+    if name == "relay_frames":
+        if a.get("id"):
+            return r.library_frame(str(a["id"]))
+        keys = ("q", "layout", "prop_min", "prop_max", "stack", "motor", "open_only")
+        return r.library_frames(**{k: a[k] for k in keys if a.get(k) is not None})
     if name == "relay_gimbal_status":
         return r.gimbal(vid)
     if name == "relay_gimbal_control":

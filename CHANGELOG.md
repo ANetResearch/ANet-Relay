@@ -5,6 +5,27 @@ All notable changes to ANet Relay are documented in this file. The format follow
 [Semantic Versioning](https://semver.org/). Each release section is published as the
 GitHub Release notes for its tag.
 
+## [Unreleased]
+
+### Added
+
+- **Airframe library.** 35 FPV frames collected from the
+  [Wren Frame Archive](https://www.wrenfpv.cn/): layout, wheelbase, propeller
+  size, mounting patterns, every part with its size, the motor positions in
+  body axes, and values measured from the models (arm and plate thickness,
+  carbon weight, motor span and track). `GET /library/frames` with filters,
+  `GET /library/frames/{id}`, `GET /library/frames/{id}/model`.
+- **Fly a library frame in the simulator**: `frame: {"library": "mark4"}` on
+  `POST /sims` and `PUT /sims/{id}/frame`, and "From the frame library" in the
+  simulator's frame editor. Wheelbase and propeller come from the archive;
+  weight and pack are those of a typical build of that size (an estimate).
+- `relay_frames` for agents (MCP and Copilot), `library_frames()` and
+  `library_frame()` in the SDK.
+- `backend/tools/framelib_collect.py` collects and rebuilds the library.
+  Models ship only where the designer's licence allows redistribution (two,
+  with attribution); the rest are described with a link to where they are
+  published.
+
 ## [0.6.2] - 2026-11-25
 
 The Timeline now edits flight plans, not stick movements: a list of steps

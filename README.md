@@ -85,7 +85,7 @@ with RelayClient() as relay:                          # http://127.0.0.1:8765
 claude mcp add anet-relay-app -- python3 /path/to/ANet-Relay/mcp/anet_relay_app_mcp.py --name claude-code-app   # or any MCP client
 ```
 
-Three MCP servers cover flight, the gimbal pod and firmware twins (38 tools), device level down to single motors (36) and the whole application, including hardware in the loop (70). See [MCP Servers](https://github.com/ANetResearch/ANet-Relay/wiki/MCP-Servers).
+Three MCP servers cover flight, the gimbal pod and firmware twins (39 tools), device level down to single motors (36) and the whole application, including hardware in the loop (70). See [MCP Servers](https://github.com/ANetResearch/ANet-Relay/wiki/MCP-Servers).
 
 ## What is inside
 

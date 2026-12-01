@@ -119,6 +119,23 @@ export type GimbalCapture = {
 export type PlanTuning = { climb?: number; hover?: number }
 
 /** Typed helpers for every 03 §10.1 route the window uses. Shapes the doc leaves open are typed as `unknown`. */
+/** A frame of the airframe library (15 §3, GET /library/frames): what the list carries. */
+export interface LibraryFrame {
+  id: string
+  name: string
+  tag: string | null
+  layout: { kind: string; angle_deg: number | null; rotors: number }
+  wheelbase_mm: number | null
+  prop_in: number | null
+  stack_mount_mm: number[]
+  motor_mount_mm: number[]
+  measured: { carbon_weight_g?: number; arm_thickness_mm?: number[]; motor_span_mm?: number }
+  designer: { name: string | null; url: string | null }
+  source: { status: 'open' | 'closed' | 'unknown'; url: string | null; licence: string | null; page: string }
+  model: { available: boolean }
+  sim_frame: { preset: string; mass_kg: number; wheelbase_m: number; prop_in: number; cells: number; capacity_mah: number } | null
+}
+
 export const api = {
   health: (signal?: AbortSignal) => request<Health>('GET', '/health', undefined, 'none', signal),
   capabilities: () => request<unknown>('GET', '/capabilities'),
@@ -230,6 +247,8 @@ export const api = {
   deleteTwinProfile: (pid: string) => op<{ id: string; deleted: boolean }>('DELETE', `/twins/profiles/${enc(pid)}`),
   simTwin: (id: string) => request<SimTwin>('GET', `/sims/${enc(id)}/twin`),
   setSimFrame: (id: string, frame: FrameBody) => op<SimFrame>('PUT', `/sims/${enc(id)}/frame`, frame),
+  // 15 §3: the airframe library (read-only)
+  libraryFrames: () => request<{ count: number; frames: LibraryFrame[] }>('GET', '/library/frames'),
   // 11 §7: USB serial link and PX4 hardware in the loop
   serialPorts: () => request<SerialPorts>('GET', '/serial/ports'),
   connectSerial: (device: string, baud: SerialBaud = 'auto') => op<Ok>('POST', '/vehicles', { serial: { device, baud } }),

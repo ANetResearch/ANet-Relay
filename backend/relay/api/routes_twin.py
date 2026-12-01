@@ -14,7 +14,7 @@ from fastapi import APIRouter, Depends, Request
 
 from . import schemas
 from . import schemas_twin as st
-from .deps import actor, require_app_control, require_operator, service
+from .deps import actor, library_frame, require_app_control, require_operator, service
 
 router = APIRouter()
 ERRORS = {s: {"model": schemas.ErrorBody} for s in (400, 401, 403, 404, 409, 429, 503)}
@@ -77,7 +77,7 @@ def twin_profiles(request: Request) -> dict[str, Any]:
 )
 def capture_twin_profile(request: Request, body: st.TwinProfileCaptureBody) -> dict[str, Any]:
     """Capture a profile from a connected aircraft (its parameter table read completely)."""
-    frame = body.frame.model_dump(exclude_none=True) if body.frame else None
+    frame = library_frame(body.frame)
     return service(request).capture_twin_profile(body.from_vehicle, body.name, frame, body.profile)
 
 
@@ -94,7 +94,7 @@ def update_twin_profile(request: Request, pid: str, body: st.TwinProfilePatch) -
     """Rename, change the frame, choose another pack of the same firmware, set or clear the home."""
     patch = body.model_dump(exclude_unset=True)
     if "frame" in patch and patch["frame"] is not None:
-        patch["frame"] = {k: v for k, v in patch["frame"].items() if v is not None}
+        patch["frame"] = library_frame(patch["frame"])
     for key in ("name", "frame", "pack"):
         if key in patch and patch[key] is None:
             del patch[key]
@@ -120,5 +120,5 @@ def sim_twin(request: Request, vid: str) -> dict[str, Any]:
 @router.put("/sims/{vid}/frame", tags=["sims"], response_model=st.SimFrame, responses=ERRORS)
 def set_sim_frame(request: Request, vid: str, body: schemas.FrameBody) -> dict[str, Any]:
     """A new frame for a disarmed simulator on the ground (twin or fast simulator)."""
-    spec = body.model_dump(exclude_none=True)
+    spec = library_frame(body) or {}
     return service(request).set_sim_frame(vid, spec, actor(request, "control"), app_control=True)

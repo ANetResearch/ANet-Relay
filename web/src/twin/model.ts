@@ -183,6 +183,22 @@ export function frameForm(preset: FramePreset, values: Partial<FrameValues> = {}
   return { preset, mass_kg: String(v.mass_kg), wheelbase_m: String(v.wheelbase_m), prop_in: String(v.prop_in), cells: String(v.cells), capacity_mah: String(v.capacity_mah) }
 }
 
+/** The editor form for a frame of the airframe library (15 §3): its simulator values, or null when it has none. */
+export function libraryForm(f: { sim_frame: ({ preset: string } & FrameValues) | null }): FrameForm | null {
+  const s = f.sim_frame
+  if (!s || !isPreset(s.preset)) return null
+  return frameForm(s.preset, { mass_kg: s.mass_kg, wheelbase_m: s.wheelbase_m, prop_in: s.prop_in, cells: s.cells, capacity_mah: s.capacity_mah })
+}
+
+/** One line of facts about a library frame: "5″ wide-x 100° · 240 mm · stack 20 / 30.5 · carbon 78 g". */
+export function libraryFacts(f: { layout: { kind: string; angle_deg: number | null }; wheelbase_mm: number | null; prop_in: number | null; stack_mount_mm: number[]; measured: { carbon_weight_g?: number } }, words: { stack: string; carbon: string }): string {
+  const parts = [`${f.prop_in ?? '?'}″ ${f.layout.kind}${f.layout.angle_deg ? ` ${f.layout.angle_deg}°` : ''}`]
+  if (f.wheelbase_mm) parts.push(`${f.wheelbase_mm} mm`)
+  if (f.stack_mount_mm.length) parts.push(`${words.stack} ${f.stack_mount_mm.join(' / ')}`)
+  if (f.measured.carbon_weight_g) parts.push(`${words.carbon} ${f.measured.carbon_weight_g} g`)
+  return parts.join(' · ')
+}
+
 /** A field outside its range or not a number; cells must be whole. */
 export function frameErrors(f: Partial<FrameForm>): Partial<Record<keyof FrameValues, Because>> {
   const out: Partial<Record<keyof FrameValues, Because>> = {}

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { RelayApiError, linkKind, type AutopilotPack, type HitlStatus, type TwinProfileSummary, type Vehicle, type VehicleFirmware } from '@/api'
 import {
   canResetSim, captureBlock, changedRows, compareVersions, defaultSimForm, defaultSource, engineBadge, engineBadgeText, firmwareTitle, formatBytes, frameBlock, frameBody,
-  frameErrors, frameForm, hitlCanStart, hitlCanStop, hitlEntry, hitlPollMs, hitlSteps, importBlock, packDeleteBlock, paramValue, portTitle, recommendSource,
+  frameErrors, frameForm, libraryFacts, libraryForm, hitlCanStart, hitlCanStop, hitlEntry, hitlPollMs, hitlSteps, importBlock, packDeleteBlock, paramValue, portTitle, recommendSource,
   resetBlock, simBody, sortPacks, sortPorts, sourceOptions, startBlock, twinErrorView, twinRestarting, validateSimForm, vidPid, withAircraft, withFrame, withSource, aircraftOf, defaultAutopilot,
 } from './model'
 import { TWIN_DICTS, translateTwin, type TwinKey } from './strings'
@@ -121,6 +121,14 @@ describe('runtime packs (11 §3)', () => {
 describe('frames (11 §8.1)', () => {
   it('sends the preset plus the changed values; checks ranges', () => {
     expect(frameBody(frameForm('small-250'))).toEqual({ preset: 'small-250' })
+    // 15 §3: a frame of the airframe library fills the form; the body carries what differs from its preset
+    const mark4 = { sim_frame: { preset: 'small-250', mass_kg: 0.68, wheelbase_m: 0.24, prop_in: 5, cells: 6, capacity_mah: 1300 } }
+    const form = libraryForm(mark4)!
+    expect(frameBody(form)).toEqual({ preset: 'small-250', mass_kg: 0.68, wheelbase_m: 0.24, cells: 6, capacity_mah: 1300 })
+    expect(frameErrors(form)).toEqual({})
+    expect(libraryForm({ sim_frame: null })).toBeNull()
+    expect(libraryForm({ sim_frame: { ...mark4.sim_frame, preset: 'unknown' } })).toBeNull()
+    expect(libraryFacts({ layout: { kind: 'wide-x', angle_deg: 100 }, wheelbase_mm: 240, prop_in: 5, stack_mount_mm: [20, 30.5], measured: { carbon_weight_g: 78 } }, { stack: 'stack', carbon: 'carbon' })).toBe('5″ wide-x 100° · 240 mm · stack 20 / 30.5 · carbon 78 g')
     expect(frameBody({ ...frameForm('small-250'), mass_kg: '0.5', cells: '4' })).toEqual({ preset: 'small-250', mass_kg: 0.5, cells: 4 })
     expect(frameErrors({ ...frameForm('large-450'), mass_kg: '40', cells: '3.5', wheelbase_m: '' })).toMatchObject({ mass_kg: { key: 'frame.err.range' }, cells: { key: 'frame.err.range' }, wheelbase_m: { key: 'frame.err.range' } })
     expect(frameErrors(frameForm('large-450'))).toEqual({})

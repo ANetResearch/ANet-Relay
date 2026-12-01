@@ -5,7 +5,7 @@
 // lines, parameters applied and not applied (with the reasons), the values Relay forces, lockstep figures, the
 // profile and Recapture parameters from the aircraft while its source aircraft is connected.
 import * as React from 'react'
-import { api, type SimTwin, type Vehicle } from '@/api'
+import { api, type LibraryFrame, type SimTwin, type Vehicle } from '@/api'
 import { useLang } from '@/i18n'
 import { cn } from '@/lib/utils'
 import { notify, notifyError } from '@/shell/notify'
@@ -22,7 +22,7 @@ import { Block, Kv, KvList } from '@/inspector/parts'
 import { usePoll } from '@/inspector/usePoll'
 import { resetSim } from './actions'
 import {
-  FRAME_FIELDS, FRAME_PRESETS, frameBlock, frameBody, frameErrors, frameForm, isPreset, paramValue, PRESET_VALUES, resetBlock, sourceConnected, twinErrorView, twinRestarting,
+  FRAME_FIELDS, FRAME_PRESETS, frameBlock, frameBody, frameErrors, frameForm, isPreset, libraryFacts, libraryForm, paramValue, PRESET_VALUES, resetBlock, sourceConnected, twinErrorView, twinRestarting,
   type FrameForm, type FramePreset, type FrameValues,
 } from './model'
 import { EngineBadge, OutputLines } from './parts'
@@ -92,6 +92,21 @@ export function FrameEditor({ v, twin }: { v: Vehicle; twin: SimTwin | null }) {
   const [open, setOpen] = React.useState(false)
   const key = `${cur.preset}|${cur.mass_kg}|${cur.wheelbase_m}|${cur.prop_in}|${cur.cells}|${cur.capacity_mah}`
   const [seen, setSeen] = React.useState(key)
+  // 15 §3: frames of the airframe library fill the form with their wheelbase, propeller and a typical build
+  const [library, setLibrary] = React.useState<LibraryFrame[]>([])
+  const [picked, setPicked] = React.useState('')
+  React.useEffect(() => {
+    if (!open || library.length) return
+    let alive = true
+    api
+      .libraryFrames()
+      .then((r) => alive && setLibrary(r.frames.filter((f) => libraryForm(f))))
+      .catch(() => undefined)
+    return () => {
+      alive = false
+    }
+  }, [open, library.length])
+  const chosen = library.find((f) => f.id === picked) ?? null
   if (seen !== key) {
     setSeen(key)
     setForm(frameForm(cur.preset, cur))
@@ -134,6 +149,37 @@ export function FrameEditor({ v, twin }: { v: Vehicle; twin: SimTwin | null }) {
             ))}
           </NativeSelect>
         </div>
+        {library.length ? (
+          <div className="flex h-7 items-center gap-2">
+            <span className="min-w-0 flex-1 truncate text-[12px] text-[var(--g400)]">{t('frame.library')}</span>
+            <NativeSelect
+              value={picked}
+              disabled={busy}
+              onChange={(e) => {
+                const f = library.find((x) => x.id === e.target.value)
+                const next = f ? libraryForm(f) : null
+                setPicked(next ? e.target.value : '')
+                if (next) setForm(next)
+              }}
+              className="w-36"
+              aria-label={t('frame.library')}
+              data-frame-library=""
+            >
+              <NativeSelectOption value="">{t('frame.library.none')}</NativeSelectOption>
+              {library.map((f) => (
+                <NativeSelectOption key={f.id} value={f.id}>
+                  {f.name} · {f.prop_in}″
+                </NativeSelectOption>
+              ))}
+            </NativeSelect>
+          </div>
+        ) : null}
+        {chosen ? (
+          <p className="text-hud-sub text-[var(--g400)]" data-frame-library-facts="">
+            {libraryFacts(chosen, { stack: t('frame.library.stack'), carbon: t('frame.library.carbon') })}
+            {chosen.designer.name ? ` · ${chosen.designer.name}` : ''} · {t('frame.library.estimate')}
+          </p>
+        ) : null}
         {FRAME_FIELDS.map((k) => (
           <div key={k} className="flex min-h-7 items-center gap-2" data-frame-field={k}>
             <span className="min-w-0 flex-1 truncate text-[12px] text-[var(--g400)]">{t(`frame.${k}`)}</span>

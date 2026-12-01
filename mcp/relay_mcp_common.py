@@ -111,6 +111,11 @@ FRAME = {
         "prop_in": {"type": "number", "exclusiveMinimum": 0},
         "cells": {"type": "integer", "minimum": 1, "maximum": 14},
         "capacity_mah": {"type": "number", "exclusiveMinimum": 0},
+        "library": {
+            "type": "string",
+            "description": "id of a frame of the airframe library (relay_frames): its wheelbase and propeller "
+            "with a typical build; fields given next to it win",
+        },
     },
     "additionalProperties": False,
 }

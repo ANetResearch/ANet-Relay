@@ -26,6 +26,7 @@ from . import (
     routes_gimbal,  # 12 §5: gimbal pods
     routes_hitl,  # 11 §7: serial ports and hardware in the loop
     routes_judge,
+    routes_library,  # 15: the airframe library
     routes_match,  # WP-B
     routes_procedures,
     routes_programs,
@@ -128,6 +129,7 @@ def create_app(
         app.include_router(module.router, prefix=API_PREFIX)
     app.include_router(routes_procedures.router, prefix=API_PREFIX)  # bench procedures (WP-B)
     app.include_router(routes_arena.router, prefix=API_PREFIX)  # WP-D: LAN arena
+    app.include_router(routes_library.router, prefix=API_PREFIX)  # 15: the airframe library
     app.include_router(routes_programs.router, prefix=API_PREFIX)  # WP-1: onboard programs
     app.include_router(routes_judge.router, prefix=API_PREFIX)  # WP-2b: challenges, duels, jobs, traces
     app.include_router(routes_match.router, prefix=API_PREFIX)  # WP-B: dogfight, match, leaderboard

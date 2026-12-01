@@ -40,6 +40,7 @@ export const TOOL_LABELS: Record<string, readonly [en: string, zh: string]> = {
   relay_twin_start: ['Start firmware twin', '启动固件孪生'],
   relay_twin_status: ['Read twin status', '读取孪生状态'],
   relay_sim_frame: ['Change simulator frame', '修改模拟机机型'],
+  relay_frames: ['Airframe library', '查询机架库'],
   // onboard programs, judge and airframe (WP-4b, 06 §6)
   program_list: ['List programs', '程序列表'],
   program_get: ['Read program', '读取程序'],

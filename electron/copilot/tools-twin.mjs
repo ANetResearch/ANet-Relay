@@ -17,6 +17,7 @@ export const TWIN_TOOL_NAMES = [
   "relay_twin_start",
   "relay_twin_status",
   "relay_sim_frame",
+  "relay_frames",
 ];
 
 /** 11 §5, §8.1: the frame fields; omitted values keep the preset's (or the current frame's on a change). */
@@ -27,6 +28,7 @@ const FRAME_FIELDS = {
   prop_in: opt(Type.Number({ exclusiveMinimum: 0, description: "propeller diameter, inches" })),
   cells: opt(Type.Integer({ minimum: 1, maximum: 14, description: "battery cells (S)" })),
   capacity_mah: opt(Type.Number({ exclusiveMinimum: 0 })),
+  library: opt(Type.String({ description: "id of a frame of the airframe library (relay_frames): its wheelbase and propeller with a typical build; fields given next to it win" })),
 };
 export const FRAME = Type.Object(FRAME_FIELDS, {
   description: "physics frame: a preset and any of its values. Omitted: a twin takes its profile's frame or micro-120, a simulator the sim_frame_default setting (anet-du7, the ANetDU7 with a gimbal pod)",
@@ -100,6 +102,26 @@ export function twinTools(relay) {
       "Change the physics frame of a disarmed simulator or firmware twin on the ground: a preset (anet-du7, micro-120, small-250, large-450) and any of mass, wheelbase, propeller, cells, capacity. A twin recomputes the motor thrust from its parameters. Fails with armed while armed or airborne.",
       Type.Object({ vehicle: VID, ...FRAME_FIELDS }),
       ({ vehicle, ...frame }) => call("PUT", `/sims/${enc(vehicle)}/frame`, defined(frame)),
+    ),
+    defineTool(
+      "relay_frames",
+      "Airframe library",
+      "The airframe library: FPV frames collected from the Wren Frame Archive. Without id the list, filtered by q (name, tag, designer), layout, prop_min / prop_max (inches), stack or motor (mounting pattern, mm) and open_only: wheelbase_mm, prop_in, mounting patterns, camera width, internal height, measured values (arm and plate thickness, carbon weight, motor span), designer, source (status, url, licence) and sim_frame. With id one frame in full: every part with its size and the motor positions in body axes. To fly one in the simulator pass frame {library: id} to relay_twin_start, app_sims_add or relay_sim_frame; weight and pack are those of a typical build (an estimate).",
+      Type.Object({
+        id: opt(Type.String({ description: "one frame in full, e.g. mark4" })),
+        q: opt(Type.String()),
+        layout: opt(lit("true-x", "wide-x", "deadcat", "x8", "hex", "rocket")),
+        prop_min: opt(Type.Number()),
+        prop_max: opt(Type.Number()),
+        stack: opt(Type.Number({ description: "stack mounting pattern, mm" })),
+        motor: opt(Type.Number({ description: "motor mounting pattern, mm" })),
+        open_only: opt(Type.Boolean()),
+      }),
+      ({ id, ...filters }) => {
+        if (id) return call("GET", `/library/frames/${enc(id)}`);
+        const query = Object.entries(defined(filters)).map(([k, v]) => `${k}=${encodeURIComponent(String(v))}`).join("&");
+        return call("GET", `/library/frames${query ? `?${query}` : ""}`);
+      },
     ),
   ];
 }

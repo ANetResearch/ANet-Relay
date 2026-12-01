@@ -9,7 +9,7 @@ from fastapi import APIRouter, Depends, Query, Request
 from .. import flight_level, plans
 from ..errors import err
 from . import schemas
-from .deps import actor, require_app_control, require_operator, service
+from .deps import actor, library_frame, require_app_control, require_operator, service
 
 router = APIRouter()
 ERRORS = {s: {"model": schemas.ErrorBody} for s in (400, 401, 403, 404, 409, 429, 503)}
@@ -77,7 +77,7 @@ def add_sims(request: Request, body: schemas.SimsBody | None = None) -> dict[str
             engine=body.engine,  # 11 §10: firmware twins
             profile=body.profile,
             pack=body.pack,
-            frame=body.frame.model_dump(exclude_none=True) if body.frame else None,
+            frame=library_frame(body.frame),
             home=body.home.model_dump() if body.home else None,
             autopilot_given=body.autopilot is not None,
         )

@@ -1021,8 +1021,10 @@ class MotorTestBody(_Body):
 
 class FrameBody(_Body):
     """A simulator frame (11 §5, §8.1): a preset and any of its values; omitted values keep the preset's (or
-    the current frame's on PUT /sims/{id}/frame)."""
+    the current frame's on PUT /sims/{id}/frame). ``library`` names a frame of the airframe library (15 §3,
+    GET /library/frames): its wheelbase and propeller with a typical build; fields given next to it win."""
 
+    library: str | None = Field(default=None, max_length=64)
     preset: Literal["anet-du7", "micro-120", "small-250", "large-450"] | None = None
     mass_kg: float | None = Field(default=None, gt=0)
     wheelbase_m: float | None = Field(default=None, gt=0)
