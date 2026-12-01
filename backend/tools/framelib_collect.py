@@ -8,13 +8,13 @@ Two steps, both stdlib only:
 ``build``  reads the archive and writes ``backend/relay/framelib/catalog.json``: the parameters of every frame
            in one schema, the motor positions in body axes, values measured from the model (plate and arm
            thickness, carbon volume and weight) and a simulator frame. Models whose licence allows it are
-           copied to ``backend/relay/framelib/models/<id>/``; the others stay in the cache.
+           copied to ``backend/relay/framelib/models/<id>/`` (packaged with the application).
 
     python backend/tools/framelib_collect.py fetch
     python backend/tools/framelib_collect.py build
     python backend/tools/framelib_collect.py build --check     # exit 1 when the catalogue is not current
 
-The cache holds files from the network: this tool only parses them (JSON and GLB) and runs nothing from it.
+The archive holds files from the network: this tool only parses them (JSON and GLB) and runs nothing from it.
 """
 
 from __future__ import annotations
