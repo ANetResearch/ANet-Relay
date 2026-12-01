@@ -3,8 +3,9 @@
 Two steps, both stdlib only:
 
 ``fetch``  downloads the archive's catalogue, the description of every frame, its parts list and its model
-           into a cache directory (default ``vehicles/frames/.cache``, not in git), one request at a time.
-``build``  reads the cache and writes ``backend/relay/framelib/catalog.json``: the parameters of every frame
+           and photos into ``vehicles/frames/archive`` (in git: the project owner holds the authorisation
+           to keep them), one request at a time; files already there are not fetched again.
+``build``  reads the archive and writes ``backend/relay/framelib/catalog.json``: the parameters of every frame
            in one schema, the motor positions in body axes, values measured from the model (plate and arm
            thickness, carbon volume and weight) and a simulator frame. Models whose licence allows it are
            copied to ``backend/relay/framelib/models/<id>/``; the others stay in the cache.
@@ -34,7 +35,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://www.wrenfpv.cn/"
-CACHE = ROOT / "vehicles" / "frames" / ".cache"
+CACHE = ROOT / "vehicles" / "frames" / "archive"
 CATALOG = ROOT / "backend" / "relay" / "framelib" / "catalog.json"
 MODELS = ROOT / "backend" / "relay" / "framelib" / "models"
 TABLE = ROOT / "vehicles" / "frames" / "CATALOG.md"
@@ -116,6 +117,9 @@ def fetch(cache: Path, pause: float) -> int:
             continue
         info = json.loads((cache / fid / "info.json").read_text(encoding="utf-8"))
         files = [info.get("assets", {}).get(k) for k in ("model", "parts", "overrides", "thumbnail")]
+        for photo in info.get("photos") or []:
+            if isinstance(photo, dict):
+                files += [photo.get("src"), photo.get("thumbnail")]
         for name in files:
             rel = _safe_rel(name)
             if rel and not _get(base + urllib.parse.quote(rel), cache / fid / rel, pause):
@@ -490,7 +494,7 @@ def table(frames: list[dict[str, Any]]) -> str:
                     f["designer"]["name"] or "?",
                     link,
                     src["licence"] or "未说明",
-                    "随仓库" if f["model"]["file"] else "需自行获取",
+                    "随应用" if f["model"]["file"] else "仓库 archive/",
                 ]
             )
             + " |"

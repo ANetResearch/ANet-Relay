@@ -1,0 +1,106 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "plate",
+      "label": "上板",
+      "explode": [
+        0,
+        0,
+        20
+      ],
+      "stage": 2,
+      "material": "carbon",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": null,
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "category": "plate",
+      "label": "主机架",
+      "explode": [
+        0,
+        0,
+        -20
+      ],
+      "stage": 2,
+      "material": "carbon",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": null
+    },
+    {
+      "node": "frame-part-03",
+      "category": "standoff",
+      "label": "支撑柱 1",
+      "explode": [
+        14,
+        -18,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "长度：15 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "standoff",
+      "label": "支撑柱 2",
+      "explode": [
+        -14,
+        -18,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "长度：15 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "category": "standoff",
+      "label": "支撑柱 3",
+      "explode": [
+        14,
+        18,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "长度：15 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "category": "standoff",
+      "label": "支撑柱 4",
+      "explode": [
+        -14,
+        18,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "长度：15 mm\n外径：3.5 mm"
+      }
+    }
+  ]
+}

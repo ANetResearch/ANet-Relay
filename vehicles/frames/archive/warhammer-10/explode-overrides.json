@@ -1,0 +1,387 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "explode": [
+        0,
+        -40,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -58,
+        46,
+        58
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-03",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -32,
+        46,
+        32
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-04",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -32,
+        46,
+        -32
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-05",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -58,
+        46,
+        -58
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-06",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        58,
+        46,
+        -58
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-07",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        32,
+        46,
+        -32
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-08",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        32,
+        46,
+        32
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-09",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        58,
+        46,
+        58
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-10",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        -20,
+        -45
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-11",
+      "explode": [
+        -55,
+        0,
+        55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-12",
+      "explode": [
+        -55,
+        0,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        55,
+        0,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        55,
+        0,
+        55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-15",
+      "material": "sintered-nylon",
+      "color": "#25292b",
+      "explode": [
+        55,
+        55,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-16",
+      "material": "sintered-nylon",
+      "color": "#25292b",
+      "explode": [
+        -55,
+        55,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-17",
+      "material": "sintered-nylon",
+      "color": "#25292b",
+      "explode": [
+        -55,
+        55,
+        55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-18",
+      "material": "sintered-nylon",
+      "color": "#25292b",
+      "explode": [
+        55,
+        55,
+        55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-19",
+      "material": "metal",
+      "color": "#695486",
+      "explode": [
+        -30,
+        70,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-20",
+      "material": "metal",
+      "color": "#695486",
+      "explode": [
+        30,
+        70,
+        -55
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-21",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -12,
+        40,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-22",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        12,
+        40,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-23",
+      "explode": [
+        0,
+        60,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null,
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-24",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        100,
+        -20
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-25",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        80,
+        -35
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

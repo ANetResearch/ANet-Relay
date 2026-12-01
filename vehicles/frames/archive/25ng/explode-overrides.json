@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "parts": [
+    {
+      "node": "frame-part-19",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "hidden": true,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-01",
+      "explode": [
+        0,
+        -15,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        0,
+        30,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        0,
+        -20,
+        -25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "metal",
+      "color": null,
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "color": "#695486",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "color": "#695486",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    }
+  ]
+}

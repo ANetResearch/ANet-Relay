@@ -22,6 +22,3 @@ build/autopilots/
 electron/copilot/agent.bundle.mjs
 electron/copilot/agent.bundle.mjs.LEGAL.txt
 electron/copilot/agent.bundle.LICENSES.txt
-
-# airframe library: files fetched from the source archive (backend/tools/airframes_collect.py fetch)
-vehicles/frames/.cache/

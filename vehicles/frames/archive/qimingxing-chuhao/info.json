@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "qimingxing-chuhao",
+  "name": "启明星初号机",
+  "tag": "5-inch 93° Wide X",
+  "status": "published",
+  "summary": "启明星初号是 5 寸 93° 宽 X FPV 机架,轴距 234 mm,包含 16 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、交互式 3D 模型与同步直线拆解；设计师和开源资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": "",
+    "author": "晓Dra",
+    "authorUrl": "https://space.bilibili.com/438185551?spm_id_from=333.337.search-card.all.click"
+  },
+  "defaultView": {
+    "pitchDegrees": 90,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.774582031170221
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": -1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 16,
+    "categories": {
+      "fixture": 3,
+      "plate": 2,
+      "arm": 2,
+      "standoff": 9
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(93°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "234",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "28",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        85.000001,
+        -80.500001,
+        4
+      ],
+      [
+        -85.000001,
+        -80.500001,
+        4
+      ],
+      [
+        84.999414,
+        80.498064,
+        4
+      ],
+      [
+        -84.999414,
+        80.498064,
+        4
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      -3.0814879110195774e-33,
+      -2.465190328815662e-32,
+      -1
+    ],
+    "front": [
+      1.3877787807814457e-17,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-02",
+      "mesh": "1.0.72",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-07",
+      "mesh": "6.0.15",
+      "triangle": 0
+    }
+  }
+}

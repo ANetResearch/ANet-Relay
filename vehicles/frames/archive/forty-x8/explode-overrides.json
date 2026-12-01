@@ -1,0 +1,1034 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "damper",
+      "label": "相机减震球 1",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-02",
+      "category": "damper",
+      "label": "相机减震球 2",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-03",
+      "category": "damper",
+      "label": "相机减震球 3",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-04",
+      "category": "damper",
+      "label": "相机减震球 4",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-05",
+      "category": "damper",
+      "label": "相机减震球 5",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-06",
+      "category": "damper",
+      "label": "相机减震球 6",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        34.1
+      ],
+      "stage": 1,
+      "damping": 2.2
+    },
+    {
+      "node": "frame-part-07",
+      "category": "standoff",
+      "label": "中心螺柱 1",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "category": "standoff",
+      "label": "中心螺柱 2",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "category": "standoff",
+      "label": "中心螺柱 3",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "category": "standoff",
+      "label": "中心螺柱 4",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "category": "standoff",
+      "label": "中心螺柱 5",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "category": "standoff",
+      "label": "中心螺柱 6",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "category": "standoff",
+      "label": "中心螺柱 7",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "category": "standoff",
+      "label": "中心螺柱 8",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "category": "standoff",
+      "label": "中心螺柱 9",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "category": "standoff",
+      "label": "中心螺柱 10",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "category": "standoff",
+      "label": "中心螺柱 11",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "category": "standoff",
+      "label": "中心螺柱 12",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-19",
+      "category": "standoff",
+      "label": "中心螺柱 13",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-20",
+      "category": "standoff",
+      "label": "中心螺柱 14",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-21",
+      "category": "standoff",
+      "label": "中心螺柱 15",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-22",
+      "category": "standoff",
+      "label": "中心螺柱 16",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-23",
+      "category": "standoff",
+      "label": "中心螺柱 17",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-24",
+      "category": "standoff",
+      "label": "中心螺柱 18",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-25",
+      "category": "standoff",
+      "label": "中心螺柱 19",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*18mm"
+      }
+    },
+    {
+      "node": "frame-part-26",
+      "category": "standoff",
+      "label": "电机端螺柱 1",
+      "explode": [
+        -27.500000000000004,
+        50.050000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-27",
+      "category": "standoff",
+      "label": "电机端螺柱 2",
+      "explode": [
+        -34.1,
+        67.65,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-28",
+      "category": "standoff",
+      "label": "电机端螺柱 3",
+      "explode": [
+        -50.050000000000004,
+        27.500000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-29",
+      "category": "standoff",
+      "label": "电机端螺柱 4",
+      "explode": [
+        -67.65,
+        34.1,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-30",
+      "category": "standoff",
+      "label": "电机端螺柱 5",
+      "explode": [
+        -50.050000000000004,
+        -27.500000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-31",
+      "category": "standoff",
+      "label": "电机端螺柱 6",
+      "explode": [
+        27.500000000000004,
+        -50.050000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-32",
+      "category": "standoff",
+      "label": "电机端螺柱 7",
+      "explode": [
+        50.050000000000004,
+        27.500000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-33",
+      "category": "standoff",
+      "label": "电机端螺柱 8",
+      "explode": [
+        -67.65,
+        -34.1,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-34",
+      "category": "standoff",
+      "label": "电机端螺柱 9",
+      "explode": [
+        34.1,
+        -67.65,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-35",
+      "category": "standoff",
+      "label": "电机端螺柱 10",
+      "explode": [
+        67.65,
+        34.1,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-36",
+      "category": "standoff",
+      "label": "电机端螺柱 11",
+      "explode": [
+        -27.500000000000004,
+        -50.050000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-37",
+      "category": "standoff",
+      "label": "电机端螺柱 12",
+      "explode": [
+        50.050000000000004,
+        -27.500000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-38",
+      "category": "standoff",
+      "label": "电机端螺柱 13",
+      "explode": [
+        27.500000000000004,
+        50.050000000000004,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-39",
+      "category": "standoff",
+      "label": "电机端螺柱 14",
+      "explode": [
+        -34.1,
+        -67.65,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-40",
+      "category": "standoff",
+      "label": "电机端螺柱 15",
+      "explode": [
+        67.65,
+        -34.1,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-41",
+      "category": "standoff",
+      "label": "电机端螺柱 16",
+      "explode": [
+        34.1,
+        67.65,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-42",
+      "category": "fixture",
+      "label": "上电机安装板 1",
+      "explode": [
+        -35.7775,
+        35.7775,
+        15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-43",
+      "category": "fixture",
+      "label": "上电机安装板 2",
+      "explode": [
+        -35.7775,
+        -35.7775,
+        15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-44",
+      "category": "fixture",
+      "label": "上电机安装板 3",
+      "explode": [
+        35.7775,
+        -35.7775,
+        15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-45",
+      "category": "fixture",
+      "label": "上电机安装板 4",
+      "explode": [
+        35.7775,
+        35.7775,
+        15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-46",
+      "category": "fixture",
+      "label": "下电机安装板 1",
+      "explode": [
+        -35.7775,
+        35.7775,
+        -15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-47",
+      "category": "fixture",
+      "label": "下电机安装板 2",
+      "explode": [
+        -35.7775,
+        -35.7775,
+        -15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-48",
+      "category": "fixture",
+      "label": "下电机安装板 3",
+      "explode": [
+        35.7775,
+        -35.7775,
+        -15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-49",
+      "category": "fixture",
+      "label": "下电机安装板 4",
+      "explode": [
+        35.7775,
+        35.7775,
+        -15.400000000000002
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-58",
+      "category": "fixture",
+      "label": "左侧起落架",
+      "material": "plastic",
+      "explode": [
+        -24.200000000000003,
+        0,
+        -40.7
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-59",
+      "category": "fixture",
+      "label": "前部起落架",
+      "material": "plastic",
+      "explode": [
+        0,
+        29.700000000000003,
+        -40.7
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-60",
+      "category": "fixture",
+      "label": "右侧起落架",
+      "material": "plastic",
+      "explode": [
+        24.200000000000003,
+        0,
+        -40.7
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-61",
+      "category": "fixture",
+      "label": "后部起落架",
+      "material": "plastic",
+      "explode": [
+        0,
+        -20.900000000000002,
+        -40.7
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-62",
+      "category": "fixture",
+      "label": "底部注塑件",
+      "material": "plastic",
+      "explode": [
+        0,
+        -8.8,
+        -26.400000000000002
+      ],
+      "stage": 2,
+      "damping": 3
+    },
+    {
+      "node": "frame-part-63",
+      "category": "fixture",
+      "label": "顶部右侧垫片 1",
+      "explode": [
+        69.30000000000001,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-64",
+      "category": "fixture",
+      "label": "顶部右侧螺母 1",
+      "explode": [
+        0,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-65",
+      "category": "fixture",
+      "label": "顶部右侧螺丝 1",
+      "explode": [
+        79.2,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-66",
+      "category": "fixture",
+      "label": "顶部左侧螺丝 1",
+      "explode": [
+        -79.2,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-67",
+      "category": "fixture",
+      "label": "顶部左侧垫片 1",
+      "explode": [
+        -69.30000000000001,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-68",
+      "category": "fixture",
+      "label": "顶部左侧螺母 1",
+      "explode": [
+        3.3000000000000003,
+        0,
+        66
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-69",
+      "category": "fixture",
+      "label": "顶部左侧垫片 2",
+      "explode": [
+        -37.95,
+        84.7,
+        62.150000000000006
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-70",
+      "category": "fixture",
+      "label": "顶部左侧螺母 2",
+      "explode": [
+        -22.55,
+        84.7,
+        62.150000000000006
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-71",
+      "category": "fixture",
+      "label": "顶部右侧螺丝 2",
+      "explode": [
+        92.95,
+        86.35000000000001,
+        64.35000000000001
+      ],
+      "stage": 1,
+      "damping": 2.45
+    },
+    {
+      "node": "frame-part-72",
+      "category": "camera-mount",
+      "label": "H02 BackCover（0层）",
+      "material": "plastic",
+      "explode": [
+        0,
+        -29.150000000000002,
+        77
+      ],
+      "stage": 1,
+      "damping": 2.6
+    },
+    {
+      "node": "frame-part-73",
+      "category": "camera-mount",
+      "label": "H02 FrontalShell（0层）",
+      "material": "plastic",
+      "explode": [
+        0,
+        86.35000000000001,
+        63.800000000000004
+      ],
+      "stage": 1,
+      "damping": 2.6
+    },
+    {
+      "node": "frame-part-74",
+      "category": "camera-mount",
+      "label": "H02 CameraMount（1层）",
+      "material": "plastic",
+      "explode": [
+        0,
+        0,
+        86.35000000000001
+      ],
+      "stage": 1,
+      "damping": 2.6
+    },
+    {
+      "node": "frame-part-75",
+      "category": "camera-mount",
+      "label": "左相机固定支架",
+      "explode": [
+        0,
+        0,
+        68.75
+      ],
+      "stage": 1,
+      "damping": 2.5
+    },
+    {
+      "node": "frame-part-76",
+      "category": "camera-mount",
+      "label": "H02 CameraMountPlate（2层）",
+      "material": "carbon",
+      "explode": [
+        0,
+        0,
+        115.50000000000001
+      ],
+      "stage": 1,
+      "damping": 2.6,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-77",
+      "category": "camera-mount",
+      "label": "顶部外侧注塑件",
+      "material": "plastic",
+      "explode": [
+        0,
+        15.400000000000002,
+        58.300000000000004
+      ],
+      "stage": 1,
+      "damping": 2.6
+    },
+    {
+      "node": "frame-part-78",
+      "category": "camera-mount",
+      "label": "右相机固定支架",
+      "explode": [
+        0,
+        0,
+        68.75
+      ],
+      "stage": 1,
+      "damping": 2.5
+    },
+    {
+      "node": "frame-part-79",
+      "category": "fixture",
+      "label": "右侧下部注塑件 1",
+      "material": "plastic",
+      "explode": [
+        0,
+        0,
+        -27.500000000000004
+      ],
+      "stage": 2,
+      "damping": 3
+    },
+    {
+      "node": "frame-part-80",
+      "category": "fixture",
+      "label": "右侧上部注塑件 2",
+      "material": "plastic",
+      "explode": [
+        8.25,
+        0,
+        33
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-81",
+      "category": "fixture",
+      "label": "右侧下部注塑件 3",
+      "material": "plastic",
+      "explode": [
+        0,
+        0,
+        -27.500000000000004
+      ],
+      "stage": 2,
+      "damping": 3
+    },
+    {
+      "node": "frame-part-82",
+      "category": "fixture",
+      "label": "左侧下部注塑件 1",
+      "material": "plastic",
+      "explode": [
+        0,
+        0,
+        -27.500000000000004
+      ],
+      "stage": 2,
+      "damping": 3
+    },
+    {
+      "node": "frame-part-83",
+      "category": "fixture",
+      "label": "左侧上部注塑件 2",
+      "material": "plastic",
+      "explode": [
+        -8.25,
+        0,
+        33
+      ],
+      "stage": 1,
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-84",
+      "category": "fixture",
+      "label": "左侧下部注塑件 3",
+      "material": "plastic",
+      "explode": [
+        0,
+        0,
+        -27.500000000000004
+      ],
+      "stage": 2,
+      "damping": 3
+    },
+    {
+      "node": "frame-part-85",
+      "category": "plate",
+      "label": "顶板",
+      "explode": [
+        0,
+        0,
+        24.200000000000003
+      ],
+      "stage": 1,
+      "damping": 1.8,
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-86",
+      "category": "plate",
+      "label": "底板",
+      "explode": [
+        0,
+        0,
+        -35.2
+      ],
+      "stage": 1,
+      "damping": 3,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-87",
+      "category": "camera-mount",
+      "label": "相机减震板",
+      "explode": [
+        0,
+        0,
+        44
+      ],
+      "stage": 1,
+      "damping": 2.35
+    }
+  ]
+}

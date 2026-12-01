@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "parts": [
+    {
+      "node": "frame-part-27",
+      "explode": [
+        40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-33",
+      "explode": [
+        -40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-17",
+      "explode": [
+        -15,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        15,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-35",
+      "explode": [
+        0,
+        60,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-36",
+      "explode": [
+        0,
+        60,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-34",
+      "explode": [
+        -40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        -15,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-28",
+      "explode": [
+        40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        15,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-32",
+      "explode": [
+        -40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-31",
+      "explode": [
+        -40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-30",
+      "hidden": true,
+      "explode": [
+        -40,
+        45,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-29",
+      "hidden": true,
+      "explode": [
+        -40,
+        45,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-26",
+      "explode": [
+        40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-25",
+      "explode": [
+        40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "hidden": true
+    },
+    {
+      "node": "frame-part-24",
+      "hidden": true,
+      "explode": [
+        40,
+        40,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-23",
+      "hidden": true,
+      "explode": [
+        40,
+        40,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        0,
+        53,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-22",
+      "hidden": true,
+      "explode": [
+        30,
+        25,
+        -25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-21",
+      "hidden": true,
+      "explode": [
+        -30,
+        25,
+        -25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-37",
+      "hidden": true,
+      "explode": [
+        0,
+        45,
+        -20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-38",
+      "hidden": true,
+      "explode": [
+        0,
+        45,
+        -20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-40",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-39",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-02",
+      "explode": [
+        0,
+        25,
+        -34
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-20",
+      "explode": [
+        0,
+        40,
+        -25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "长度：20 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        0,
+        -10,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": "厚度：1.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-19",
+      "explode": [
+        -10,
+        14,
+        -25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "explode": [
+        -10,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        10,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        20,
+        25,
+        20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        -20,
+        25,
+        20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        0,
+        20,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "color": "#695486"
+    },
+    {
+      "node": "frame-part-06",
+      "color": "#695486"
+    },
+    {
+      "node": "frame-part-01",
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    }
+  ]
+}

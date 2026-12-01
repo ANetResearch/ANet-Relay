@@ -1,0 +1,636 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "explode": [
+        0,
+        -30,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "explode": [
+        -58.19,
+        36.8,
+        -33.6
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        -36.37,
+        36.8,
+        -21
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        0,
+        36.8,
+        67.2
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-05",
+      "explode": [
+        0,
+        36.8,
+        42
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        36.37,
+        36.8,
+        -21
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        58.19,
+        36.8,
+        -33.6
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        0,
+        42.7,
+        -46.2
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        -53,
+        68.8,
+        -30.6
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        0,
+        68.8,
+        61.2
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-11",
+      "explode": [
+        53,
+        68.8,
+        -30.6
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-12",
+      "explode": [
+        -85.09,
+        36.8,
+        -19.5
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        -59.43,
+        36.8,
+        -63.94
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        59.43,
+        36.8,
+        -63.94
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        85.09,
+        36.8,
+        -19.5
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        25.65,
+        36.8,
+        83.44
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-17",
+      "explode": [
+        -25.65,
+        36.8,
+        83.44
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-18",
+      "explode": [
+        -104.75,
+        38,
+        -3.01
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-19",
+      "explode": [
+        -54.98,
+        38.8,
+        -89.21
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-20",
+      "explode": [
+        -49.78,
+        38,
+        92.22
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-21",
+      "explode": [
+        49.78,
+        38,
+        92.22
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-22",
+      "explode": [
+        104.75,
+        38,
+        -3.01
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-23",
+      "explode": [
+        54.98,
+        38,
+        -89.21
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-24",
+      "explode": [
+        0,
+        80,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-25",
+      "explode": [
+        0,
+        119,
+        50.4
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-26",
+      "explode": [
+        -50,
+        130,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-27",
+      "explode": [
+        86.44,
+        0,
+        50.28
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-28",
+      "explode": [
+        50,
+        130,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "carbon",
+      "color": null
+    },
+    {
+      "node": "frame-part-29",
+      "explode": [
+        0,
+        105,
+        -19.04
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-30",
+      "explode": [
+        0,
+        85,
+        6.89
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-31",
+      "explode": [
+        -14.17,
+        -72,
+        27.41
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "none",
+      "color": "#000000",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-32",
+      "explode": [
+        14.17,
+        -72,
+        27.41
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "none",
+      "color": "#000000",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-33",
+      "explode": [
+        -14.17,
+        -72,
+        -27.41
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "none",
+      "color": "#000000",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-34",
+      "explode": [
+        14.17,
+        -72,
+        -27.41
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "none",
+      "color": "#000000",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-35",
+      "explode": [
+        -86.44,
+        0,
+        50.28
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-36",
+      "explode": [
+        -0.32,
+        0,
+        -100
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-37",
+      "explode": [
+        81.22,
+        100,
+        -46.9
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-38",
+      "explode": [
+        -81.22,
+        100,
+        -46.9
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-39",
+      "explode": [
+        0,
+        100,
+        93.78
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "sintered-nylon",
+      "color": "#25292b"
+    },
+    {
+      "node": "frame-part-40",
+      "explode": [
+        -47.28,
+        100.8,
+        -27.3
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-41",
+      "explode": [
+        47.28,
+        100.8,
+        -27.3
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    },
+    {
+      "node": "frame-part-42",
+      "explode": [
+        0,
+        100.8,
+        54.6
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "material": "metal",
+      "color": null
+    }
+  ]
+}

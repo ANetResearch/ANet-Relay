@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "fr7-hury-remake",
+  "name": "FR7",
+  "tag": "7-inch DC",
+  "status": "published",
+  "summary": "FR7 是 7 寸 DC 结构 FPV 机架，轴距 328 mm，包含 17 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、交互式 3D 模型与同步直线拆解；未经核实的其他资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": ""
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 6.467939439650705
+  },
+  "sourceAxes": {
+    "vertical": "z"
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 17,
+    "categories": {
+      "standoff": 8,
+      "plate": 3,
+      "fixture": 2,
+      "arm": 4
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 328,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 7,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "20\\28",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        115.667526,
+        -118.5,
+        3
+      ],
+      [
+        -77.311748,
+        -146.5,
+        3
+      ],
+      [
+        115.667526,
+        118.5,
+        3
+      ],
+      [
+        -77.311748,
+        146.5,
+        3
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      8.859277744181285e-33,
+      1
+    ],
+    "front": [
+      -1,
+      0,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-17",
+      "mesh": "16.0.120",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-01",
+      "mesh": "0.0.218",
+      "triangle": 0
+    }
+  }
+}

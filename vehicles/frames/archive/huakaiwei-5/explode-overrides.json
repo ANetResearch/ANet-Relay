@@ -1,0 +1,345 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "camera-mount",
+      "label": "右镜头座",
+      "explode": [
+        12,
+        22,
+        4
+      ],
+      "stage": 1,
+      "material": "printed-plastic",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": "#d9d5cb",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "category": "camera-mount",
+      "label": "左镜头座",
+      "explode": [
+        -12,
+        22,
+        4
+      ],
+      "stage": 1,
+      "material": "printed-plastic",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": "#d9d5cb",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "category": "plate",
+      "label": "上层主板",
+      "explode": [
+        0,
+        0,
+        20
+      ],
+      "stage": 2,
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "standoff",
+      "label": "右前减震柱",
+      "material": "rubber",
+      "explode": [
+        18,
+        26,
+        4
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-05",
+      "category": "standoff",
+      "label": "左前减震柱",
+      "material": "rubber",
+      "explode": [
+        -18,
+        26,
+        4
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-06",
+      "category": "standoff",
+      "label": "右后减震柱",
+      "material": "rubber",
+      "explode": [
+        18,
+        26,
+        4
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-07",
+      "category": "standoff",
+      "label": "左后减震柱",
+      "material": "rubber",
+      "explode": [
+        -18,
+        26,
+        4
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-08",
+      "category": "fixture",
+      "label": "镜头座固定片",
+      "explode": [
+        0,
+        24,
+        6
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4
+    },
+    {
+      "node": "frame-part-09",
+      "category": "plate",
+      "label": "下层主板",
+      "explode": [
+        0,
+        0,
+        -18
+      ],
+      "stage": 2,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "category": "fixture",
+      "label": "中心定位柱",
+      "explode": [
+        0,
+        14,
+        0
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-11",
+      "category": "fixture",
+      "label": "中心锁扣",
+      "explode": [
+        0,
+        -12,
+        0
+      ],
+      "stage": 0
+    },
+    {
+      "node": "frame-part-12",
+      "category": "standoff",
+      "label": "右后短螺柱",
+      "explode": [
+        12,
+        -18,
+        0
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：20 mm\n外径：5.2 mm"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "category": "standoff",
+      "label": "左后螺柱",
+      "explode": [
+        -12,
+        -18,
+        0
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*28mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "category": "standoff",
+      "label": "右后螺柱",
+      "explode": [
+        12,
+        -18,
+        0
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：28 mm\n外径：5.2 mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "category": "standoff",
+      "label": "右后支撑件",
+      "explode": [
+        14,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "material": "printed-plastic",
+      "color": "#d9d5cb",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-16",
+      "category": "standoff",
+      "label": "左后支撑件",
+      "explode": [
+        -14,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "material": "printed-plastic",
+      "color": "#d9d5cb",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-17",
+      "category": "plate",
+      "label": "中板",
+      "explode": [
+        0,
+        0,
+        6
+      ],
+      "stage": 2,
+      "note": {
+        "title": "中板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "category": "arm",
+      "label": "右前机臂",
+      "explode": [
+        24,
+        16,
+        0
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-19",
+      "category": "arm",
+      "label": "左前机臂",
+      "explode": [
+        -24,
+        16,
+        0
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-20",
+      "category": "arm",
+      "label": "右后机臂",
+      "explode": [
+        22,
+        -20,
+        0
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-21",
+      "category": "arm",
+      "label": "左后机臂",
+      "explode": [
+        -22,
+        -20,
+        0
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    }
+  ]
+}

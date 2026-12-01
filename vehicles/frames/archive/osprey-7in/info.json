@@ -1,0 +1,163 @@
+{
+  "id": "osprey-7in",
+  "name": "鱼鹰",
+  "alternateName": "Osprey",
+  "tag": "7-inch Hexacopter",
+  "status": "published",
+  "summary": "鱼鹰 7 寸六轴 FPV 机架，轴距 420 mm，包含 42 个源模型实体，其中 38 个当前可见可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、交互式 3D 模型与部件拆解；未核实的工程信息继续标记为“待补充”。",
+  "construction": {
+    "primaryMaterial": "待补充",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "Paul",
+    "authorUrl": "https://space.bilibili.com/670578093?spm_id_from=333.788.upinfo.detail.click",
+    "url": "https://pan.baidu.com/s/1x6fHdpYGN2BZIyCRK0xOuQ?pwd=bqbv",
+    "accessCode": "bqbv"
+  },
+  "photos": [
+    {
+      "src": "预览1.jpg",
+      "alt": "鱼鹰六轴 FPV 机架户外完整装机",
+      "caption": "鱼鹰六轴机架户外完整装机实拍"
+    }
+  ],
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 7.400819166348882
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 38,
+    "categories": {
+      "arm": 3,
+      "plate": 4,
+      "fixture": 31
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "6轴",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 420,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 7,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "22\\15",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -209.971642,
+        5,
+        1.385
+      ],
+      [
+        -103.786376,
+        5,
+        -182.533276
+      ],
+      [
+        -106.185266,
+        5,
+        181.148276
+      ],
+      [
+        106.185266,
+        5,
+        181.148276
+      ],
+      [
+        209.971642,
+        5,
+        1.385
+      ],
+      [
+        103.786376,
+        5,
+        -182.533276
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      3.081487911019578e-33,
+      1,
+      2.220446049250313e-16
+    ],
+    "front": [
+      3.5985103785662905e-14,
+      2.220446049250313e-16,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.145",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-24",
+      "mesh": "23.0.104",
+      "triangle": 0
+    }
+  }
+}

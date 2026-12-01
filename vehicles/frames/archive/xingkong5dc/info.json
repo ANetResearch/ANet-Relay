@@ -1,0 +1,148 @@
+{
+  "id": "xingkong5dc",
+  "name": "行空 5 DC",
+  "tag": "5-inch DC",
+  "status": "published",
+  "summary": "行空 5 寸 DC 版本机架，采用前后不对称的机臂布局。",
+  "description": "支持完整装配状态预览与独立实体拆解；拆解路径将根据 DC 机架的实际部件位置单独调整。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "行硿",
+    "authorUrl": "https://space.bilibili.com/1300744466/",
+    "url": "https://pan.baidu.com/s/10xRfmbxCn28AaPubij9LNA?pwd=m3rm",
+    "accessCode": "m3rm"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.31389255529446
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 23,
+    "categories": {
+      "arm": 4,
+      "plate": 3,
+      "camera-mount": 2,
+      "fixture": 2,
+      "rivet-nut": 6,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "221",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "23",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "21.5",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        75.19345,
+        -60.453302,
+        123.818961
+      ],
+      [
+        75.19345,
+        -60.453302,
+        -50.177484
+      ],
+      [
+        -61.558327,
+        -60.453302,
+        -50.177484
+      ],
+      [
+        -61.558327,
+        -60.453302,
+        123.818961
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      -1,
+      0,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-03",
+      "mesh": "2.0.119",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-04",
+      "mesh": "3.0.54",
+      "triangle": 0
+    }
+  }
+}

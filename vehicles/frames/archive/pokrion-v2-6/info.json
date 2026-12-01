@@ -1,0 +1,143 @@
+{
+  "id": "pokrion-v2-6",
+  "name": "POKRION V2.6",
+  "tag": "3-inch Rocket",
+  "status": "published",
+  "summary": "POKRION V2.6 3 寸火箭型 FPV 机架，轴距 129.5 mm，包含 14 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、交互式 3D 模型与部件拆解；未核实的工程信息继续标记为“待补充”。",
+  "construction": {
+    "primaryMaterial": "待补充",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "POK-RC",
+    "authorUrl": "https://space.bilibili.com/3546745149590441?spm_id_from=333.337.search-card.all.click",
+    "url": "https://www.wolai.com/sunnyfpv/8pkbCPSQABSrC4NgwgpMuf"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 3.9803861746438223
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 14,
+    "categories": {
+      "arm": 1,
+      "plate": 2,
+      "fixture": 11
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "火箭",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 129.5,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "3",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "12",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 11,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "12-16",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "z"
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        1.657231,
+        69.15919,
+        27.173866
+      ],
+      [
+        -63.051754,
+        4.450231,
+        26.863769
+      ],
+      [
+        66.566165,
+        4.450231,
+        26.863769
+      ],
+      [
+        1.657231,
+        -60.458729,
+        27.173866
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      -1.942752903491553e-16,
+      0.000003132899845825765,
+      -0.9999999999950926
+    ],
+    "front": [
+      1,
+      -4.37826319202422e-15,
+      -1.94289007010188e-16
+    ],
+    "bottom": {
+      "node": "frame-part-09",
+      "mesh": "8.0.54",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-09",
+      "mesh": "8.0.0",
+      "triangle": 0
+    }
+  }
+}

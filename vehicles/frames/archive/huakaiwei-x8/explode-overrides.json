@@ -1,0 +1,1469 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "hardware",
+      "label": "前部连接件 1",
+      "material": "metal",
+      "explode": [
+        9,
+        11,
+        50
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "category": "hardware",
+      "label": "前部连接件 2",
+      "material": "metal",
+      "explode": [
+        -9,
+        11,
+        50
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "category": "hardware",
+      "label": "前部连接件 3",
+      "material": "metal",
+      "explode": [
+        8,
+        11,
+        65
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "hardware",
+      "label": "前部连接件 4",
+      "material": "metal",
+      "explode": [
+        -8,
+        11,
+        65
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "category": "hardware",
+      "label": "前部连接件 5",
+      "material": "metal",
+      "explode": [
+        8,
+        11,
+        65
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "category": "hardware",
+      "label": "前部连接件 6",
+      "material": "metal",
+      "explode": [
+        -8,
+        11,
+        65
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "category": "hardware",
+      "label": "前部连接件 7",
+      "material": "metal",
+      "explode": [
+        -5,
+        13,
+        50
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "category": "hardware",
+      "label": "前部连接件 8",
+      "material": "metal",
+      "explode": [
+        5,
+        13,
+        50
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0,
+        "end": 1,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "category": "standoff",
+      "label": "云台减震球 1",
+      "material": "rubber",
+      "explode": [
+        -30,
+        -3,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "category": "standoff",
+      "label": "云台减震球 2",
+      "material": "rubber",
+      "explode": [
+        30,
+        -2,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "category": "standoff",
+      "label": "云台减震球 3",
+      "material": "rubber",
+      "explode": [
+        -20,
+        25,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "category": "standoff",
+      "label": "云台减震球 4",
+      "material": "rubber",
+      "explode": [
+        20,
+        25,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "category": "standoff",
+      "label": "云台减震球 5",
+      "material": "rubber",
+      "explode": [
+        -30,
+        -20,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "category": "standoff",
+      "label": "云台减震球 6",
+      "material": "rubber",
+      "explode": [
+        30,
+        -20,
+        25
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": "#315f8c",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "category": "standoff",
+      "label": "机身螺柱 1",
+      "material": "metal",
+      "explode": [
+        -3,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "category": "standoff",
+      "label": "机身螺柱 2",
+      "material": "metal",
+      "explode": [
+        3,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "category": "standoff",
+      "label": "机身螺柱 3",
+      "material": "metal",
+      "explode": [
+        -1,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "category": "standoff",
+      "label": "机身螺柱 4",
+      "material": "metal",
+      "explode": [
+        1,
+        -16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-19",
+      "category": "standoff",
+      "label": "机身螺柱 5",
+      "material": "metal",
+      "explode": [
+        -3,
+        16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-20",
+      "category": "standoff",
+      "label": "机身螺柱 6",
+      "material": "metal",
+      "explode": [
+        3,
+        16,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-21",
+      "category": "standoff",
+      "label": "机身螺柱 7",
+      "material": "metal",
+      "explode": [
+        -13,
+        10,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-22",
+      "category": "standoff",
+      "label": "机身螺柱 8",
+      "material": "metal",
+      "explode": [
+        13,
+        10,
+        0
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-23",
+      "category": "motor-mount",
+      "label": "上层电机固定板 1",
+      "material": "carbon",
+      "explode": [
+        40,
+        -40,
+        14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-24",
+      "category": "motor-mount",
+      "label": "上层电机固定板 2",
+      "material": "carbon",
+      "explode": [
+        -40,
+        -40,
+        14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-25",
+      "category": "motor-mount",
+      "label": "上层电机固定板 3",
+      "material": "carbon",
+      "explode": [
+        40,
+        40,
+        14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-26",
+      "category": "motor-mount",
+      "label": "上层电机固定板 4",
+      "material": "carbon",
+      "explode": [
+        -40,
+        40,
+        14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-27",
+      "category": "motor-mount",
+      "label": "下层电机固定板 5",
+      "material": "carbon",
+      "explode": [
+        40,
+        40,
+        -14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-28",
+      "category": "motor-mount",
+      "label": "下层电机固定板 6",
+      "material": "carbon",
+      "explode": [
+        -40,
+        40,
+        -14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-29",
+      "category": "motor-mount",
+      "label": "下层电机固定板 7",
+      "material": "carbon",
+      "explode": [
+        -40,
+        -40,
+        -14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-30",
+      "category": "motor-mount",
+      "label": "下层电机固定板 8",
+      "material": "carbon",
+      "explode": [
+        40,
+        -40,
+        -14
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-31",
+      "category": "hardware",
+      "label": "机臂固定铝块 1",
+      "material": "metal",
+      "explode": [
+        8,
+        50,
+        4
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-32",
+      "category": "hardware",
+      "label": "机臂固定铝块 2",
+      "material": "metal",
+      "explode": [
+        -8,
+        50,
+        4
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-33",
+      "category": "hardware",
+      "label": "机臂固定铝块 3",
+      "material": "metal",
+      "explode": [
+        -6,
+        -11,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-34",
+      "category": "hardware",
+      "label": "机臂固定铝块 4",
+      "material": "metal",
+      "explode": [
+        6,
+        -11,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-35",
+      "category": "hardware",
+      "label": "机臂固定铝块 5",
+      "material": "metal",
+      "explode": [
+        9,
+        13,
+        -8
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "timed",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      }
+    },
+    {
+      "node": "frame-part-36",
+      "category": "hardware",
+      "label": "机臂固定铝块 6",
+      "material": "metal",
+      "explode": [
+        -9,
+        13,
+        -8
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-37",
+      "category": "hardware",
+      "label": "机臂固定铝块 7",
+      "material": "metal",
+      "explode": [
+        -13,
+        -10,
+        -8
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "damped",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      },
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-38",
+      "category": "hardware",
+      "label": "机臂固定铝块 8",
+      "material": "metal",
+      "explode": [
+        13,
+        -10,
+        -8
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "animation": {
+        "mode": "timed",
+        "start": 0.24,
+        "end": 0.9,
+        "easing": "smoothstep"
+      }
+    },
+    {
+      "node": "frame-part-39",
+      "category": "hardware",
+      "label": "前部支撑件 1",
+      "material": "metal",
+      "explode": [
+        10,
+        40,
+        15
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-40",
+      "category": "hardware",
+      "label": "前部支撑件 2",
+      "material": "metal",
+      "explode": [
+        -10,
+        40,
+        15
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-41",
+      "category": "arm",
+      "label": "右侧机臂加强杆",
+      "material": "carbon",
+      "explode": [
+        50,
+        0,
+        4
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-42",
+      "category": "arm",
+      "label": "左侧机臂加强杆",
+      "material": "carbon",
+      "explode": [
+        -50,
+        0,
+        4
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-43",
+      "category": "arm",
+      "label": "左后机臂",
+      "material": "carbon",
+      "explode": [
+        -34,
+        -38,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-44",
+      "category": "arm",
+      "label": "右后机臂",
+      "material": "carbon",
+      "explode": [
+        40,
+        -40,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-45",
+      "category": "arm",
+      "label": "右前机臂",
+      "material": "carbon",
+      "explode": [
+        32,
+        40,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-46",
+      "category": "arm",
+      "label": "左前机臂",
+      "material": "carbon",
+      "explode": [
+        -40,
+        40,
+        0
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-47",
+      "category": "camera-mount",
+      "label": "左相机侧板",
+      "material": "carbon",
+      "explode": [
+        -40,
+        18,
+        60
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-48",
+      "category": "camera-mount",
+      "label": "右相机侧板",
+      "material": "carbon",
+      "explode": [
+        40,
+        18,
+        60
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-49",
+      "category": "plate",
+      "label": "中层主板",
+      "material": "carbon",
+      "explode": [
+        0,
+        0,
+        10
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-50",
+      "category": "plate",
+      "label": "上层前板",
+      "material": "carbon",
+      "explode": [
+        0,
+        0,
+        40
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-51",
+      "category": "plate",
+      "label": "底层主板",
+      "material": "carbon",
+      "explode": [
+        0,
+        0,
+        -34
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-52",
+      "category": "camera-mount",
+      "label": "尾部固定件",
+      "material": "plastic",
+      "explode": [
+        0,
+        -22,
+        4
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-53",
+      "category": "plate",
+      "label": "顶部相机板",
+      "material": "carbon",
+      "explode": [
+        0,
+        10,
+        80
+      ],
+      "stage": 2,
+      "damping": 3.7,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "animation": {
+        "mode": "damped",
+        "start": 0.13,
+        "end": 0.55,
+        "easing": "smoothstep"
+      },
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-54",
+      "category": "plate",
+      "label": "中心加强板",
+      "material": "rubber",
+      "explode": [
+        0,
+        1,
+        40
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-55",
+      "category": "arm",
+      "label": "上层机臂连接板 1",
+      "material": "carbon",
+      "explode": [
+        24,
+        -18,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-56",
+      "category": "arm",
+      "label": "上层机臂连接板 2",
+      "material": "carbon",
+      "explode": [
+        -24,
+        -18,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-57",
+      "category": "arm",
+      "label": "上层机臂连接板 3",
+      "material": "carbon",
+      "explode": [
+        -23,
+        20,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-58",
+      "category": "arm",
+      "label": "上层机臂连接板 4",
+      "material": "carbon",
+      "explode": [
+        23,
+        20,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-59",
+      "category": "arm",
+      "label": "下层机臂连接板 5",
+      "material": "carbon",
+      "explode": [
+        24,
+        -18,
+        -10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-60",
+      "category": "arm",
+      "label": "下层机臂连接板 6",
+      "material": "carbon",
+      "explode": [
+        -24,
+        -18,
+        -10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-61",
+      "category": "arm",
+      "label": "下层机臂连接板 7",
+      "material": "carbon",
+      "explode": [
+        -23,
+        19,
+        -10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-62",
+      "category": "arm",
+      "label": "下层机臂连接板 8",
+      "material": "carbon",
+      "explode": [
+        23,
+        19,
+        -10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "hidden": true
+    },
+    {
+      "node": "frame-part-63",
+      "category": "camera-mount",
+      "label": "右相机固定片",
+      "material": "carbon",
+      "explode": [
+        12,
+        15,
+        95
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-64",
+      "category": "camera-mount",
+      "label": "左相机固定片",
+      "material": "carbon",
+      "explode": [
+        -12,
+        15,
+        95
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-65",
+      "category": "hardware",
+      "label": "底部定位销",
+      "material": "metal",
+      "explode": [
+        0,
+        12,
+        -10
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "hidden": true
+    }
+  ]
+}

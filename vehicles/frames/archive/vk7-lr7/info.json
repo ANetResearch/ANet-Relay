@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "vk7-lr7",
+  "name": "VK7-LR7",
+  "tag": "100° Wide X Long Range",
+  "status": "published",
+  "summary": "VK7-LR7 是 AT-FPV 设计的 100° 宽 X 长航程 FPV 机架,轴距 300 mm,包含 15 个可拆分部件。",
+  "description": "档案包含用户提供的新版 STEP 源文件、可核实参数和交互式 3D 模型；桨寸、开源状态、许可、部件分类与拆解视觉验收保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": "",
+    "author": "AT-FPV",
+    "authorUrl": "https://www.douyin.com/user/MS4wLjABAAAAn_-CC8jwl80ayiBmf5EJBTY48IeXRvVII5aDYTmCNfk1vU0vcPUYPk1ZCz4hvqVZ?from_tab_name=main",
+    "license": "待补充"
+  },
+  "defaultView": {
+    "pitchDegrees": 0,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 5.3861442155612504
+  },
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 15,
+    "categories": {
+      "fixture": 3,
+      "plate": 3,
+      "standoff": 9
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(100°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "300",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "7",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "上22\\下25",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -163.588122,
+        -13.62732,
+        1096.043141
+      ],
+      [
+        -163.588122,
+        -13.62732,
+        903.206859
+      ],
+      [
+        66.22521,
+        -13.62732,
+        1096.043141
+      ],
+      [
+        66.22521,
+        -13.62732,
+        903.206859
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      0,
+      0,
+      1
+    ],
+    "bottom": {
+      "node": "frame-part-05",
+      "mesh": "4.0.54",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-06",
+      "mesh": "5.0.109",
+      "triangle": 0
+    }
+  }
+}

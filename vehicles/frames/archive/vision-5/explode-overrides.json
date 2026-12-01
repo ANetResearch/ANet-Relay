@@ -1,0 +1,308 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-17",
+      "explode": [
+        -1.2819444926973417e-17,
+        -5.315526897967797e-18,
+        -20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "carbon",
+      "note": {
+        "title": "核心锁",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        -27.035713951398794,
+        -65.33812188254375,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-04",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        -65.33812188254377,
+        27.03571395139874,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-04",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        27.035713951398794,
+        65.33812188254375,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-04",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        65.33812188254377,
+        -27.03571395139874,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-04",
+      "lineColor": "#ffffff",
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        20.389887563345773,
+        3.041789794531881,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        -16.559646770231332,
+        -12.279173377926156,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*22mm"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        0.33821839939198917,
+        -26.923699751600125,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        18.81298556618047,
+        -19.26321816537106,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "explode": [
+        -21.111130042049204,
+        24.805648315407673,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "explode": [
+        -2.636362875260682,
+        32.46612990163668,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-01",
+      "explode": [
+        22.981444758686987,
+        -55.4243015003655,
+        -30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        7.660481586228995,
+        -18.4747671667885,
+        -15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "\"分头行动\"底座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        -13.856075375091379,
+        -5.745361189671749,
+        20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        13.856075375091383,
+        5.74536118967175,
+        20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "note": {
+        "title": "中板",
+        "body": ""
+      }
+    }
+  ]
+}

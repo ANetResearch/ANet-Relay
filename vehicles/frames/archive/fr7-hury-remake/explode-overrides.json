@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "parts": [
+    {
+      "node": "frame-part-02",
+      "material": "printed-plastic",
+      "color": "#d9d5cb",
+      "explode": [
+        0,
+        -40,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-01",
+      "material": "printed-plastic",
+      "color": "#d9d5cb",
+      "explode": [
+        0,
+        40,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "material": "metal",
+      "color": "#687277",
+      "explode": [
+        0,
+        -25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "material": "metal",
+      "color": "#687277",
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "color": "#687277",
+      "explode": [
+        20,
+        -20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "color": "#687277",
+      "explode": [
+        20,
+        -20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "color": "#687277",
+      "explode": [
+        20,
+        20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "color": "#687277",
+      "explode": [
+        20,
+        20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "color": "#687277",
+      "explode": [
+        0,
+        -20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*28mm"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "color": "#687277",
+      "explode": [
+        0,
+        20,
+        35
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*28mm"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "explode": [
+        0,
+        0,
+        70
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "note": {
+        "title": "中板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "note": {
+        "title": "机臂",
+        "body": "厚度：6 mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "note": {
+        "title": "机臂",
+        "body": "厚度：6 mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "note": {
+        "title": "机臂",
+        "body": "厚度：6 mm"
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "note": {
+        "title": "机臂",
+        "body": "厚度：6 mm"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    }
+  ]
+}

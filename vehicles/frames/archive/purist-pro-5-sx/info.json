@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "purist-pro-5-sx",
+  "name": "PURIST Pro 5 SX",
+  "tag": "5-inch 104° Wide X",
+  "status": "published",
+  "summary": "PURIST Pro 5 SX 是 5 寸 104° 宽 X FPV 机架，轴距 226 mm，包含 19 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、交互式 3D 模型与同步直线拆解；设计师和开源资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": ""
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.510345047226059
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 18,
+    "categories": {
+      "standoff": 6,
+      "fixture": 5,
+      "plate": 3,
+      "arm": 4
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(104°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 226,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 5,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "30\\21.5",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -90,
+        -70,
+        7.25
+      ],
+      [
+        90,
+        -70,
+        7.25
+      ],
+      [
+        90,
+        70,
+        7.25
+      ],
+      [
+        -90,
+        70,
+        7.25
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-08",
+      "mesh": "7.0.150",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-09",
+      "mesh": "8.0.178",
+      "triangle": 0
+    }
+  }
+}

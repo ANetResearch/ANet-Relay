@@ -1,0 +1,364 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "plate",
+      "label": "下板",
+      "explode": [
+        0,
+        -52,
+        0
+      ],
+      "stage": 2,
+      "material": "carbon",
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "底板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "category": "fixture",
+      "label": "镜头座固定片",
+      "explode": [
+        -22,
+        0,
+        0
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-03",
+      "category": "plate",
+      "label": "中板",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": 2,
+      "note": {
+        "title": "中板",
+        "body": "厚度：2 mm"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "arm",
+      "label": "机臂 3（左下）",
+      "explode": [
+        -42,
+        0,
+        30
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "category": "fixture",
+      "label": "核心锁",
+      "explode": [
+        0,
+        -30,
+        0
+      ],
+      "stage": 1
+    },
+    {
+      "node": "frame-part-06",
+      "category": "arm",
+      "label": "机臂 1（右上）",
+      "explode": [
+        42,
+        0,
+        -30
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "category": "arm",
+      "label": "机臂 2（右下）",
+      "explode": [
+        42,
+        0,
+        30
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "category": "arm",
+      "label": "机臂 4（左上）",
+      "explode": [
+        -42,
+        0,
+        -30
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "category": "camera-mount",
+      "label": "左镜头座",
+      "explode": [
+        -30,
+        18,
+        -22
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": "#637078",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "category": "camera-mount",
+      "label": "右镜头座",
+      "explode": [
+        -30,
+        18,
+        22
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": "#637078",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "category": "rivet-nut",
+      "label": "压铆螺母 1",
+      "explode": [
+        -7,
+        12,
+        5
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "category": "rivet-nut",
+      "label": "压铆螺母 2",
+      "explode": [
+        -7,
+        12,
+        -5
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "category": "rivet-nut",
+      "label": "压铆螺母 3",
+      "explode": [
+        7,
+        12,
+        5
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "category": "rivet-nut",
+      "label": "压铆螺母 4",
+      "explode": [
+        7,
+        12,
+        -5
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "category": "standoff",
+      "label": "螺柱 1",
+      "explode": [
+        -12,
+        24,
+        -8
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-16",
+      "category": "standoff",
+      "label": "螺柱 2",
+      "explode": [
+        12,
+        24,
+        -8
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "category": "standoff",
+      "label": "螺柱 3",
+      "explode": [
+        12,
+        24,
+        8
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "category": "standoff",
+      "label": "螺柱 4",
+      "explode": [
+        16,
+        24,
+        -4
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-19",
+      "category": "standoff",
+      "label": "螺柱 5",
+      "explode": [
+        -12,
+        24,
+        8
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-20",
+      "category": "standoff",
+      "label": "螺柱 6",
+      "explode": [
+        16,
+        24,
+        4
+      ],
+      "stage": 0,
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-21",
+      "category": "plate",
+      "label": "上板",
+      "explode": [
+        0,
+        52,
+        0
+      ],
+      "stage": 2,
+      "note": {
+        "title": "顶板",
+        "body": "厚度：2 mm"
+      }
+    },
+    {
+      "node": "frame-part-22",
+      "category": "rivet-nut",
+      "label": "压铆螺母 5",
+      "explode": [
+        8,
+        12,
+        -2
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-23",
+      "category": "rivet-nut",
+      "label": "压铆螺母 6",
+      "explode": [
+        8,
+        12,
+        2
+      ],
+      "stage": 0,
+      "note": {
+        "title": "压铆螺母",
+        "body": ""
+      }
+    }
+  ]
+}

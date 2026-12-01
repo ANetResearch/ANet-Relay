@@ -1,0 +1,559 @@
+{
+  "source": "source.step",
+  "model": "model.glb",
+  "generatedAt": "2026-08-09T17:42:27.054Z",
+  "partCount": 16,
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "frame-part-01",
+      "mesh": 0,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          0,
+          33,
+          0.85
+        ],
+        "size": [
+          20,
+          24,
+          16.82
+        ]
+      },
+      "explode": [
+        0,
+        7.13,
+        35
+      ],
+      "label": "镜头座 / 固定件 1",
+      "description": "机架固定件，拆解时沿垂直方向展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-2",
+      "node": "frame-part-02",
+      "mesh": 1,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          -0.29,
+          7
+        ],
+        "size": [
+          81.26,
+          84.58,
+          2
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        55
+      ],
+      "label": "顶板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-3",
+      "node": "frame-part-03",
+      "mesh": 2,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          0,
+          -48.49,
+          4
+        ],
+        "size": [
+          201.6,
+          96.98,
+          4
+        ]
+      },
+      "explode": [
+        0,
+        -75,
+        -3.94
+      ],
+      "label": "机臂 1",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-4",
+      "node": "frame-part-04",
+      "mesh": 3,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          0,
+          47.96,
+          4
+        ],
+        "size": [
+          204.35,
+          95.92,
+          4
+        ]
+      },
+      "explode": [
+        0,
+        75,
+        -5.02
+      ],
+      "label": "机臂 2",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-5",
+      "node": "frame-part-05",
+      "mesh": 4,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -11,
+          -8,
+          -10.78
+        ],
+        "size": [
+          2,
+          168,
+          32.44
+        ]
+      },
+      "explode": [
+        52.81,
+        0,
+        43.31
+      ],
+      "label": "螺柱 1",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-6",
+      "node": "frame-part-06",
+      "mesh": 5,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -14.5,
+          33.25,
+          -14.29
+        ],
+        "size": [
+          5,
+          90.09,
+          27.42
+        ]
+      },
+      "explode": [
+        40.79,
+        0,
+        42.47
+      ],
+      "label": "螺柱 2",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-7",
+      "node": "frame-part-07",
+      "mesh": 6,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          0,
+          -53.5,
+          1.33
+        ],
+        "size": [
+          20,
+          47,
+          16.66
+        ]
+      },
+      "explode": [
+        18.77,
+        0,
+        39.09
+      ],
+      "label": "螺柱 3",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-8",
+      "node": "frame-part-08",
+      "mesh": 7,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          -0.53,
+          1
+        ],
+        "size": [
+          83.85,
+          85.75,
+          2
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        -25
+      ],
+      "label": "底板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-9",
+      "node": "frame-part-09",
+      "mesh": 8,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -21.29,
+          -21.4,
+          -21.77
+        ],
+        "size": [
+          10.58,
+          21.07,
+          6.02
+        ]
+      },
+      "explode": [
+        -5.58,
+        0,
+        27.65
+      ],
+      "label": "镜头座 / 固定件 2",
+      "description": "机架固定件，拆解时沿垂直方向展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-10",
+      "node": "frame-part-10",
+      "mesh": 9,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -25.69,
+          -12.69,
+          -13.92
+        ],
+        "size": [
+          27.39,
+          71.38,
+          27.83
+        ]
+      },
+      "explode": [
+        8.73,
+        -7.12,
+        48.97
+      ],
+      "label": "螺柱 4",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-11",
+      "node": "frame-part-11",
+      "mesh": 10,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          0,
+          -13.46,
+          -29.58
+        ],
+        "size": [
+          20,
+          117.58,
+          18.93
+        ]
+      },
+      "explode": [
+        40,
+        0,
+        -40
+      ],
+      "label": "螺柱 5",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-12",
+      "node": "frame-part-12",
+      "mesh": 11,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          0,
+          68.37,
+          -2.57
+        ],
+        "size": [
+          20,
+          7.75,
+          5.75
+        ]
+      },
+      "explode": [
+        0,
+        40,
+        40
+      ],
+      "label": "螺柱 6",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-13",
+      "node": "frame-part-13",
+      "mesh": 12,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          11,
+          -8,
+          -10.78
+        ],
+        "size": [
+          2,
+          168,
+          32.44
+        ]
+      },
+      "explode": [
+        62.1,
+        0,
+        41.31
+      ],
+      "label": "螺柱 7",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-14",
+      "node": "frame-part-14",
+      "mesh": 13,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          14.5,
+          33.25,
+          -14.29
+        ],
+        "size": [
+          5,
+          90.09,
+          27.42
+        ]
+      },
+      "explode": [
+        43.06,
+        0,
+        41.23
+      ],
+      "label": "螺柱 8",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-15",
+      "node": "frame-part-15",
+      "mesh": 14,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          21.29,
+          -21.4,
+          -21.77
+        ],
+        "size": [
+          10.58,
+          21.07,
+          6.02
+        ]
+      },
+      "explode": [
+        -14.82,
+        0,
+        26.84
+      ],
+      "label": "镜头座 / 固定件 3",
+      "description": "机架固定件，拆解时沿垂直方向展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-16",
+      "node": "frame-part-16",
+      "mesh": 15,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          25.69,
+          -12.69,
+          -13.92
+        ],
+        "size": [
+          27.39,
+          71.38,
+          27.83
+        ]
+      },
+      "explode": [
+        74.14,
+        0,
+        40
+      ],
+      "label": "螺柱 9",
+      "description": "连接结构的螺柱，按自身方向和同尺寸分组沿直线展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    }
+  ],
+  "schemaVersion": 2,
+  "motionPlan": {
+    "version": 3,
+    "profile": "synchronized-easing-v3",
+    "durationMs": 1500,
+    "easingPreset": "minimum-jerk"
+  }
+}

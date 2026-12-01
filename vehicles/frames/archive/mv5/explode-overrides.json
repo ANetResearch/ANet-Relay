@@ -1,0 +1,258 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "plate",
+      "label": "顶板",
+      "explode": [
+        0,
+        0,
+        10
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "material": "carbon",
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "category": "plate",
+      "label": "底板",
+      "explode": [
+        0,
+        0,
+        -35
+      ],
+      "stage": 2,
+      "damping": 3.4,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "category": "camera-mount",
+      "label": "右镜头座",
+      "material": "rubber",
+      "explode": [
+        10,
+        40,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "camera-mount",
+      "label": "左镜头座",
+      "material": "rubber",
+      "explode": [
+        -10,
+        40,
+        10
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "category": "camera-mount",
+      "label": "镜头座顶部 TPU 固定件",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        46
+      ],
+      "stage": 1,
+      "damping": 2.3,
+      "note": {
+        "title": "天线打印件",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "category": "hardware",
+      "label": "前部下连接螺柱",
+      "material": "metal",
+      "explode": [
+        0,
+        30,
+        -12
+      ],
+      "stage": 0,
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      },
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-07",
+      "category": "camera-mount",
+      "label": "右侧结构件",
+      "explode": [
+        42,
+        20,
+        34
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "material": "carbon",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "右镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "category": "camera-mount",
+      "label": "左侧结构件",
+      "explode": [
+        -42,
+        20,
+        34
+      ],
+      "stage": 1,
+      "damping": 3.4,
+      "material": "carbon",
+      "color": null,
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "左镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "category": "arm",
+      "label": "左后机臂",
+      "material": "printed-metal",
+      "explode": [
+        -42,
+        -42,
+        0
+      ],
+      "stage": 1,
+      "note": {
+        "title": "机臂",
+        "body": ""
+      },
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-10",
+      "category": "arm",
+      "label": "右后机臂",
+      "material": "printed-metal",
+      "explode": [
+        42,
+        -42,
+        0
+      ],
+      "stage": 1,
+      "note": null,
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-11",
+      "category": "arm",
+      "label": "左前机臂",
+      "material": "printed-metal",
+      "explode": [
+        -42,
+        42,
+        0
+      ],
+      "stage": 1,
+      "note": null,
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-12",
+      "category": "arm",
+      "label": "右前机臂",
+      "material": "printed-metal",
+      "explode": [
+        42,
+        42,
+        0
+      ],
+      "stage": 1,
+      "note": null,
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-13",
+      "category": "hardware",
+      "label": "顶部前连接杆",
+      "material": "metal",
+      "explode": [
+        0,
+        18,
+        30
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": null,
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-14",
+      "category": "hardware",
+      "label": "顶部后连接杆",
+      "material": "metal",
+      "explode": [
+        0,
+        -10,
+        20
+      ],
+      "stage": 0,
+      "damping": 3.4,
+      "note": null,
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    }
+  ]
+}

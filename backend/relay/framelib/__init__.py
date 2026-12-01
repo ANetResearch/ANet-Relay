@@ -3,7 +3,8 @@
 ``catalog.json`` (written by ``backend/tools/framelib_collect.py``) describes every frame: layout, wheelbase,
 propeller size, mounting patterns, the parts with their sizes, the motor positions in body axes, values
 measured from the model and a simulator frame. Models that may be redistributed ship under ``models/<id>/``;
-others are served when the operator has fetched them into ``<data dir>/framelib/<id>/model.glb``.
+the others are in the repository under ``vehicles/frames/archive/<id>/`` (served from a source checkout)
+or wherever the operator put them: ``<data dir>/framelib/<id>/model.glb``.
 
 Read-only: nothing here changes at runtime.
 """
@@ -17,6 +18,8 @@ from pathlib import Path
 from typing import Any
 
 HERE = Path(__file__).resolve().parent
+# the collected archive of a source checkout (every model); a packaged Relay has only models/
+ARCHIVE = HERE.parents[2] / "vehicles" / "frames" / "archive"
 CATALOG = HERE / "catalog.json"
 SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
 SUMMARY_KEYS = (
@@ -47,7 +50,7 @@ def model_path(fid: str, data_dir: Path | None = None) -> Path | None:
     """The GLB of a frame: shipped with Relay, else fetched by the operator into the data directory."""
     if not SAFE_ID.match(fid) or get(fid) is None:
         return None
-    for base in (HERE / "models", data_dir / "framelib" if data_dir is not None else None):
+    for base in (HERE / "models", data_dir / "framelib" if data_dir is not None else None, ARCHIVE):
         if base is not None and (base / fid / "model.glb").is_file():
             return base / fid / "model.glb"
     return None

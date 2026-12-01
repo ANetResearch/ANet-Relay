@@ -1,0 +1,309 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-11",
+      "material": "carbon",
+      "explode": [
+        0,
+        68,
+        40
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "material": "carbon",
+      "explode": [
+        0,
+        -49,
+        20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        -25,
+        30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#b59a65"
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        25,
+        30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#b59a65"
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        40,
+        25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*25mm"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "explode": [
+        -50,
+        0,
+        50
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5 mm"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        50,
+        0,
+        50
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5 mm"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        50,
+        0,
+        -50
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5 mm"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        -50,
+        0,
+        -50
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": "厚度：5 mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        -15,
+        25,
+        -20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*25mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        15,
+        25,
+        -20
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*25mm"
+      }
+    },
+    {
+      "node": "frame-part-01",
+      "material": "carbon",
+      "explode": [
+        0,
+        -25,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        0,
+        -45,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "中板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*25mm"
+      }
+    },
+    {
+      "node": "frame-part-17",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "长度：20 mm\n外径：3.5 mm"
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "yifei-nazgul5",
+  "name": "翼飞Nazgul5",
+  "tag": "5-inch DC",
+  "status": "published",
+  "summary": "翼飞Nazgul5 是 5 寸 DC 结构 FPV 机架,轴距 240 mm,包含 19 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、交互式 3D 模型与同步直线拆解；设计师和开源资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": "",
+    "author": "待补充"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.676043118161022
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 19,
+    "categories": {
+      "arm": 4,
+      "fixture": 6,
+      "plate": 3,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "240",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "23",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "21\\29",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -125.128406,
+        -9.243467,
+        1019.007436
+      ],
+      [
+        -318.118767,
+        134.75866,
+        1019.007436
+      ],
+      [
+        -125.127934,
+        134.75866,
+        1019.007436
+      ],
+      [
+        -318.118295,
+        -9.243467,
+        1019.007436
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      1.1102230246251565e-15,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-02",
+      "mesh": "1.0.48",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-03",
+      "mesh": "2.0.13",
+      "triangle": 0
+    }
+  }
+}

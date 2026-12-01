@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "heigou-5",
+  "name": "黑狗5",
+  "tag": "5-inch DC",
+  "status": "published",
+  "summary": "黑狗5 是 5 寸 DC 结构 FPV 机架,轴距 230 mm,包含 15 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数与交互式 3D 模型；设计师、开源资料、许可与拆解验收保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "url": "https://makerworld.com.cn/zh/models/1442507-hei-ge-fpvkai-yuan-hei-gou-5chuan-yue-ji-ji-jia?from=search#profileId-1567779",
+    "author": "黑哥",
+    "license": "待补充",
+    "authorUrl": "https://space.bilibili.com/335006341?spm_id_from=333.337.search-card.all.click"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.432024332160592
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 15,
+    "categories": {
+      "arm": 4,
+      "fixture": 2,
+      "plate": 3,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "230",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "35.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "21",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "23",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        124.246479,
+        -54.914582,
+        13.535797
+      ],
+      [
+        -63.542994,
+        -54.914582,
+        13.535797
+      ],
+      [
+        124.246479,
+        78.006471,
+        13.535797
+      ],
+      [
+        -63.542994,
+        78.006471,
+        13.535797
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      4.6222318665293654e-33,
+      -2.465190328815662e-32,
+      1
+    ],
+    "front": [
+      -2.0816681711721688e-17,
+      -1,
+      -2.465190328815662e-32
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.96",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-01",
+      "mesh": "0.0.84",
+      "triangle": 0
+    }
+  }
+}

@@ -22,9 +22,9 @@ GitHub Release notes for its tag.
 - `relay_frames` for agents (MCP and Copilot), `library_frames()` and
   `library_frame()` in the SDK.
 - `backend/tools/framelib_collect.py` collects and rebuilds the library.
-  Models ship only where the designer's licence allows redistribution (two,
-  with attribution); the rest are described with a link to where they are
-  published.
+  The collected files of all 35 frames (model, parts list, photos) are in
+  `vehicles/frames/archive/`; the installer carries the two models whose
+  licence allows redistribution, with attribution.
 
 ## [0.6.2] - 2026-11-25
 

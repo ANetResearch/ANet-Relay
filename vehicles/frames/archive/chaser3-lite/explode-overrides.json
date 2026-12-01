@@ -1,0 +1,203 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "category": "camera-mount",
+      "label": "镜头座上固定片",
+      "explode": [
+        0,
+        14,
+        -8
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "color": "#2e5d8f"
+    },
+    {
+      "node": "frame-part-02",
+      "category": "plate",
+      "label": "底板",
+      "explode": [
+        0,
+        -8,
+        0
+      ],
+      "stage": 2,
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "category": "plate",
+      "label": "上板",
+      "explode": [
+        0,
+        15,
+        0
+      ],
+      "stage": 2,
+      "note": {
+        "title": "顶板",
+        "body": "厚度：3 mm"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "category": "camera-mount",
+      "label": "右镜头座",
+      "explode": [
+        6,
+        0,
+        -18
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "category": "camera-mount",
+      "label": "左镜头座",
+      "explode": [
+        -6,
+        0,
+        -18
+      ],
+      "stage": 1,
+      "material": "metal",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "damping": 3.4,
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "category": "standoff",
+      "label": "支撑柱 1",
+      "explode": [
+        10,
+        0,
+        -12
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：14 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "category": "standoff",
+      "label": "支撑柱 2",
+      "explode": [
+        -9,
+        0,
+        12
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：14 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "category": "standoff",
+      "label": "支撑柱 3",
+      "explode": [
+        8,
+        0,
+        12
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：14 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "category": "standoff",
+      "label": "支撑柱 4",
+      "explode": [
+        -10,
+        0,
+        -12
+      ],
+      "stage": 0,
+      "material": "metal",
+      "color": "#b59a65",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "note": {
+        "title": "螺柱",
+        "body": "长度：14 mm\n外径：3.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "category": "camera-mount",
+      "label": "镜头座下固定片",
+      "explode": [
+        0,
+        -8,
+        -8
+      ],
+      "stage": 1,
+      "material": "metal",
+      "color": "#2e5d8f",
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

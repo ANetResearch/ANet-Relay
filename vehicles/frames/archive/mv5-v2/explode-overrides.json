@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "note": {
+        "title": "顶板",
+        "body": ""
+      },
+      "explode": [
+        0,
+        0,
+        40
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "note": {
+        "title": "螺柱",
+        "body": "长度：23 mm\n外径：5 mm"
+      },
+      "explode": [
+        0,
+        -30,
+        40
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "note": {
+        "title": "螺柱",
+        "body": "长度：23 mm\n外径：5 mm"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "note": {
+        "title": "机臂",
+        "body": ""
+      },
+      "lineColor": "#ffffff",
+      "noteGroup": "frame-part-06",
+      "material": "printed-metal",
+      "explode": [
+        -30,
+        -30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "note": null,
+      "lineColor": "#ffffff",
+      "noteGroup": "frame-part-06",
+      "material": "printed-metal",
+      "explode": [
+        30,
+        -30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "note": null,
+      "lineColor": "#ffffff",
+      "noteGroup": "frame-part-06",
+      "material": "printed-metal",
+      "explode": [
+        -30,
+        30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "note": null,
+      "lineColor": "#ffffff",
+      "noteGroup": "frame-part-06",
+      "material": "printed-metal",
+      "explode": [
+        30,
+        30,
+        15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "note": {
+        "title": "底板",
+        "body": ""
+      },
+      "explode": [
+        0,
+        0,
+        -15
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "material": "carbon",
+      "note": {
+        "title": "左镜头座",
+        "body": ""
+      },
+      "explode": [
+        -30,
+        0,
+        70
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "material": "carbon",
+      "note": {
+        "title": "右镜头座",
+        "body": ""
+      },
+      "explode": [
+        30,
+        0,
+        70
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "material": "rubber",
+      "explode": [
+        0,
+        0,
+        70
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "material": "rubber",
+      "explode": [
+        -15,
+        25,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "material": "rubber",
+      "explode": [
+        15,
+        25,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "hidden": true
+    }
+  ]
+}

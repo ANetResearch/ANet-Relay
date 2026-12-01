@@ -1,0 +1,164 @@
+{
+  "id": "huakaiwei-5",
+  "name": "华凯威 5 寸",
+  "tag": "5-inch DC",
+  "status": "published",
+  "summary": "华凯威 5 寸 DC 机架，轴距 227 mm，内部高度支持 21–28 mm。",
+  "description": "支持完整装配状态预览与独立实体拆解，采用分体式四机臂结构。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "photos": [
+    {
+      "src": "photos/source-01.jpg",
+      "thumbnail": "photos/source-01-thumb.webp",
+      "alt": "华凯威 5 寸正面装机实拍",
+      "caption": "正面装机实拍",
+      "position": "50% 50%"
+    },
+    {
+      "src": "photos/source-02.jpg",
+      "thumbnail": "photos/source-02-thumb.webp",
+      "alt": "华凯威 5 寸侧前方装机实拍",
+      "caption": "侧前方装机实拍",
+      "position": "50% 50%"
+    }
+  ],
+  "openSource": {
+    "status": "已开源",
+    "author": "华凯威",
+    "url": "https://pan.baidu.com/s/1yrFhf9x7MbbIsL0l98xwMQ?pwd=bw6t",
+    "accessCode": "bw6t",
+    "designerMessage": "机架优点：重量450g，加电池670g，续航10分钟/机架一阶共振220HZ/微dc结构兼具花飞手感/摄像头和gopro打印件双减震平台，摄像头采用吊装对称结构，完美滤波震动/图传天线快拆，可放包里不压天线/整机设计目的全为商拍服务/整机细长不臃肿，全封闭打印件防止商拍进灰尘。\n机架缺点：机头和摄像头云台机架采用petg打印，机头不耐炸，此机商拍用，不适合花飞练习。\n机架设备：飞塔采用翼飞60Amini飞塔，自带防打火和电容，飞机可以不用外接电容，电机2207，1900KV,桨叶5寸三叶2.8螺距，高kv低螺距桨叶飞行非常细腻，爆发迅速。图传只兼容04pro。摄像头减震球为大疆AVATA一代减震球。"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.416096626841782
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 21,
+    "categories": {
+      "arm": 4,
+      "plate": 3,
+      "camera-mount": 2,
+      "standoff": 9,
+      "fixture": 3
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "227",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "22.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "21.5",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "21\\28",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -640.001056,
+        -69.452087,
+        1.5
+      ],
+      [
+        -465.998944,
+        -69.452087,
+        1.5
+      ],
+      [
+        -460.996353,
+        70.018513,
+        1.5
+      ],
+      [
+        -645.003647,
+        70.018513,
+        1.5
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-09",
+      "mesh": "8.0.1",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-03",
+      "mesh": "2.0.13",
+      "triangle": 0
+    }
+  }
+}

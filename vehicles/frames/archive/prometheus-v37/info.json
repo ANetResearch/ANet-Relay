@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "prometheus-v37",
+  "name": "普罗米修斯",
+  "alternateName": "Prometheus v37",
+  "tag": "5-inch 104° Wide X",
+  "status": "published",
+  "summary": "普罗米修斯是一款 5 寸 104° 宽 X FPV 机架,轴距 225 mm,包含 19 个可拆分部件",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数和由当前工具链生成的交互式 3D 模型；设计师、开源资料、许可、缩略图与拆解验收保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": "",
+    "author": "待补充",
+    "license": "待补充"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.565638803156222
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 19,
+    "categories": {
+      "arm": 4,
+      "fixture": 4,
+      "plate": 3,
+      "standoff": 8
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(104°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "225",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "24\\35",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        88.748222,
+        -69.137566,
+        5
+      ],
+      [
+        -88.748222,
+        -69.137566,
+        5
+      ],
+      [
+        88.748222,
+        69.137566,
+        5
+      ],
+      [
+        -88.748222,
+        69.137566,
+        5
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      -1.232595164407831e-32,
+      -2.4651903288156624e-32,
+      1
+    ],
+    "front": [
+      -5.551115123125784e-17,
+      1,
+      2.465190328815663e-32
+    ],
+    "bottom": {
+      "node": "frame-part-04",
+      "mesh": "3.0.62",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-14",
+      "mesh": "13.0.236",
+      "triangle": 0
+    }
+  }
+}

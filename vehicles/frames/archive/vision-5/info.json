@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "vision-5",
+  "name": "Vision 5",
+  "tag": "5-inch 95° Wide X",
+  "status": "published",
+  "summary": "Vision 5 是 5 寸 95° 宽 X FPV 机架,轴距 235 mm,内部高度 23 mm,包含 17 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、设计师与开源资料，以及由当前工具链生成的交互式 3D 模型；许可与拆解验收保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "url": "https://makerworld.com.cn/zh/models/2695842-vision-5cun-chuan-yue-ji-fen-tou#profileId-3121619",
+    "author": "学摄影的瓜英俊",
+    "license": "待补充",
+    "authorUrl": "https://space.bilibili.com/20882688"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.512652463456771
+  },
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1,
+    "bodyForward": [
+      0.38302408,
+      -0.92373836,
+      0
+    ]
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 17,
+    "categories": {
+      "arm": 5,
+      "fixture": 3,
+      "plate": 3,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(95°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "235",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "分头行动",
+      "unit": ""
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "分头行动",
+      "unit": ""
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "23",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -125.501525,
+        -44.420502,
+        31.274978
+      ],
+      [
+        35.065396,
+        22.157328,
+        31.274978
+      ],
+      [
+        -25.940697,
+        169.286792,
+        31.274978
+      ],
+      [
+        -186.507618,
+        102.708961,
+        31.274978
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      -1.6558494061093195e-32,
+      1.9821198464481588e-32,
+      1
+    ],
+    "front": [
+      0.38302408119666065,
+      -0.9237383575577307,
+      2.465190328815662e-32
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.13",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-03",
+      "mesh": "2.0.4",
+      "triangle": 0
+    }
+  }
+}

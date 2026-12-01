@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "mark5",
+  "name": "Mark5",
+  "tag": "5-inch 105° Wide X",
+  "status": "published",
+  "summary": "Mark5 是 5 寸 105° 宽 X FPV 机架，轴距 225 mm，包含 17 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、交互式 3D 模型与同步直线拆解；设计师和开源资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": ""
+  },
+  "defaultView": {
+    "pitchDegrees": 0,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.532641120732734
+  },
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "thumbnail": "thumbnail.webp",
+    "overrides": "explode-overrides.json"
+  },
+  "structure": {
+    "partCount": 17,
+    "categories": {
+      "arm": 4,
+      "fixture": 3,
+      "plate": 3,
+      "standoff": 7
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(105°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 225,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 5,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "25\\27.5",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        90.421837,
+        55.376226,
+        234.798401
+      ],
+      [
+        268.421837,
+        55.376226,
+        234.798401
+      ],
+      [
+        90.421837,
+        55.376226,
+        97.172095
+      ],
+      [
+        268.421837,
+        55.376226,
+        97.172095
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      -1.4581995781779572e-7,
+      0,
+      0.9999999999999893
+    ],
+    "bottom": {
+      "node": "frame-part-03",
+      "mesh": "2.0.207",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-02",
+      "mesh": "1.0.74",
+      "triangle": 0
+    }
+  }
+}

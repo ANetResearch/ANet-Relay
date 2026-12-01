@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "25ng",
+  "name": "Arc25 V2",
+  "tag": "2.5-inch Wide X",
+  "status": "published",
+  "summary": "Arc25 V2 是 2.5 寸宽 X FPV 机架,轴距 112.5 mm,包含 9 个可拆分部件。",
+  "description": "老 Arc25 的重置版本；档案包含用户提供的 STEP 源文件、交互式 3D 模型与同步直线拆解。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "未开源",
+    "url": "",
+    "author": "Pixels_Studio",
+    "authorUrl": "https://space.bilibili.com/2026716512/",
+    "designerMessage": "老Arc25的重置版"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "pitchDegrees": 0,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 2.278937206569308
+  },
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 9,
+    "categories": {
+      "fixture": 0,
+      "camera-mount": 2,
+      "plate": 2,
+      "standoff": 5
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "112.5",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "2.5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "9",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "14",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "18",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        12.5261455,
+        8.020214,
+        -11.5397955
+      ],
+      [
+        -75.5172722191858,
+        8.020214,
+        58.493100897792004
+      ],
+      [
+        12.526145219185793,
+        8.020214,
+        58.493100897792004
+      ],
+      [
+        -75.5172725,
+        8.020214,
+        -11.5397955
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      0,
+      0,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.441",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-01",
+      "mesh": "0.0.230",
+      "triangle": 0
+    }
+  }
+}

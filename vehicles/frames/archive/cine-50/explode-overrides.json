@@ -1,0 +1,883 @@
+{
+  "schemaVersion": 1,
+  "parts": [
+    {
+      "node": "frame-part-01",
+      "explode": [
+        0,
+        0,
+        130
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#315f8c",
+      "note": {
+        "title": "狗座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "explode": [
+        0,
+        0,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#315f8c",
+      "material": "rubber",
+      "noteGroup": "frame-part-02",
+      "lineColor": "#ffffff",
+      "note": {
+        "title": "支撑件",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        0,
+        0,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#315f8c",
+      "material": "rubber",
+      "noteGroup": "frame-part-02",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        0,
+        0,
+        -40
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "explode": [
+        0,
+        0,
+        100
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": "#8f352f",
+      "noteGroup": "frame-part-05",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        0,
+        0,
+        100
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": "#8f352f",
+      "noteGroup": "frame-part-05",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        0,
+        0,
+        100
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        0,
+        -40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#315f8c",
+      "note": {
+        "title": "镜头座",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        -40,
+        40,
+        -80
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#8f352f",
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff",
+      "note": {
+        "title": "起落架",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        40,
+        40,
+        -80
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#8f352f",
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-11",
+      "explode": [
+        -40,
+        -40,
+        -80
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#8f352f",
+      "note": null,
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-12",
+      "explode": [
+        40,
+        -40,
+        -80
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "rubber",
+      "color": "#8f352f",
+      "noteGroup": "frame-part-09",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        40,
+        40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": null,
+      "note": {
+        "title": "保护圈",
+        "body": ""
+      },
+      "noteGroup": "frame-part-13",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        -40,
+        40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": null,
+      "noteGroup": "frame-part-13",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        40,
+        -40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": null,
+      "noteGroup": "frame-part-13",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        -40,
+        -40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "printed-plastic",
+      "color": null,
+      "noteGroup": "frame-part-13",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-34",
+      "explode": [
+        0,
+        -25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-31",
+      "explode": [
+        0,
+        -25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-29",
+      "explode": [
+        0,
+        40,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff",
+      "color": "#c6c9c9"
+    },
+    {
+      "node": "frame-part-35",
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-30",
+      "explode": [
+        0,
+        25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-33",
+      "explode": [
+        25,
+        -15,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-32",
+      "explode": [
+        -25,
+        -15,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-26",
+      "explode": [
+        -60,
+        -60,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff",
+      "color": "#c6c9c9"
+    },
+    {
+      "node": "frame-part-25",
+      "explode": [
+        -25,
+        -70,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-27",
+      "explode": [
+        -70,
+        -25,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-17",
+      "explode": [
+        25,
+        70,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "长度：24 mm\n外径：5 mm"
+      },
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-18",
+      "explode": [
+        -25,
+        70,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-19",
+      "explode": [
+        -60,
+        60,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-20",
+      "explode": [
+        60,
+        60,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-21",
+      "explode": [
+        70,
+        25,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-22",
+      "explode": [
+        70,
+        -25,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-23",
+      "explode": [
+        60,
+        -60,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-24",
+      "explode": [
+        25,
+        -70,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-28",
+      "explode": [
+        -70,
+        25,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-17",
+      "lineColor": "#ffffff"
+    }
+  ]
+}

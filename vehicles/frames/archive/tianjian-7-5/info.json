@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "tianjian-7-5",
+  "name": "天剑7.5寸",
+  "tag": "7.5-inch DC",
+  "status": "published",
+  "summary": "天剑7.5寸是 7.5 寸 DC 结构 FPV 机架，轴距 320 mm，包含 24 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、可核实参数、交互式 3D 模型与同步直线拆解；设计师和开源资料保持为“待补充”。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "待补充",
+    "url": ""
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 6.013495298217258
+  },
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 20,
+    "categories": {
+      "standoff": 8,
+      "fixture": 5,
+      "plate": 3,
+      "arm": 4
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "DC",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 320,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 7.5,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "18\\20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "14\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "21\\29",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -62.139835,
+        9.202893,
+        79.168925
+      ],
+      [
+        187.419924,
+        9.202893,
+        79.168925
+      ],
+      [
+        187.354325,
+        9.202893,
+        -119.724154
+      ],
+      [
+        -62.074237,
+        9.202893,
+        -119.724154
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      2.220446049250313e-16
+    ],
+    "front": [
+      0,
+      2.220446049250313e-16,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-14",
+      "mesh": "13.0.1",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-14",
+      "mesh": "13.0.199",
+      "triangle": 0
+    }
+  }
+}

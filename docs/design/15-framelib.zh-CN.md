@@ -10,12 +10,12 @@
 
 `backend/tools/framelib_collect.py`，只用标准库，两步：
 
-- `fetch`：读档案的目录，再逐个读机架的描述、零件清单和模型，写到 `vehicles/frames/.cache/`（不进 git）。
+- `fetch`：读档案的目录，再逐个读机架的描述、零件清单和模型，以及缩略图和实拍照片，写到 `vehicles/frames/archive/`（在 git 里）。
   一次一个请求，请求之间停 0.7 秒；已有的文件不重复下载。
-- `build`：从缓存生成 `backend/relay/framelib/catalog.json`、`vehicles/frames/CATALOG.md`，并把许可允许的模型复制到
+- `build`：从 `archive/` 生成 `backend/relay/framelib/catalog.json`、`vehicles/frames/CATALOG.md`，并把许可允许的模型复制到
   `backend/relay/framelib/models/<id>/`。`build --check` 在目录不是最新时以 1 退出。
 
-缓存里是网络上取来的文件：工具只解析 JSON 和 GLB，路径先校验（不接受 `..`、绝对路径），不执行其中任何内容。
+`archive/` 里是网络上取来的文件：工具只解析 JSON 和 GLB，路径先校验（不接受 `..`、绝对路径），不执行其中任何内容。
 
 `build` 做的事：
 
@@ -75,12 +75,12 @@ SDK：`library_frames(**filters)`、`library_frame(id)`、`set_frame(sim, librar
 
 ## 5. 许可与边界
 
-- 本仓库公开。进 git 的只有：全部机架的参数与实测值（事实数据，注明来源和原始地址），以及档案记为 CC0、CC BY 的
-  两个模型（署名见 `backend/relay/framelib/models/README.md`）。这两个许可是档案的记载，原始页面拦截自动访问，未能在
-  原站核实。
-- 档案对其余机架记的是“已开源但未说明许可”“禁止商用”“未开源”或“待补充”，其中有商业产品的机架。它们的模型
-  不复制；需要时用 `fetch` 取到本机，使用以设计师的条款为准。
-- 档案站自己的文字说明、缩略图、照片和拆解动画数据没有采集进仓库。
+- 档案对各机架记的授权状态不同：2 个是 CC0、CC BY，1 个禁止商用，17 个“已开源但未说明许可”，15 个“未开源”或
+  “待补充”，其中有商业产品的机架。CC0、CC BY 是档案的记载，原始页面拦截自动访问，未能在原站核实。
+- 全部 35 个机架的模型和档案原件（描述、零件清单、拆解数据、缩略图、照片）在 `vehicles/frames/archive/`：项目负责人
+  确认已取得授权（2026-12-01）。这些文件保留各自的条款，不适用 ANet Relay 的许可。
+- 随安装包分发的只有 CC0、CC BY 的两个模型（`backend/relay/framelib/models/`，附署名）；`archive/` 不打进安装包。
+  后端找模型的顺序：随包的、数据目录 `framelib/<id>/model.glb`、源码目录的 `archive/`。
 - Relay 不在运行时访问档案站。
 
 ## 6. 没有做的

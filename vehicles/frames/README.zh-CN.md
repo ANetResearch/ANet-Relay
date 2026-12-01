@@ -1,17 +1,17 @@
 # 机架库
 
 从 [Wren Frame Archive](https://www.wrenfpv.cn/)（一个 FPV 机架档案站）采集的 35 个机架：参数、零件、电机几何，
-以及许可允许的模型。清单见 [CATALOG.md](CATALOG.md)，设计说明见 `docs/design/15-framelib.zh-CN.md`。
+以及全部模型和档案原件。清单见 [CATALOG.md](CATALOG.md)，设计说明见 `docs/design/15-framelib.zh-CN.md`。
 
 ## 仓库里有什么
 
 | 位置 | 内容 |
 |---|---|
 | `backend/relay/framelib/catalog.json` | 全部 35 个机架的数据，随后端打包 |
-| `backend/relay/framelib/models/<id>/model.glb` | 许可允许再分发的模型（目前 2 个），附署名 |
+| `backend/relay/framelib/models/<id>/model.glb` | 随应用打包的模型（目前 2 个，许可为 CC0、CC BY），附署名 |
+| `vehicles/frames/archive/<id>/` | 档案原件，全部 35 个机架：`model.glb`（毫米，每个零件一个节点）、`info.json`、`parts.json`、拆解数据、缩略图、实拍照片 |
 | `vehicles/frames/CATALOG.md` | 给人看的清单表 |
-| `backend/tools/framelib_collect.py` | 采集工具：`fetch` 下载到本地缓存，`build` 生成上面三样 |
-| `vehicles/frames/.cache/` | 本地缓存（原始描述、零件清单、全部模型），不进 git |
+| `backend/tools/framelib_collect.py` | 采集工具：`fetch` 下载到 `archive/`，`build` 生成 `catalog.json`、`CATALOG.md` 和打包的模型 |
 
 每个机架的数据：
 
@@ -25,24 +25,28 @@
 
 ## 模型与许可
 
-档案里的机架授权状态不同，本仓库是公开的，所以只有明确允许再分发的模型进了 git：
+档案里各机架的授权状态不同（`CATALOG.md` 的“开源”“许可”两列，按档案的记载）：
 
-| 状态 | 数量 | 处理 |
-|---|---|---|
-| 已开源，许可允许再分发（CC0、CC BY） | 2 | 模型随仓库，署名见 `backend/relay/framelib/models/README.md`；许可按档案的记载，原始页面拦截自动访问，未在原站核实 |
-| 已开源，许可禁止商用（CC BY-NC-SA） | 1 | 只收参数 |
-| 已开源，未说明许可（多在 MakerWorld、网盘、GrabCAD） | 17 | 只收参数，附原始发布地址 |
-| 未开源（2），或档案未说明（13） | 15 | 只收参数 |
+| 状态 | 数量 |
+|---|---|
+| 已开源，CC0 或 CC BY（Pragma 5、Forty 9） | 2 |
+| 已开源，禁止商用（Basher 5，CC BY-NC-SA） | 1 |
+| 已开源，未说明许可（多在 MakerWorld、网盘、GrabCAD） | 17 |
+| 未开源（2），或档案未说明（13） | 15 |
 
-参数（尺寸、孔位）是事实数据，全部收录并注明来源。需要其余模型时在自己的机器上取：
+全部模型和档案原件都在 `vehicles/frames/archive/`：项目负责人确认已取得授权（2026-12-01）。它们保留各自设计师的
+条款，ANet Relay 的许可不适用于这些文件；对外使用某个机架的模型前，请看它的原始发布页。随应用安装包分发的只有
+许可明确允许的两个（`backend/relay/framelib/models/`）。
+
+从源码运行的 Relay 直接从 `archive/` 提供模型；安装版要用其余模型时，把 `model.glb` 放到 Relay 数据目录的
+`framelib/<id>/model.glb`。`GET /library/frames/<id>/model` 两种情况都能取到。
+
+重新采集：
 
 ```bash
-python backend/tools/framelib_collect.py fetch          # 下载到 vehicles/frames/.cache，逐个请求
-python backend/tools/framelib_collect.py build          # 重新生成 catalog.json 和 CATALOG.md
+python backend/tools/framelib_collect.py fetch          # 只下载 archive/ 里没有的文件，逐个请求
+python backend/tools/framelib_collect.py build          # 重新生成 catalog.json、CATALOG.md
 ```
-
-把某个机架的 `model.glb` 放到 Relay 数据目录的 `framelib/<id>/model.glb`，`GET /library/frames/<id>/model` 就能取到它。
-这些文件的使用以各自设计师的条款为准。
 
 ## 怎么用
 

@@ -1,0 +1,158 @@
+{
+  "id": "typhoon-chaser-5",
+  "name": "Typhoon Chaser 5",
+  "tag": "5.2-inch True X",
+  "status": "published",
+  "summary": "Typhoon Chaser 5 是 5.2 寸正 X FPV 机架，轴距 225.5 mm，包含 17 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、交互式 3D 模型、人工校准材质与同步直线拆解；未核实的工程信息继续标记为“待补充”。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "Pixels_Studio",
+    "authorUrl": "https://space.bilibili.com/2026716512?spm_id_from=333.337.search-card.all.click",
+    "url": "https://makerworld.com.cn/zh/models/1433432-typhoon-chaser-5cun-chuan-yue-ji-ji-jia"
+  },
+  "photos": [
+    {
+      "src": "预览1.jpg",
+      "alt": "Typhoon Chaser 5 户外手持完整装机",
+      "caption": "Typhoon Chaser 5 户外完整装机实拍"
+    },
+    {
+      "src": "预览2.jpg",
+      "alt": "Typhoon Chaser 5 室内手持完整装机",
+      "caption": "Typhoon Chaser 5 室内完整装机实拍"
+    }
+  ],
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "pitchDegrees": 0,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.33109229761982
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 17,
+    "categories": {
+      "arm": 4,
+      "plate": 3,
+      "camera-mount": 2,
+      "standoff": 8
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "正X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 225.5,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 5.2,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\20.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": 20,
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -20.352409,
+        43.340625,
+        1053.535688
+      ],
+      [
+        -179.804989,
+        43.340625,
+        894.083109
+      ],
+      [
+        -20.352409,
+        43.340625,
+        894.083109
+      ],
+      [
+        -179.804989,
+        43.340625,
+        1053.535688
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      3.469446951953615e-18,
+      0,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-02",
+      "mesh": "1.0.500",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-02",
+      "mesh": "1.0.490",
+      "triangle": 0
+    }
+  }
+}

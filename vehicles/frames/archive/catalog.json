@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "defaultAircraft": "mv5",
+  "aircraft": [
+    {
+      "id": "xingkong5zhengX",
+      "info": "xingkong5zhengX/info.json",
+      "status": "published"
+    },
+    {
+      "id": "xingkong5kuanX",
+      "info": "xingkong5kuanX/info.json",
+      "status": "published"
+    },
+    {
+      "id": "xingkong5dc",
+      "info": "xingkong5dc/info.json",
+      "status": "published"
+    },
+    {
+      "id": "bug-knight-2",
+      "info": "bug-knight-2/info.json",
+      "status": "published"
+    },
+    {
+      "id": "bug-knight-pro-3.5",
+      "info": "bug-knight-pro-3.5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "chaser3-lite",
+      "info": "chaser3-lite/info.json",
+      "status": "published"
+    },
+    {
+      "id": "huakaiwei-5",
+      "info": "huakaiwei-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "huakaiwei-x8",
+      "info": "huakaiwei-x8/info.json",
+      "status": "published"
+    },
+    {
+      "id": "mv5",
+      "info": "mv5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "forty-x8",
+      "info": "forty-x8/info.json",
+      "status": "published"
+    },
+    {
+      "id": "pokrion-v2-6",
+      "info": "pokrion-v2-6/info.json",
+      "status": "published"
+    },
+    {
+      "id": "osprey-7in",
+      "info": "osprey-7in/info.json",
+      "status": "published"
+    },
+    {
+      "id": "warhammer-10",
+      "info": "warhammer-10/info.json",
+      "status": "published"
+    },
+    {
+      "id": "typhoon-chaser-5",
+      "info": "typhoon-chaser-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "25ng",
+      "info": "25ng/info.json",
+      "status": "published"
+    },
+    {
+      "id": "fr7-hury-remake",
+      "info": "fr7-hury-remake/info.json",
+      "status": "published"
+    },
+    {
+      "id": "navi3rs-v3",
+      "info": "navi3rs-v3/info.json",
+      "status": "published"
+    },
+    {
+      "id": "chimera",
+      "info": "chimera/info.json",
+      "status": "published"
+    },
+    {
+      "id": "purist-pro-5-sx",
+      "info": "purist-pro-5-sx/info.json",
+      "status": "published"
+    },
+    {
+      "id": "qimingxing-chuhao",
+      "info": "qimingxing-chuhao/info.json",
+      "status": "published"
+    },
+    {
+      "id": "tianjian-7-5",
+      "info": "tianjian-7-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "mark4",
+      "info": "mark4/info.json",
+      "status": "published"
+    },
+    {
+      "id": "mark5",
+      "info": "mark5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "shamo-sun",
+      "info": "shamo-sun/info.json",
+      "status": "published"
+    },
+    {
+      "id": "yifei-nazgul5",
+      "info": "yifei-nazgul5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "heigou-5",
+      "info": "heigou-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "heiya-5",
+      "info": "heiya-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "dracoul-7-5",
+      "info": "dracoul-7-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "vision-5",
+      "info": "vision-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "prometheus-v37",
+      "info": "prometheus-v37/info.json",
+      "status": "published"
+    },
+    {
+      "id": "pragma-5",
+      "info": "pragma-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "basher-5",
+      "info": "basher-5/info.json",
+      "status": "published"
+    },
+    {
+      "id": "vk7-lr7",
+      "info": "vk7-lr7/info.json",
+      "status": "published"
+    },
+    {
+      "id": "mv5-v2",
+      "info": "mv5-v2/info.json",
+      "status": "published"
+    },
+    {
+      "id": "cine-50",
+      "info": "cine-50/info.json",
+      "status": "published"
+    }
+  ]
+}

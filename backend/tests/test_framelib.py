@@ -149,6 +149,13 @@ def test_collector_measures_the_volume_of_a_glb(tmp_path):
     ) and not collector().glb_volumes(ROOT / "LICENSE")
 
 
+def test_the_archive_holds_every_model():
+    for f in framelib.catalog()["frames"]:
+        glb = framelib.ARCHIVE / f["id"] / "model.glb"
+        assert glb.is_file() and glb.read_bytes()[:4] == b"glTF" and glb.stat().st_size == f["model"]["bytes"]
+        assert framelib.model_path(f["id"]) is not None
+
+
 def test_expand_and_search():
     assert framelib.expand(None) is None and framelib.expand({"preset": "small-250"}) == {
         "preset": "small-250"
@@ -166,7 +173,8 @@ def test_expand_and_search():
     assert all(f["source"]["status"] == "open" for f in framelib.search(open_only=True))
 
 
-def test_library_api_and_a_simulator_from_a_frame(tmp_path):
+def test_library_api_and_a_simulator_from_a_frame(tmp_path, monkeypatch):
+    monkeypatch.setattr(framelib, "ARCHIVE", tmp_path / "no-archive")  # as in a packaged Relay
     svc = FleetService(None, tmp_path, listen=False, history=History(None), operator_token="op-token")
     op = {"X-Relay-Operator": "op-token"}
     with TestClient(create_app(svc), base_url="http://127.0.0.1") as client:

@@ -1,0 +1,2973 @@
+{
+  "source": "source.step",
+  "model": "model.glb",
+  "generatedAt": "2026-07-26T08:20:41.453Z",
+  "partCount": 87,
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "frame-part-01",
+      "mesh": 0,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -12,
+          105.96,
+          8.5
+        ],
+        "size": [
+          13.5,
+          13.5,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 1",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-2",
+      "node": "frame-part-02",
+      "mesh": 1,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          12,
+          105.96,
+          8.5
+        ],
+        "size": [
+          13.5,
+          13.5,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 2",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-3",
+      "node": "frame-part-03",
+      "mesh": 2,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -53.72,
+          -7.87,
+          8.5
+        ],
+        "size": [
+          18.44,
+          18.44,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 3",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-4",
+      "node": "frame-part-04",
+      "mesh": 3,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -65.72,
+          12.91,
+          8.5
+        ],
+        "size": [
+          18.44,
+          18.44,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 4",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-5",
+      "node": "frame-part-05",
+      "mesh": 4,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          65.72,
+          12.91,
+          8.5
+        ],
+        "size": [
+          18.44,
+          18.44,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 5",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-6",
+      "node": "frame-part-06",
+      "mesh": 5,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          53.72,
+          -7.87,
+          8.5
+        ],
+        "size": [
+          18.44,
+          18.44,
+          13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 6",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-7",
+      "node": "frame-part-07",
+      "mesh": 6,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          0,
+          80.32,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "支撑柱 1",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-8",
+      "node": "frame-part-08",
+      "mesh": 7,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          23.48,
+          81.27,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        21.09,
+        0,
+        0
+      ],
+      "label": "支撑柱 2",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-9",
+      "node": "frame-part-09",
+      "mesh": 8,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -18.94,
+          90.18,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -15.62,
+        0,
+        0
+      ],
+      "label": "支撑柱 3",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-10",
+      "node": "frame-part-10",
+      "mesh": 9,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          18.94,
+          90.18,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        15.62,
+        0,
+        0
+      ],
+      "label": "支撑柱 4",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-11",
+      "node": "frame-part-11",
+      "mesh": 10,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -23.48,
+          81.27,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -21.09,
+        0,
+        0
+      ],
+      "label": "支撑柱 5",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-12",
+      "node": "frame-part-12",
+      "mesh": 11,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -80.32,
+          0,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -76,
+        0,
+        0
+      ],
+      "label": "支撑柱 6",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-13",
+      "node": "frame-part-13",
+      "mesh": 12,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          80.32,
+          0,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        76,
+        0,
+        0
+      ],
+      "label": "支撑柱 7",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-14",
+      "node": "frame-part-14",
+      "mesh": 13,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -81.27,
+          23.48,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -73.01,
+        0,
+        0
+      ],
+      "label": "支撑柱 8",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-15",
+      "node": "frame-part-15",
+      "mesh": 14,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -23.48,
+          -81.27,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -21.09,
+        0,
+        0
+      ],
+      "label": "支撑柱 9",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-16",
+      "node": "frame-part-16",
+      "mesh": 15,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          81.27,
+          -23.48,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        73.01,
+        0,
+        0
+      ],
+      "label": "支撑柱 10",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-17",
+      "node": "frame-part-17",
+      "mesh": 16,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -90.18,
+          -18.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -74.38,
+        0,
+        0
+      ],
+      "label": "支撑柱 11",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-18",
+      "node": "frame-part-18",
+      "mesh": 17,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          18.94,
+          -90.18,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        15.62,
+        0,
+        0
+      ],
+      "label": "支撑柱 12",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-19",
+      "node": "frame-part-19",
+      "mesh": 18,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          90.18,
+          18.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        74.38,
+        0,
+        0
+      ],
+      "label": "支撑柱 13",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-20",
+      "node": "frame-part-20",
+      "mesh": 19,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -90.18,
+          18.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -74.38,
+        0,
+        0
+      ],
+      "label": "支撑柱 14",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-21",
+      "node": "frame-part-21",
+      "mesh": 20,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -18.94,
+          -90.18,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -15.62,
+        0,
+        0
+      ],
+      "label": "支撑柱 15",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-22",
+      "node": "frame-part-22",
+      "mesh": 21,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          90.18,
+          -18.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        74.38,
+        0,
+        0
+      ],
+      "label": "支撑柱 16",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-23",
+      "node": "frame-part-23",
+      "mesh": 22,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          -81.27,
+          -23.48,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        -73.01,
+        0,
+        0
+      ],
+      "label": "支撑柱 17",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-24",
+      "node": "frame-part-24",
+      "mesh": 23,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          23.48,
+          -81.27,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        21.09,
+        0,
+        0
+      ],
+      "label": "支撑柱 18",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-25",
+      "node": "frame-part-25",
+      "mesh": 24,
+      "children": [],
+      "category": "standoff",
+      "bounds": {
+        "center": [
+          81.27,
+          23.48,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          18
+        ]
+      },
+      "explode": [
+        73.01,
+        0,
+        0
+      ],
+      "label": "支撑柱 19",
+      "description": "连接机架层板的支撑柱，拆解时先沿径向外移，为层板分层让位。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-26",
+      "node": "frame-part-26",
+      "mesh": 25,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -145.26,
+          155.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 7",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-27",
+      "node": "frame-part-27",
+      "mesh": 26,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -107.24,
+          124.87,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 8",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-28",
+      "node": "frame-part-28",
+      "mesh": 27,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -155.94,
+          145.26,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 9",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-29",
+      "node": "frame-part-29",
+      "mesh": 28,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -124.87,
+          107.24,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 10",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-30",
+      "node": "frame-part-30",
+      "mesh": 29,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -155.94,
+          -145.26,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 11",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-31",
+      "node": "frame-part-31",
+      "mesh": 30,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          145.26,
+          -155.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 12",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-32",
+      "node": "frame-part-32",
+      "mesh": 31,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          155.94,
+          145.26,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 13",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-33",
+      "node": "frame-part-33",
+      "mesh": 32,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -124.87,
+          -107.24,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 14",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-34",
+      "node": "frame-part-34",
+      "mesh": 33,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          107.24,
+          -124.87,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 15",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-35",
+      "node": "frame-part-35",
+      "mesh": 34,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          124.87,
+          107.24,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 16",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-36",
+      "node": "frame-part-36",
+      "mesh": 35,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -145.26,
+          -155.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 17",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-37",
+      "node": "frame-part-37",
+      "mesh": 36,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          155.94,
+          -145.26,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 18",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-38",
+      "node": "frame-part-38",
+      "mesh": 37,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          145.26,
+          155.94,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 19",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-39",
+      "node": "frame-part-39",
+      "mesh": 38,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -107.24,
+          -124.87,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 20",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-40",
+      "node": "frame-part-40",
+      "mesh": 39,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          124.87,
+          -107.24,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 21",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-41",
+      "node": "frame-part-41",
+      "mesh": 40,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          107.24,
+          124.87,
+          -6
+        ],
+        "size": [
+          5,
+          5,
+          8
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 22",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-42",
+      "node": "frame-part-42",
+      "mesh": 41,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -130.15,
+          130.15,
+          -0.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 23",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-43",
+      "node": "frame-part-43",
+      "mesh": 42,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -130.15,
+          -130.15,
+          -0.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 24",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-44",
+      "node": "frame-part-44",
+      "mesh": 43,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          130.15,
+          -130.15,
+          -0.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 25",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-45",
+      "node": "frame-part-45",
+      "mesh": 44,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          130.15,
+          130.15,
+          -0.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 26",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-46",
+      "node": "frame-part-46",
+      "mesh": 45,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -130.15,
+          130.15,
+          -11.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3.01
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 27",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-47",
+      "node": "frame-part-47",
+      "mesh": 46,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -130.15,
+          -130.15,
+          -11.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3.01
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 28",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-48",
+      "node": "frame-part-48",
+      "mesh": 47,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          130.15,
+          -130.15,
+          -11.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3.01
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 29",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-49",
+      "node": "frame-part-49",
+      "mesh": 48,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          130.15,
+          130.15,
+          -11.5
+        ],
+        "size": [
+          60.48,
+          60.48,
+          3.01
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 30",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-50",
+      "node": "frame-part-50",
+      "mesh": 49,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          -74.95,
+          113.09,
+          -6
+        ],
+        "size": [
+          149.89,
+          82.46,
+          24
+        ]
+      },
+      "explode": [
+        -27.951000000000004,
+        42.179500000000004,
+        0
+      ],
+      "label": "机臂 1",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-51",
+      "node": "frame-part-51",
+      "mesh": 50,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          -113.09,
+          -74.95,
+          -6
+        ],
+        "size": [
+          82.46,
+          149.89,
+          24
+        ]
+      },
+      "explode": [
+        -42.179500000000004,
+        -27.951000000000004,
+        0
+      ],
+      "label": "机臂 2",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-52",
+      "node": "frame-part-52",
+      "mesh": 51,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          74.95,
+          -113.09,
+          -6
+        ],
+        "size": [
+          149.89,
+          82.46,
+          24
+        ]
+      },
+      "explode": [
+        27.951000000000004,
+        -42.179500000000004,
+        0
+      ],
+      "label": "机臂 3",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-53",
+      "node": "frame-part-53",
+      "mesh": 52,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          113.09,
+          74.95,
+          -6
+        ],
+        "size": [
+          82.46,
+          149.89,
+          24
+        ]
+      },
+      "explode": [
+        42.179500000000004,
+        27.951000000000004,
+        0
+      ],
+      "label": "机臂 4",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-54",
+      "node": "frame-part-54",
+      "mesh": 53,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          -113.09,
+          74.95,
+          -6
+        ],
+        "size": [
+          82.46,
+          149.89,
+          24
+        ]
+      },
+      "explode": [
+        -42.179500000000004,
+        27.951000000000004,
+        0
+      ],
+      "label": "机臂 5",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-55",
+      "node": "frame-part-55",
+      "mesh": 54,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          -74.95,
+          -113.09,
+          -6
+        ],
+        "size": [
+          149.89,
+          82.46,
+          24
+        ]
+      },
+      "explode": [
+        -27.951000000000004,
+        -42.179500000000004,
+        0
+      ],
+      "label": "机臂 6",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-56",
+      "node": "frame-part-56",
+      "mesh": 55,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          113.09,
+          -74.95,
+          -6
+        ],
+        "size": [
+          82.46,
+          149.89,
+          24
+        ]
+      },
+      "explode": [
+        42.179500000000004,
+        -27.951000000000004,
+        0
+      ],
+      "label": "机臂 7",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-57",
+      "node": "frame-part-57",
+      "mesh": 56,
+      "children": [],
+      "category": "arm",
+      "bounds": {
+        "center": [
+          74.95,
+          113.09,
+          -6
+        ],
+        "size": [
+          149.89,
+          82.46,
+          24
+        ]
+      },
+      "explode": [
+        27.951000000000004,
+        42.179500000000004,
+        0
+      ],
+      "label": "机臂 8",
+      "description": "机架主受力机臂，拆解时沿自身外侧方向展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-58",
+      "node": "frame-part-58",
+      "mesh": 57,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -111.13,
+          -0.5,
+          -47
+        ],
+        "size": [
+          60.13,
+          41,
+          58
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 31",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-59",
+      "node": "frame-part-59",
+      "mesh": 58,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          0,
+          115,
+          -47
+        ],
+        "size": [
+          40,
+          64,
+          58
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 32",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-60",
+      "node": "frame-part-60",
+      "mesh": 59,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          111.13,
+          -0.5,
+          -47
+        ],
+        "size": [
+          60.13,
+          41,
+          58
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 33",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-61",
+      "node": "frame-part-61",
+      "mesh": 60,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          0,
+          -126.5,
+          -23.5
+        ],
+        "size": [
+          40,
+          57,
+          11
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 34",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-62",
+      "node": "frame-part-62",
+      "mesh": 61,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          0,
+          -131.75,
+          -4.5
+        ],
+        "size": [
+          48.1,
+          86.5,
+          21
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 35",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-63",
+      "node": "frame-part-63",
+      "mesh": 62,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          7.5,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          0.57,
+          5.05,
+          5.05
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 36",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-64",
+      "node": "frame-part-64",
+      "mesh": 63,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          9.45,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          5,
+          7,
+          8.04
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 37",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-65",
+      "node": "frame-part-65",
+      "mesh": 64,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          21.95,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          34,
+          7,
+          7
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 38",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-66",
+      "node": "frame-part-66",
+      "mesh": 65,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -21.95,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          34,
+          7,
+          7
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 39",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-67",
+      "node": "frame-part-67",
+      "mesh": 66,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -7.5,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          0.57,
+          5.05,
+          5.05
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 40",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-68",
+      "node": "frame-part-68",
+      "mesh": 67,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -9.45,
+          -6.35,
+          35.18
+        ],
+        "size": [
+          5,
+          7.66,
+          7.87
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 41",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-69",
+      "node": "frame-part-69",
+      "mesh": 68,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -41.9,
+          52.57,
+          47.87
+        ],
+        "size": [
+          0.57,
+          5.05,
+          5.05
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 42",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-70",
+      "node": "frame-part-70",
+      "mesh": 69,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -39.95,
+          52.57,
+          47.87
+        ],
+        "size": [
+          5,
+          7.66,
+          7.87
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 43",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-71",
+      "node": "frame-part-71",
+      "mesh": 70,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -0.55,
+          52.57,
+          47.87
+        ],
+        "size": [
+          84,
+          7,
+          7
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 44",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-72",
+      "node": "frame-part-72",
+      "mesh": 71,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0.05,
+          -43.56,
+          23.06
+        ],
+        "size": [
+          180,
+          98.46,
+          34.13
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "中板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-73",
+      "node": "frame-part-73",
+      "mesh": 72,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          49.78,
+          39.69
+        ],
+        "size": [
+          162.63,
+          122.03,
+          53.39
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "中板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-74",
+      "node": "frame-part-74",
+      "mesh": 73,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          34.21,
+          49.25
+        ],
+        "size": [
+          59.91,
+          103.32,
+          72.24
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "中板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-75",
+      "node": "frame-part-75",
+      "mesh": 74,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -20.95,
+          22.67,
+          32.43
+        ],
+        "size": [
+          2,
+          67.8,
+          38.87
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 45",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-76",
+      "node": "frame-part-76",
+      "mesh": 75,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          41.81,
+          68.77
+        ],
+        "size": [
+          71.91,
+          110,
+          56.5
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        72
+      ],
+      "label": "顶板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-77",
+      "node": "frame-part-77",
+      "mesh": 76,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          0,
+          107.17,
+          17.83
+        ],
+        "size": [
+          7,
+          10.78,
+          8.66
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 46",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-78",
+      "node": "frame-part-78",
+      "mesh": 77,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          20.95,
+          22.67,
+          32.43
+        ],
+        "size": [
+          2,
+          67.8,
+          38.87
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 47",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-79",
+      "node": "frame-part-79",
+      "mesh": 78,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          103,
+          0,
+          -4.5
+        ],
+        "size": [
+          20,
+          41,
+          21
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 48",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-80",
+      "node": "frame-part-80",
+      "mesh": 79,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          105.96,
+          0,
+          2.12
+        ],
+        "size": [
+          15.01,
+          23.13,
+          12.43
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 49",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-81",
+      "node": "frame-part-81",
+      "mesh": 80,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          115.94,
+          0,
+          -9.5
+        ],
+        "size": [
+          15.87,
+          30.22,
+          7
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 50",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-82",
+      "node": "frame-part-82",
+      "mesh": 81,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -103,
+          0,
+          -4.5
+        ],
+        "size": [
+          20,
+          41,
+          21
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 51",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-83",
+      "node": "frame-part-83",
+      "mesh": 82,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -105.96,
+          0,
+          2.12
+        ],
+        "size": [
+          15.01,
+          23.13,
+          12.43
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 52",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-84",
+      "node": "frame-part-84",
+      "mesh": 83,
+      "children": [],
+      "category": "fixture",
+      "bounds": {
+        "center": [
+          -115.94,
+          0,
+          -9.5
+        ],
+        "size": [
+          15.87,
+          30.22,
+          7
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        35
+      ],
+      "label": "镜头座 / 固定件 53",
+      "description": "机架固定件，拆解时向上展开以便观察。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-85",
+      "node": "frame-part-85",
+      "mesh": 84,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          9,
+          4.5
+        ],
+        "size": [
+          196,
+          214,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "中板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-86",
+      "node": "frame-part-86",
+      "mesh": 85,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          -4,
+          -16.5
+        ],
+        "size": [
+          226,
+          302,
+          3
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        -68
+      ],
+      "label": "底板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "id": "part-87",
+      "node": "frame-part-87",
+      "mesh": 86,
+      "children": [],
+      "category": "plate",
+      "bounds": {
+        "center": [
+          0,
+          49.04,
+          12
+        ],
+        "size": [
+          146.45,
+          128.84,
+          2
+        ]
+      },
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "label": "中板",
+      "description": "机架层板，拆解时沿垂直方向分层展开。",
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    }
+  ],
+  "schemaVersion": 2,
+  "motionPlan": {
+    "version": 3,
+    "profile": "synchronized-easing-v3",
+    "durationMs": 1500,
+    "easingPreset": "minimum-jerk"
+  }
+}

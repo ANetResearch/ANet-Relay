@@ -1,0 +1,158 @@
+{
+  "id": "mv5",
+  "name": "MV5",
+  "tag": "5-inch True X",
+  "status": "published",
+  "summary": "MV5 5 寸正X机架，轴距 234mm，支持 20-23mm 摄像头安装。",
+  "description": "基于完整 STEP 装配体展示机架结构，支持旋转观察与独立实体拆解。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": [
+      "金属3D打印"
+    ]
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "Atom",
+    "authorUrl": "https://www.douyin.com/user/MS4wLjABAAAAFwWEHFDYAQjir2UVJ77MYnxyn3wL6YEsOpzHopVA0vY?from_tab_name=main&is_search=0&list_name=follow&nt=0",
+    "url": "https://grabcad.com/atom-17/models",
+    "designerMessage": ""
+  },
+  "photos": [
+    {
+      "src": "photos/outdoor-build.webp",
+      "thumbnail": "photos/outdoor-build-thumb.webp",
+      "alt": "MV5 户外装机实拍",
+      "caption": "户外装机实拍",
+      "position": "50% 50%"
+    }
+  ],
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.668598137360602
+  },
+  "sourceAxes": {
+    "vertical": "z"
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 14,
+    "categories": {
+      "arm": 0,
+      "plate": 2,
+      "camera-mount": 0,
+      "hardware": 0,
+      "fixture": 12
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "正X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "234",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16\\19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20-23",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "25\\36",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -86.017228,
+        -86.017228,
+        7.557562
+      ],
+      [
+        86.017228,
+        -86.017228,
+        7.557562
+      ],
+      [
+        86.017228,
+        86.017228,
+        7.557562
+      ],
+      [
+        -86.017228,
+        86.017228,
+        7.557562
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-02",
+      "mesh": "1.0.290",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-01",
+      "mesh": "0.0.199",
+      "triangle": 0
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "bug-knight-pro-3.5",
+  "name": "虫骑士 Pro 3.5",
+  "tag": "3.5-inch 98° Wide X",
+  "status": "published",
+  "summary": "3.5 寸 98° 宽X机架，轴距 170 mm，内部高度 22 mm。",
+  "description": "支持完整装配状态预览与独立实体拆解，面向紧凑型 3.5 寸 FPV 装机方案。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "飞猩FPV",
+    "authorUrl": "https://space.bilibili.com/54109195/",
+    "url": "https://makerworld.com.cn/zh/models/2768156-chong-qi-shi-prokai-yuan-chuan-yue-ji-ji-jia-2-5cu#profileId-3218916"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 3.436027757870803
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 10,
+    "categories": {
+      "main-frame": 1,
+      "plate": 1,
+      "camera-mount": 2,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(98°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "170",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "3.5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "12",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "22",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "22",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -80.5177,
+        -54.346903,
+        2.00415
+      ],
+      [
+        44.4823,
+        -54.346903,
+        2.00415
+      ],
+      [
+        44.4823,
+        60.653097,
+        2.00415
+      ],
+      [
+        -80.5177,
+        60.653097,
+        2.00415
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.384",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-02",
+      "mesh": "1.0.163",
+      "triangle": 0
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "bug-knight-2",
+  "name": "虫骑士 2",
+  "tag": "2-inch 100° Wide X",
+  "status": "published",
+  "summary": "2 寸 100° 宽X微型机架，轴距 96.5 mm，内部高度 15 mm。",
+  "description": "支持完整装配状态预览与独立实体拆解，适用于轻量化 2 寸 FPV 装机方案。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "飞猩FPV",
+    "authorUrl": "https://space.bilibili.com/54109195/",
+    "url": "https://makerworld.com.cn/zh/models/1268630-kai-yuan-ji-jia-chong-qi-shi-chuan-yue-ji-tan-ban#profileId-1358112"
+  },
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 2.2
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 6,
+    "categories": {
+      "plate": 2,
+      "standoff": 4
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X(100°)",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "96.5",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "2",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "三孔6.6*6.6\\四孔9*9",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "15",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "z",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -37,
+        -31,
+        1.25
+      ],
+      [
+        37,
+        -31,
+        1.25
+      ],
+      [
+        37,
+        31,
+        1.25
+      ],
+      [
+        -37,
+        31,
+        1.25
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-02",
+      "mesh": "1.0.333",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-01",
+      "mesh": "0.0.203",
+      "triangle": 0
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-19",
+      "material": "rubber",
+      "explode": [
+        50,
+        5,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "镜头减震垫-右",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-07",
+      "material": "rubber",
+      "explode": [
+        -50,
+        5,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "镜头减震垫-左",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-18",
+      "explode": [
+        -30,
+        0,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": null,
+      "lineColor": "#c8cdd0",
+      "color": "#ff5900",
+      "note": {
+        "title": "镜头座-左",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "explode": [
+        30,
+        0,
+        30
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": null,
+      "lineColor": "#c8cdd0",
+      "color": "#ff5900",
+      "note": {
+        "title": "镜头座-右",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-01",
+      "explode": [
+        0,
+        30,
+        60
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "material": "carbon",
+      "note": {
+        "title": "镜头座顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "hidden": true
+    },
+    {
+      "node": "frame-part-02",
+      "explode": [
+        0,
+        -15,
+        60
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        45,
+        -50,
+        -11
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff",
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        45,
+        50,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-16",
+      "explode": [
+        -45,
+        50,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-09",
+      "explode": [
+        -45,
+        -50,
+        -10
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-06",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-08",
+      "lineColor": "#343a3d",
+      "noteGroup": "frame-part-03"
+    },
+    {
+      "node": "frame-part-03",
+      "noteGroup": "frame-part-03",
+      "lineColor": "#343a3d",
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*25mm"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "noteGroup": "frame-part-03",
+      "lineColor": "#343a3d"
+    },
+    {
+      "node": "frame-part-10",
+      "noteGroup": "frame-part-03",
+      "lineColor": "#343a3d"
+    },
+    {
+      "node": "frame-part-11",
+      "noteGroup": "frame-part-03",
+      "lineColor": "#343a3d"
+    },
+    {
+      "node": "frame-part-12",
+      "noteGroup": "frame-part-03",
+      "lineColor": "#343a3d"
+    },
+    {
+      "node": "frame-part-17",
+      "note": {
+        "title": "中板",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "note": {
+        "title": "底板",
+        "body": ""
+      }
+    }
+  ]
+}

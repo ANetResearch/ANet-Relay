@@ -1,0 +1,172 @@
+{
+  "id": "huakaiwei-x8",
+  "name": "华凯威 X8",
+  "tag": "X8 Frame",
+  "status": "published",
+  "summary": "华凯威 X8 机架，工程参数待补充。",
+  "description": "支持完整装配状态预览与独立实体拆解，当前处于拆解路径调试阶段。",
+  "construction": {
+    "primaryMaterial": "待补充",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "华凯威",
+    "authorUrl": "",
+    "url": "https://pan.baidu.com/s/123r9NrBOHMu0wBaNMS4TQQ?pwd=s9yi",
+    "accessCode": "s9yi",
+    "designerMessage": "此机架是借鉴翼飞X8pro，优化了安装结构和机架重量和减震结构，增加了双elrs安装位置。\n机臂采用角阀固定，彻底解决低频晃动，双elrs安装，摄像头和相机安装在同一块减震板上，摄像头和相机同时调节镜头角度，视场角高度重合。\n机架一阶共振为330HZ左右。\n电机2812 900kv,8寸3页4.5螺距，6s 5600ma电池。挂载相机续航可有10分钟，起飞油门50%左右。\n电机3115 1100KV 3.5螺距桨叶 8S电池 最为暴力，同时续航大幅度降低，载重和起飞油门全部提升，需要注意散热。电源接口需要从XT90更换as150.8AWG线。"
+  },
+  "photos": [
+    {
+      "src": "预览1.jpg",
+      "alt": "华凯威 X8 完整装机尾部视图",
+      "caption": "完整装机尾部与机臂布局实拍"
+    },
+    {
+      "src": "预览2.jpg",
+      "alt": "华凯威 X8 完整装机俯视图",
+      "caption": "完整装机俯视与八轴动力布局实拍"
+    },
+    {
+      "src": "预览3.jpg",
+      "alt": "华凯威 X8 前部相机安装视图",
+      "caption": "前部减震板、摄像头与相机安装实拍"
+    },
+    {
+      "src": "预览4.jpg",
+      "alt": "华凯威 X8 完整装机侧面视图",
+      "caption": "完整装机侧面结构实拍"
+    }
+  ],
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 7.654589904939016
+  },
+  "sourceAxes": {
+    "vertical": "z"
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 55,
+    "categories": {
+      "arm": 8,
+      "plate": 3,
+      "motor-mount": 0,
+      "camera-mount": 0,
+      "standoff": 8,
+      "hardware": 0,
+      "fixture": 36
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "X8",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "440",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "8",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "22",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        473.644449,
+        -111.877072,
+        128.127748
+      ],
+      [
+        131.175428,
+        -111.877072,
+        128.127748
+      ],
+      [
+        492.454752,
+        139.028094,
+        128.127748
+      ],
+      [
+        112.365126,
+        139.028094,
+        128.127748
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-51",
+      "mesh": "50.0.295",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-51",
+      "mesh": "50.0.296",
+      "triangle": 0
+    }
+  }
+}

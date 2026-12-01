@@ -1,6 +1,7 @@
 # Models shipped with the airframe library
 
-Only frames whose designer published the files under a licence that allows redistribution are here. The
+These are the models packaged into the installed application: only frames whose designer published the
+files under a licence that allows redistribution. The
 licences are as recorded by the [Wren Frame Archive](https://www.wrenfpv.cn/); check the original page
 before relying on them. Each model is the archive's GLB (millimetres, one node per part), converted by the
 archive from the designer's STEP files.
@@ -12,6 +13,5 @@ archive from the designer's STEP files.
 
 These files keep their own licences; the licence of ANet Relay does not apply to them.
 
-The other frames of `../catalog.json` are described but not copied: their designers stated no licence, a
-non-commercial one, or that the frame is not open source. `backend/tools/framelib_collect.py fetch` downloads
-them to a local cache for your own use; see `vehicles/frames/README.zh-CN.md`.
+The models of every frame of `../catalog.json` are in the repository under `vehicles/frames/archive/`, kept
+there on the project owner's authorisation and not packaged; see `vehicles/frames/README.zh-CN.md`.

@@ -1,0 +1,167 @@
+{
+  "id": "forty-x8",
+  "name": "Forty 9",
+  "tag": "9-inch X8/X4 · V2",
+  "status": "published",
+  "summary": "最大支持 9 寸桨叶的紧凑型 X8/X4 开源电影机机架，当前展示 V2 装配体。",
+  "description": "面向 Sony FX3 等紧凑型电影摄影机设计，采用 5*8mm 桁架机臂、3mm 电机安装板与六点相机减震结构；X8 配置支持最大 160*50mm 电池，并预留双 XT60 与单 XT90 安装位。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "JoeShu452",
+    "authorUrl": "https://www.thingiverse.com/JoeShu452/designs",
+    "url": "https://www.thingiverse.com/thing:6043095",
+    "githubUrl": "https://github.com/JoeShu0/Forty_OpenSource_Compact_x8_cinelifter",
+    "license": "CC BY"
+  },
+  "engineering": {
+    "variant": "V2",
+    "supportedConfigurations": [
+      "X8",
+      "X4",
+      "特殊 X4"
+    ],
+    "armSection": "5*8mm",
+    "motorPlateThickness": "3mm",
+    "batterySpace": "160*50mm",
+    "cameraIsolation": "300g 减震球*6",
+    "referenceMotors": "BrotherHobby 2812 900KV*8",
+    "flightController": "支持8路电机输出",
+    "esc": "四合一电调*2或八合一电调*1",
+    "connectors": "XT60*2\\XT90*1",
+    "fpvSystem": "DJI O3 Air Unit"
+  },
+  "sourceAxes": {
+    "vertical": "z"
+  },
+  "explodeScale": 0.55,
+  "defaultView": {
+    "pitchDegrees": 270,
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 7.259540550391893
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 87,
+    "categories": {
+      "arm": 8,
+      "plate": 2,
+      "standoff": 35,
+      "damper": 6,
+      "plastic": 16,
+      "other": 20
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "正X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "375",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "9",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\25\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "26",
+      "unit": "mm"
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -132.507081,
+        132.481362,
+        0.5
+      ],
+      [
+        -132.481362,
+        -132.507081,
+        0.5
+      ],
+      [
+        132.507081,
+        -132.481362,
+        0.5
+      ],
+      [
+        132.481362,
+        132.507081,
+        0.5
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "front": [
+      0,
+      1,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-86",
+      "mesh": "85.0.594",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-85",
+      "mesh": "84.0.281",
+      "triangle": 0
+    }
+  }
+}

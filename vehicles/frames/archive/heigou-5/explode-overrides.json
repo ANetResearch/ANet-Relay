@@ -1,0 +1,246 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-09",
+      "explode": [
+        -60,
+        35,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "explode": [
+        60,
+        35,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "explode": [
+        60,
+        -35,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "explode": [
+        -60,
+        -35,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": ""
+      }
+    },
+    {
+      "node": "frame-part-10",
+      "explode": [
+        -20,
+        15,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "explode": [
+        20,
+        15,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-12",
+      "explode": [
+        -20,
+        -35,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "explode": [
+        20,
+        -35,
+        25
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "explode": [
+        0,
+        0,
+        50
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": "厚度：2 mm"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "explode": [
+        -10,
+        -35,
+        40
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#b59a65"
+    },
+    {
+      "node": "frame-part-07",
+      "explode": [
+        10,
+        -35,
+        40
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "color": "#b59a65"
+    },
+    {
+      "node": "frame-part-01",
+      "note": {
+        "title": "底板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-02",
+      "note": {
+        "title": "中板",
+        "body": "厚度：2.5 mm"
+      }
+    },
+    {
+      "node": "frame-part-11",
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    },
+    {
+      "node": "frame-part-13",
+      "note": {
+        "title": "螺柱",
+        "body": "参数：M3*23mm"
+      }
+    }
+  ]
+}

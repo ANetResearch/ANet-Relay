@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "navi3rs-v3",
+  "name": "领航员3RS",
+  "tag": "3-inch Wide X",
+  "status": "published",
+  "summary": "领航员3RS 是 3 寸宽 X FPV 机架,轴距 135.5 mm,包含 20 个可拆分部件。",
+  "description": "超重远航定位的 3 寸宽 X FPV 机架；档案包含用户提供的 STEP 源文件、交互式 3D 模型与同步直线拆解。",
+  "construction": {
+    "processes": []
+  },
+  "openSource": {
+    "status": "未开源",
+    "url": "",
+    "author": "Pixels_Studio",
+    "authorUrl": "https://space.bilibili.com/2026716512/",
+    "designerMessage": "超重的远航机,3寸不太适合这个结构。比较粗糙"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 2.486412842724801
+  },
+  "sourceAxes": {
+    "vertical": "y"
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 20,
+    "categories": {
+      "arm": 1,
+      "fixture": 11,
+      "standoff": 2,
+      "camera-mount": 4,
+      "plate": 2
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "宽X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "135.5",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "3",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "9",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "20",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "异形结构",
+      "unit": ""
+    }
+  ],
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        52.277565499999994,
+        1.5,
+        -43.094299500000005
+      ],
+      [
+        -52.277565499999994,
+        1.5,
+        43.094299500000005
+      ],
+      [
+        -52.277565499999994,
+        1.5,
+        -43.094299500000005
+      ],
+      [
+        52.277565499999994,
+        1.5,
+        43.094299500000005
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      -9.992007221626409e-16,
+      0,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-10",
+      "mesh": "9.0.213",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-03",
+      "mesh": "2.0.57",
+      "triangle": 0
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "warhammer-10",
+  "name": "战锤",
+  "alternateName": "Warhammer",
+  "tag": "10-inch True X",
+  "status": "published",
+  "summary": "战锤 10 寸正X FPV 机架，轴距 470 mm，包含 25 个可拆分部件。",
+  "description": "档案包含用户提供的 STEP 源文件、交互式 3D 模型与部件拆解；未核实的工程信息继续标记为“待补充”。",
+  "construction": {
+    "primaryMaterial": "待补充",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "Paul",
+    "authorUrl": "https://space.bilibili.com/670578093?spm_id_from=333.788.upinfo.detail.click",
+    "url": "https://pan.baidu.com/s/1FOmJljVG3G-Wb-QqKsiedA?pwd=mbwr",
+    "accessCode": "mbwr"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 8.063721989925282
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 25,
+    "categories": {
+      "arm": 4,
+      "plate": 2,
+      "standoff": 2,
+      "fixture": 17
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "正X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": 470,
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": 10,
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "35.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "19",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": 20,
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": 22,
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        -166.170094,
+        3,
+        -166.170094
+      ],
+      [
+        166.170094,
+        3,
+        -166.170094
+      ],
+      [
+        166.170094,
+        3,
+        166.170094
+      ],
+      [
+        -166.170094,
+        3,
+        166.170094
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      -6.938893903907231e-18,
+      0,
+      -1
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.190",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-10",
+      "mesh": "9.0.7",
+      "triangle": 0
+    }
+  }
+}

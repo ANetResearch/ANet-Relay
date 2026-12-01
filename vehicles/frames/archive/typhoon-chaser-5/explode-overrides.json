@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 2,
+  "parts": [
+    {
+      "node": "frame-part-03",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "auto",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "中板",
+        "body": "厚度：3mm\n孔位：内M3压铆螺母，外M4压铆螺母"
+      }
+    },
+    {
+      "node": "frame-part-05",
+      "material": "metal",
+      "color": "#695486",
+      "explode": [
+        -20,
+        35,
+        -30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "镜头座-左",
+        "body": "厚度：3mm\n孔位：M3"
+      }
+    },
+    {
+      "node": "frame-part-04",
+      "material": "metal",
+      "color": "#695486",
+      "explode": [
+        20,
+        35,
+        -30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "镜头座-右",
+        "body": "厚度：3mm\n孔位：M3"
+      }
+    },
+    {
+      "node": "frame-part-08",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        50,
+        0,
+        -50
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-01"
+    },
+    {
+      "node": "frame-part-01",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        50,
+        0,
+        50
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "机臂",
+        "body": "厚度：6mm\n压铆孔位：M4\n"
+      },
+      "noteGroup": "frame-part-01"
+    },
+    {
+      "node": "frame-part-09",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        -50,
+        0,
+        50
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-01"
+    },
+    {
+      "node": "frame-part-07",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        -50,
+        0,
+        -50
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-01"
+    },
+    {
+      "node": "frame-part-12",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -30,
+        20,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-10"
+    },
+    {
+      "node": "frame-part-13",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        30,
+        20,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-10"
+    },
+    {
+      "node": "frame-part-11",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        30,
+        20,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-10"
+    },
+    {
+      "node": "frame-part-10",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -30,
+        20,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-10",
+      "note": {
+        "title": "螺柱1",
+        "body": "参数：M3*20mm"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        -10,
+        20,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-14",
+      "note": {
+        "title": "螺柱2",
+        "body": "参数：M3*29mm"
+      }
+    },
+    {
+      "node": "frame-part-15",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        10,
+        20,
+        30
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "noteGroup": "frame-part-14"
+    },
+    {
+      "node": "frame-part-17",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        60,
+        -40
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-10"
+    },
+    {
+      "node": "frame-part-16",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        -30,
+        -35
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": null,
+      "noteGroup": "frame-part-10"
+    },
+    {
+      "node": "frame-part-02",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        -25,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "底板",
+        "body": "厚度：3MM\n孔位：M2、M3、M4"
+      }
+    },
+    {
+      "node": "frame-part-06",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        50,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      },
+      "note": {
+        "title": "顶板",
+        "body": "厚度：3mm\n孔位：M3"
+      }
+    }
+  ]
+}

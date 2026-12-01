@@ -1,0 +1,238 @@
+{
+  "parts": [
+    {
+      "node": "frame-part-07",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        35,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-06",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        35,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-05",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        60,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-08",
+      "material": "metal",
+      "color": null,
+      "explode": [
+        0,
+        35,
+        70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-04",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        0,
+        -103
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-09",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        72,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-03",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        0,
+        177
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-02",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        -19,
+        0
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-10",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        2.92,
+        0,
+        91.95
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "route": {
+        "mode": "direct",
+        "guidePoints": [],
+        "batch": 0,
+        "source": "manual",
+        "timingOffset": 0,
+        "status": "validated"
+      }
+    },
+    {
+      "node": "frame-part-14",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        60,
+        -70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "noteGroup": "frame-part-11",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-01",
+      "material": "carbon",
+      "color": null,
+      "explode": [
+        0,
+        28,
+        -50
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": "frame-part-11",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        35,
+        -70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "noteGroup": "frame-part-11",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-13",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        35,
+        -70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "noteGroup": "frame-part-11",
+      "lineColor": "#ffffff"
+    },
+    {
+      "node": "frame-part-12",
+      "material": "printed-plastic",
+      "color": "#b63b32",
+      "explode": [
+        0,
+        35,
+        -70
+      ],
+      "explodeRotation": [
+        0,
+        0,
+        0
+      ],
+      "noteGroup": "frame-part-11",
+      "lineColor": "#ffffff"
+    }
+  ]
+}

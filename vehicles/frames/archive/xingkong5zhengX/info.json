@@ -1,0 +1,148 @@
+{
+  "id": "xingkong5zhengX",
+  "name": "行空 5 正X",
+  "tag": "5-inch True X",
+  "status": "published",
+  "summary": "行空 5 寸正X版本机架，保留完整装配细节与标准对称布局。",
+  "description": "支持完整装配状态预览与独立实体拆解，拆解路径按正X机架的对称结构配置。",
+  "construction": {
+    "primaryMaterial": "碳纤维",
+    "processes": []
+  },
+  "openSource": {
+    "status": "已开源",
+    "author": "行硿",
+    "authorUrl": "https://space.bilibili.com/1300744466/",
+    "url": "https://pan.baidu.com/s/10xRfmbxCn28AaPubij9LNA?pwd=m3rm",
+    "accessCode": "m3rm"
+  },
+  "defaultView": {
+    "yawDegrees": 354,
+    "cameraElevationDegrees": 25,
+    "cameraRollDegrees": 0,
+    "cameraDistance": 4.786508462328573
+  },
+  "assets": {
+    "model": "model.glb",
+    "parts": "parts.json",
+    "overrides": "explode-overrides.json",
+    "thumbnail": "thumbnail.webp"
+  },
+  "structure": {
+    "partCount": 23,
+    "categories": {
+      "arm": 4,
+      "plate": 3,
+      "camera-mount": 2,
+      "fixture": 2,
+      "rivet-nut": 6,
+      "standoff": 6
+    }
+  },
+  "parameters": [
+    {
+      "key": "structure",
+      "label": "结构",
+      "value": "正X",
+      "unit": ""
+    },
+    {
+      "key": "wheelbase",
+      "label": "轴距",
+      "value": "246",
+      "unit": "mm"
+    },
+    {
+      "key": "propSize",
+      "label": "桨寸",
+      "value": "5",
+      "unit": "寸"
+    },
+    {
+      "key": "stackMount",
+      "label": "飞塔孔位",
+      "value": "20\\30.5",
+      "unit": "mm"
+    },
+    {
+      "key": "vtxMount",
+      "label": "图传孔位",
+      "value": "20\\25.5",
+      "unit": "mm"
+    },
+    {
+      "key": "motorMount",
+      "label": "电机孔位",
+      "value": "16",
+      "unit": "mm"
+    },
+    {
+      "key": "cameraSize",
+      "label": "摄像头宽度",
+      "value": "23",
+      "unit": "mm"
+    },
+    {
+      "key": "internalHeight",
+      "label": "内部高度",
+      "value": "21.5",
+      "unit": "mm"
+    }
+  ],
+  "sourceAxes": {
+    "vertical": "y",
+    "verticalSign": 1
+  },
+  "rotationCenter": {
+    "motorCenters": [
+      [
+        5.886833,
+        -62.296079,
+        140.208276
+      ],
+      [
+        179.883279,
+        -62.296079,
+        -33.78817
+      ],
+      [
+        179.883279,
+        -62.296079,
+        140.208276
+      ],
+      [
+        5.886833,
+        -62.296079,
+        -33.78817
+      ]
+    ],
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "bodyOrientation": {
+    "version": 1,
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "front": [
+      -1,
+      0,
+      0
+    ],
+    "bottom": {
+      "node": "frame-part-01",
+      "mesh": "0.0.100",
+      "triangle": 0
+    },
+    "nose": {
+      "node": "frame-part-02",
+      "mesh": "1.0.3",
+      "triangle": 0
+    }
+  }
+}
