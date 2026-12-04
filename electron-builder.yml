@@ -30,6 +30,9 @@ extraResources:
   # scripts/after-pack.cjs signs their Mach-O executables on macOS.
   - from: build/autopilots
     to: autopilots
+  # Airframe models of the edition (15 §8), staged by scripts/dist.mjs: a few (light) or all of them (full).
+  - from: build/framelib
+    to: framelib
 # No auto-update feed: releases are downloaded from GitHub by hand.
 publish: null
 # macOS signing is done by this hook, not by electron-builder (identity stays null): Developer ID with the

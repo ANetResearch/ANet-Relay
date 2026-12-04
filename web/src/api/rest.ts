@@ -132,7 +132,7 @@ export interface LibraryFrame {
   measured: { carbon_weight_g?: number; arm_thickness_mm?: number[]; motor_span_mm?: number }
   designer: { name: string | null; url: string | null }
   source: { status: 'open' | 'closed' | 'unknown'; url: string | null; licence: string | null; page: string }
-  model: { available: boolean }
+  model: { available: boolean; origin: 'packaged' | 'downloaded' | null; bytes: number | null; up: [number, number, number] | null; front: [number, number, number] | null }
   sim_frame: { preset: string; mass_kg: number; wheelbase_m: number; prop_in: number; cells: number; capacity_mah: number } | null
 }
 
@@ -249,6 +249,10 @@ export const api = {
   setSimFrame: (id: string, frame: FrameBody) => op<SimFrame>('PUT', `/sims/${enc(id)}/frame`, frame),
   // 15 §3: the airframe library (read-only)
   libraryFrames: () => request<{ count: number; frames: LibraryFrame[] }>('GET', '/library/frames'),
+  // 15 §8: models are downloaded one at a time (checked against the catalogue) and can be removed again
+  libraryModelFetch: (id: string) => op<{ id: string; model: LibraryFrame['model'] }>('POST', `/library/frames/${enc(id)}/model/fetch`, {}),
+  libraryModelRemove: (id: string) => op<{ id: string; removed: boolean; model: LibraryFrame['model'] }>('DELETE', `/library/frames/${enc(id)}/model`),
+  libraryModelUrl: (id: string) => (env().apiBase ? `${env().apiBase}/library/frames/${enc(id)}/model` : null),
   // 11 §7: USB serial link and PX4 hardware in the loop
   serialPorts: () => request<SerialPorts>('GET', '/serial/ports'),
   connectSerial: (device: string, baud: SerialBaud = 'auto') => op<Ok>('POST', '/vehicles', { serial: { device, baud } }),

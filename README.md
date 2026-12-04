@@ -111,6 +111,8 @@ Three MCP servers cover flight, the gimbal pod and firmware twins (39 tools), de
 | Linux x64 | `ANet-Relay-<version>-linux-x64.AppImage` or `.tar.gz` |
 | Windows x64 | `ANet-Relay-<version>-win-x64.exe` (not code-signed yet) |
 
+Each file comes in two editions: the plain name is the light one (eight airframe models included, the others download one at a time inside the app), `ANet-Relay-<version>-full-…` carries all 35 airframe models. Everything else is the same.
+
 The app bundles its backend. Verify downloads with `SHA256SUMS.txt`.
 
 ## Documentation

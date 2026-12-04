@@ -35,11 +35,16 @@
 | 未开源（2），或档案未说明（13） | 15 |
 
 全部模型和档案原件都在 `vehicles/frames/archive/`：项目负责人确认已取得授权（2026-12-01）。它们保留各自设计师的
-条款，ANet Relay 的许可不适用于这些文件；对外使用某个机架的模型前，请看它的原始发布页。随应用安装包分发的只有
-许可明确允许的两个（`backend/relay/framelib/models/`）。
+条款，ANet Relay 的许可不适用于这些文件；对外使用某个机架的模型前，请看它的原始发布页。
 
-从源码运行的 Relay 直接从 `archive/` 提供模型；安装版要用其余模型时，把 `model.glb` 放到 Relay 数据目录的
-`framelib/<id>/model.glb`。`GET /library/frames/<id>/model` 两种情况都能取到。
+安装包有两种分发版（`docs/design/15-framelib.zh-CN.md` §7）：
+
+- **轻量版**自带 8 个模型（Pragma 5、Forty 9、Mark4、Mark5、奇美拉、虫骑士 2、CINE 50、战锤）。其余的在“机型”编辑器里选中机架后点“下载”，
+  每个 1 到 8 MB，下载后按目录里的 SHA-256 校验，存到 Relay 数据目录的 `framelib/<id>/model.glb`，可以再删除。
+- **全量版**（文件名带 `-full-`）自带全部 35 个模型，不需要联网。
+
+从源码运行的 Relay 直接从 `archive/` 提供模型。模型缺省从本仓库对应版本标签下载；环境变量 `RELAY_FRAMELIB_URL`
+可以指向别的镜像（目录结构为 `<id>/model.glb`）。
 
 重新采集：
 

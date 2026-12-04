@@ -45,7 +45,7 @@ from collections.abc import Callable, Iterator
 from typing import Any
 
 __all__ = ["DEFAULT_BASE", "RelayClient", "RelayError"]
-__version__ = "0.6.2"
+__version__ = "0.6.3"
 
 DEFAULT_BASE = os.environ.get("RELAY_API", "http://127.0.0.1:8765")
 API = "/api/v1"
@@ -1143,6 +1143,15 @@ class RelayClient:
         """One frame of the library in full: parts with sizes, motor positions (forward, left, up; mm),
         measured values, designer and where the files are published."""
         return self._get(f"/library/frames/{_q(frame_id)}")
+
+    def library_model_fetch(self, frame_id: str) -> dict:
+        """Download one frame's model into Relay's data directory (15 §8; checked against the catalogue's
+        SHA-256): ``{id, model: {available, origin, ...}}``. Answers at once when Relay already has it."""
+        return self._app("POST", f"/library/frames/{_q(frame_id)}/model/fetch", {})
+
+    def library_model_remove(self, frame_id: str) -> dict:
+        """Remove a downloaded model (packaged models stay): ``{id, removed, model}``."""
+        return self._app("DELETE", f"/library/frames/{_q(frame_id)}/model")
 
     def set_frame(
         self,

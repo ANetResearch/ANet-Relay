@@ -60,6 +60,11 @@ CATALOGUE: dict[str, tuple[int, str, str]] = {
     "session_required": (403, "This action needs an agent session.", "此操作需要智能体会话。"),
     "not_found": (404, "Nothing is available at this path.", "此路径下没有资源。"),
     "vehicle_not_found": (404, "There is no aircraft with id {vehicle}.", "没有 ID 为 {vehicle} 的飞机。"),
+    "model_unavailable": (
+        502,
+        "The model of {frame} could not be downloaded: {reason}.",
+        "{frame} 的模型下载失败：{reason}。",
+    ),
     "course_not_found": (404, "There is no course with id {course}.", "没有 ID 为 {course} 的航线。"),
     "record_not_found": (404, "There is no record session {record}.", "没有编号为 {record} 的记录。"),
     "alert_not_found": (404, "There is no active alert {alert}.", "没有编号为 {alert} 的告警。"),

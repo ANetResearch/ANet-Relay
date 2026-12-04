@@ -111,6 +111,8 @@ claude mcp add anet-relay-app -- python3 /path/to/ANet-Relay/mcp/anet_relay_app_
 | Linux x64 | `ANet-Relay-<version>-linux-x64.AppImage` 或 `.tar.gz` |
 | Windows x64 | `ANet-Relay-<version>-win-x64.exe`（暂未代码签名） |
 
+每个文件有两种分发版：不带后缀的是轻量版（自带 8 个机架模型，其余在应用内逐个下载）；`ANet-Relay-<version>-full-…` 是全量版，自带全部 35 个机架模型。其他内容相同。
+
 应用自带后端。请用 `SHA256SUMS.txt` 校验下载。
 
 ## 文档

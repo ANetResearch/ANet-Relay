@@ -5,7 +5,20 @@ All notable changes to ANet Relay are documented in this file. The format follow
 [Semantic Versioning](https://semver.org/). Each release section is published as the
 GitHub Release notes for its tag.
 
-## [Unreleased]
+## [0.6.3] - 2026-12-04
+
+The airframe library: 35 FPV frames with their parameters and models, usable
+as simulator frames. Every platform now comes in two editions.
+
+### Editions
+
+- **Light** (`ANet-Relay-0.6.3-<os>-<arch>`): carries eight airframe models
+  (Pragma 5, Forty 9, Mark4, Mark5, 奇美拉, 虫骑士 2, CINE 50, 战锤). The others are downloaded one at a time from the frame
+  editor, about 1 to 8 MB each, and checked against the catalogue's SHA-256.
+- **Full** (`ANet-Relay-0.6.3-full-<os>-<arch>`): carries all 35 models
+  (about 90 MB more) and needs no network for them.
+
+Both editions have the same catalogue and the same features.
 
 ### Added
 
@@ -23,8 +36,16 @@ GitHub Release notes for its tag.
   `library_frame()` in the SDK.
 - `backend/tools/framelib_collect.py` collects and rebuilds the library.
   The collected files of all 35 frames (model, parts list, photos) are in
-  `vehicles/frames/archive/`; the installer carries the two models whose
-  licence allows redistribution, with attribution.
+  `vehicles/frames/archive/`.
+- **Models one at a time.** The frame editor shows whether Relay has the
+  chosen frame's model (included, downloaded, not downloaded), downloads it
+  on request, shows it as a small 3D turntable and can remove a downloaded
+  model again. `POST /library/frames/{id}/model/fetch`,
+  `DELETE /library/frames/{id}/model` (operator, or a session with app
+  control); `model.origin` and `models: {available, downloaded}` in the
+  listing; `library_model_fetch()` and `library_model_remove()` in the SDK.
+  Models come from this repository at the release tag; `RELAY_FRAMELIB_URL`
+  points Relay at another mirror.
 
 ## [0.6.2] - 2026-11-25
 

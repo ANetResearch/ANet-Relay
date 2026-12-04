@@ -11,6 +11,7 @@ import { createCopilotWindow } from "./copilot/window.mjs";
 import { buildMenu, installEditContextMenu, MENU_ACTIONS } from "./menu.mjs";
 import {
   autopilotsDir,
+  framelibDir,
   backendLaunch,
   ensureDir,
   iconPath,
@@ -675,6 +676,7 @@ if (!app.requestSingleInstanceLock()) {
       portFile: portFilePath(),
       explicitPort: DEV ? process.env.RELAY_HTTP_PORT : undefined,
       autopilotsDir: autopilotsDir(),
+      framelibDir: framelibDir(),
     });
     backend.on("exit", onBackendExit);
 

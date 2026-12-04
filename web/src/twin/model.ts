@@ -518,3 +518,8 @@ export const vidPid = (p: Pick<SerialPort, 'vid' | 'pid'>) => (p.vid === null &&
 export function portTitle(p: SerialPort): string {
   return p.description && p.description !== 'n/a' ? p.description : (p.name ?? p.device)
 }
+
+/** "1.4 MB" for a model file; empty when the size is unknown. */
+export function modelSize(bytes: number | null | undefined): string {
+  return typeof bytes === 'number' && bytes > 0 ? `${(bytes / 1048576).toFixed(1)} MB` : ''
+}

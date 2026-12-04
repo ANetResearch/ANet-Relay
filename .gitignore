@@ -17,6 +17,7 @@ playwright-report/
 refs/
 var/
 build/autopilots/
+build/framelib/
 .DS_Store
 *.log
 electron/copilot/agent.bundle.mjs

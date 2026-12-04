@@ -22,11 +22,13 @@ import { Block, Kv, KvList } from '@/inspector/parts'
 import { usePoll } from '@/inspector/usePoll'
 import { resetSim } from './actions'
 import {
-  FRAME_FIELDS, FRAME_PRESETS, frameBlock, frameBody, frameErrors, frameForm, isPreset, libraryFacts, libraryForm, paramValue, PRESET_VALUES, resetBlock, sourceConnected, twinErrorView, twinRestarting,
+  FRAME_FIELDS, FRAME_PRESETS, frameBlock, frameBody, frameErrors, frameForm, isPreset, libraryFacts, libraryForm, modelSize, paramValue, PRESET_VALUES, resetBlock, sourceConnected, twinErrorView, twinRestarting,
   type FrameForm, type FramePreset, type FrameValues,
 } from './model'
 import { EngineBadge, OutputLines } from './parts'
 import { useTT } from './strings'
+
+const FramePreview = React.lazy(() => import('./FramePreview'))
 
 function Reason({ text, children }: { text: string | null; children: React.ReactElement }) {
   if (!text) return children
@@ -107,6 +109,28 @@ export function FrameEditor({ v, twin }: { v: Vehicle; twin: SimTwin | null }) {
     }
   }, [open, library.length])
   const chosen = library.find((f) => f.id === picked) ?? null
+  // 15 §8: the model of the chosen frame, downloaded on request
+  const [fetching, setFetching] = React.useState('')
+  const setModel = (id: string, model: LibraryFrame['model']) => setLibrary((all) => all.map((f) => (f.id === id ? { ...f, model } : f)))
+  const fetchModel = (f: LibraryFrame) => {
+    if (fetching) return
+    setFetching(f.id)
+    api
+      .libraryModelFetch(f.id)
+      .then((r) => {
+        setModel(f.id, r.model)
+        notify(t('frame.model.fetched', { frame: f.name }))
+      })
+      .catch(notifyError)
+      .finally(() => setFetching(''))
+  }
+  const removeModel = (f: LibraryFrame) => {
+    api
+      .libraryModelRemove(f.id)
+      .then((r) => setModel(f.id, r.model))
+      .catch(notifyError)
+  }
+  const modelUrl = chosen?.model.available ? api.libraryModelUrl(chosen.id) : null
   if (seen !== key) {
     setSeen(key)
     setForm(frameForm(cur.preset, cur))
@@ -179,6 +203,28 @@ export function FrameEditor({ v, twin }: { v: Vehicle; twin: SimTwin | null }) {
             {libraryFacts(chosen, { stack: t('frame.library.stack'), carbon: t('frame.library.carbon') })}
             {chosen.designer.name ? ` · ${chosen.designer.name}` : ''} · {t('frame.library.estimate')}
           </p>
+        ) : null}
+        {chosen ? (
+          <div className="flex h-7 items-center gap-2" data-frame-model={chosen.model.origin ?? 'missing'}>
+            <span className="min-w-0 flex-1 truncate text-[12px] text-[var(--g400)]">
+              {t('frame.model')} · {[modelSize(chosen.model.bytes), t(`frame.model.${chosen.model.origin ?? 'missing'}`)].filter(Boolean).join(' · ')}
+            </span>
+            {!chosen.model.available ? (
+              <Button variant="outline" size="xs" className="gap-1.5" disabled={Boolean(fetching)} onClick={() => fetchModel(chosen)} data-frame-model-fetch="">
+                {fetching === chosen.id ? <Spinner className="size-3" /> : <Icon icon="seq.export" className="size-3" />}
+                {t(fetching === chosen.id ? 'frame.model.fetching' : 'frame.model.fetch')}
+              </Button>
+            ) : chosen.model.origin === 'downloaded' ? (
+              <Button variant="ghost" size="xs" onClick={() => removeModel(chosen)} data-frame-model-remove="">
+                {t('frame.model.remove')}
+              </Button>
+            ) : null}
+          </div>
+        ) : null}
+        {chosen && modelUrl ? (
+          <React.Suspense fallback={<div className="h-[150px] w-full rounded-sm bg-muted" />}>
+            <FramePreview key={modelUrl} url={modelUrl} up={chosen.model.up} front={chosen.model.front} label={t('frame.model.preview', { frame: chosen.name })} />
+          </React.Suspense>
         ) : null}
         {FRAME_FIELDS.map((k) => (
           <div key={k} className="flex min-h-7 items-center gap-2" data-frame-field={k}>

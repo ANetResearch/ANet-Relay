@@ -79,21 +79,50 @@ SDK：`library_frames(**filters)`、`library_frame(id)`、`set_frame(sim, librar
   “待补充”，其中有商业产品的机架。CC0、CC BY 是档案的记载，原始页面拦截自动访问，未能在原站核实。
 - 全部 35 个机架的模型和档案原件（描述、零件清单、拆解数据、缩略图、照片）在 `vehicles/frames/archive/`：项目负责人
   确认已取得授权（2026-12-01）。这些文件保留各自的条款，不适用 ANet Relay 的许可。
-- 随安装包分发的只有 CC0、CC BY 的两个模型（`backend/relay/framelib/models/`，附署名）；`archive/` 不打进安装包。
-  后端找模型的顺序：随包的、数据目录 `framelib/<id>/model.glb`、源码目录的 `archive/`。
-- Relay 不在运行时访问档案站。
+- 安装包带哪些模型见 §8。后端找模型的顺序：后端自带的（`backend/relay/framelib/models/`，CC0、CC BY 的两个，附署名）、
+  安装包的 `resources/framelib/`、数据目录 `framelib/<id>/model.glb`、源码目录的 `archive/`。
+- Relay 不在运行时访问档案站；下载模型访问的是本仓库。
 
 ## 6. 没有做的
 
 - 舞台上按机架模型显示飞机：档案的模型只有机架，没有电机和桨，节点约定也和 Relay 的飞机模型不同（`12` §5.5）。
-- 机架浏览界面（列表、三维预览、拆解）。
+- 机架浏览界面（列表、拆解）；三维预览只在机型编辑器里有一个转台（§8）。
 - 按真实布局（宽 X、DC 的前后轮距）计算力臂：物理模型仍是对称的四旋翼 X。`motors_mm` 已经在数据里。
 - 从机架和选定的电机、电池估算整机重量。
 
 ## 7. 验收
+
+- 0.6.3 的分发版与模型下载见 §8 末尾。
 
 - `backend/tests/test_framelib.py`：目录完整、标注轴距与实测电机间距一致、只有许可允许的模型在仓库里；每个机架的
   `sim_frame` 都能通过物理模型校验且推重比在范围内；采集工具的数值解析、路径校验、电机几何和 GLB 体积（10 × 20 × 30 mm
   的盒子为 6 cm³）；筛选；接口，包括数据目录里的模型、按机架创建模拟机和改机型、未知 id。
 - `web/src/twin/twin.test.ts`：机架填表与下发的请求体、要点文本。
 - MCP、Copilot 的工具清单与数量测试。
+
+## 8. 两种分发版与模型下载（0.6.3）
+
+全部模型约 90 MB。0.6.3 起每个平台出两个包，功能和目录完全相同，只差自带的模型：
+
+| 分发版 | 文件名 | 自带模型 |
+|---|---|---|
+| 轻量版 | `ANet-Relay-<版本>-<系统>-<架构>.<扩展名>` | 8 个：后端里的 Pragma 5、Forty 9，加 `scripts/dist.mjs` 里 `LIGHT_MODELS` 列的 6 个（每个尺寸级别一个） |
+| 全量版 | `ANet-Relay-<版本>-full-<系统>-<架构>.<扩展名>` | `vehicles/frames/archive/` 的全部 35 个 |
+
+- 打包：`node scripts/dist.mjs <平台> --edition light|full` 把该分发版的模型放到 `build/framelib/<id>/model.glb`
+  （附 `edition.json`），`electron-builder.yml` 的 `extraResources` 带到 `resources/framelib/`。Electron 启动后端时
+  设 `RELAY_FRAMELIB_DIR`。发布流程在同一次构建里先打轻量版再打全量版，发布前检查两种都在。
+- 逐个下载：`POST /library/frames/{id}/model/fetch`（应用操作：操作员，或开了应用控制的会话）。地址是本仓库
+  `raw.githubusercontent.com/ANetResearch/ANet-Relay/v<版本>/vehicles/frames/archive/<id>/model.glb`，取不到时
+  再试 `main`；`RELAY_FRAMELIB_URL` 可换成别的镜像。文件大小和 SHA-256 必须与 `catalog.json` 的 `model.bytes`、
+  `model.sha256` 一致才落盘（先写 `.part` 再改名），否则 502 `model_unavailable`，不留文件。已有的模型不重复下载。
+- 删除：`DELETE /library/frames/{id}/model` 只删数据目录里下载的，随包的不动。
+- 列表里每个机架的 `model.origin` 为 `packaged`、`downloaded` 或 `null`；`models: {available, downloaded}` 是汇总。
+- 界面：机型编辑器选中机架后多一行“模型 · 1.4 MB · 已内置 / 已下载 / 未下载”，未下载时有“下载”，已下载的有
+  “删除”；有模型时下面显示一个 150 px 高的三维转台（`web/src/twin/FramePreview.tsx`，按档案的 up / front 摆正，
+  系统设置了减少动态效果时不转）。
+- 智能体：SDK 有 `library_model_fetch()`、`library_model_remove()`；MCP 和 Copilot 没有加工具（模型对它们没有用处）。
+
+验收：`backend/tests/test_framelib.py` 的 `test_models_download_one_at_a_time`（随包目录、下载并逐字节一致、无权限被拒、
+校验不符被拒且不留文件、上游 404、删除）和 `test_model_addresses_follow_the_version`；`electron/test/autopilots.test.mjs`
+的 `RELAY_FRAMELIB_DIR`；浏览器对真实后端：随包的 Mark4 显示转台，未下载的 VK7 点“下载”后从 GitHub 取到并显示，再删除。

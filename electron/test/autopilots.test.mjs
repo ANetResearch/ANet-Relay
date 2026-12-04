@@ -38,6 +38,9 @@ test("backend environment carries RELAY_AUTOPILOTS_DIR only when the shell knows
   const dev = backendEnv(base, { port: 8765, token: "t", dataDir: "/data", autopilotsDir: undefined });
   assert.equal(dev.RELAY_AUTOPILOTS_DIR, "/inherited");
   assert.equal("RELAY_AUTOPILOTS_DIR" in backendEnv({}, { port: 1, token: "t", dataDir: "/d" }), false);
+  // 15 §8: the airframe models of the edition
+  assert.equal(backendEnv({}, { port: 1, token: "t", dataDir: "/d", framelibDir: "/res/framelib" }).RELAY_FRAMELIB_DIR, "/res/framelib");
+  assert.equal("RELAY_FRAMELIB_DIR" in backendEnv({}, { port: 1, token: "t", dataDir: "/d" }), false);
 });
 
 /** A pack tarball <id>-linux-x64.tar.gz made with the system tar, as build-pack.py lays it out. */

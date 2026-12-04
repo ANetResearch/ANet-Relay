@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import functools
+import http.server
 import importlib.util
 import json
 import math
 import struct
+import threading
 from pathlib import Path
 
 import pytest
@@ -204,3 +207,69 @@ def test_library_api_and_a_simulator_from_a_frame(tmp_path, monkeypatch):
         assert abs(got["wheelbase_m"] - 0.0965) < 1e-6 and got["preset"] == "micro-120", got
         bad = client.post("/api/v1/sims", json={"count": 1, "frame": {"library": "nope"}}, headers=op)
         assert bad.status_code == 400 and "nope" in bad.text
+
+
+def test_models_download_one_at_a_time(tmp_path, monkeypatch):
+    """15 §8: a light package has a few models; the others are downloaded, checked and can be removed."""
+    archive = framelib.ARCHIVE
+    packaged = tmp_path / "resources" / "framelib"
+    (packaged / "mark5").mkdir(parents=True)
+    (packaged / "mark5" / "model.glb").write_bytes((archive / "mark5" / "model.glb").read_bytes())
+    wrong = tmp_path / "wrong"
+    (wrong / "chimera").mkdir(parents=True)
+    (wrong / "chimera" / "model.glb").write_bytes(b"glTF" + b"0" * 64)
+    servers = []
+    for folder in (archive, wrong):
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(folder))
+        handler.log_message = lambda *a, **k: None
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        servers.append(srv)
+    good, bad = (f"http://127.0.0.1:{s.server_address[1]}" for s in servers)
+    monkeypatch.setattr(framelib, "ARCHIVE", tmp_path / "no-archive")
+    monkeypatch.setenv("RELAY_FRAMELIB_DIR", str(packaged))
+    monkeypatch.setenv("RELAY_FRAMELIB_URL", good)
+    data = tmp_path / "data"
+    svc = FleetService(None, data, listen=False, history=History(None), operator_token="op-token")
+    op = {"X-Relay-Operator": "op-token"}
+    try:
+        with TestClient(create_app(svc), base_url="http://127.0.0.1") as client:
+            base = "/api/v1/library/frames"
+            listing = client.get(base).json()
+            origin = {f["id"]: f["model"]["origin"] for f in listing["frames"]}
+            assert origin["mark5"] == origin["pragma-5"] == "packaged" and origin["mark4"] is None
+            assert listing["models"] == {"available": 3, "downloaded": 0}
+            assert client.post(f"{base}/mark4/model/fetch").status_code in (401, 403)
+            got = client.post(f"{base}/mark4/model/fetch", headers=op)
+            assert got.status_code == 200 and got.json()["model"]["origin"] == "downloaded", got.text
+            glb = client.get(f"{base}/mark4/model").content
+            assert glb == (archive / "mark4" / "model.glb").read_bytes()
+            assert client.get(base).json()["models"] == {"available": 4, "downloaded": 1}
+            # a packaged model is not downloaded again, and is not removed
+            again = client.post(f"{base}/mark5/model/fetch", headers=op).json()
+            assert again["model"]["origin"] == "packaged"
+            assert client.delete(f"{base}/mark5/model", headers=op).json()["removed"] is False
+            # a file that does not match the catalogue is refused and nothing is kept
+            monkeypatch.setenv("RELAY_FRAMELIB_URL", bad)
+            refused = client.post(f"{base}/chimera/model/fetch", headers=op)
+            assert refused.status_code == 502 and refused.json()["error"]["code"] == "model_unavailable"
+            assert "checksum" in refused.text and not (data / "framelib" / "chimera").exists()
+            missing = client.post(f"{base}/mark4/model/fetch", headers=op)  # already here: no request
+            assert missing.status_code == 200
+            assert client.post(f"{base}/vk7-lr7/model/fetch", headers=op).status_code == 502  # 404 upstream
+            assert client.post(f"{base}/nope/model/fetch", headers=op).status_code == 404
+            gone = client.delete(f"{base}/mark4/model", headers=op).json()
+            assert gone["removed"] is True and gone["model"]["available"] is False
+            assert client.get(f"{base}/mark4/model").status_code == 404
+    finally:
+        for srv in servers:
+            srv.shutdown()
+
+
+def test_model_addresses_follow_the_version(monkeypatch):
+    monkeypatch.delenv("RELAY_FRAMELIB_URL", raising=False)
+    from relay.config import VERSION
+
+    urls = framelib.model_urls("mark4")
+    assert urls[0].endswith(f"/v{VERSION}/vehicles/frames/archive/mark4/model.glb") and "/main/" in urls[1]
+    assert all(len(f["model"]["sha256"]) == 64 for f in framelib.catalog()["frames"])

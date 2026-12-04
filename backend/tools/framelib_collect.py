@@ -20,6 +20,7 @@ The archive holds files from the network: this tool only parses them (JSON and G
 from __future__ import annotations
 
 import argparse
+import hashlib
 import itertools
 import json
 import math
@@ -448,6 +449,7 @@ def _frame(fid: str, cache: Path) -> dict[str, Any] | None:
             "redistributable": redistributable,
             "file": f"{fid}/model.glb" if redistributable and model.is_file() else None,
             "bytes": model.stat().st_size if model.is_file() else None,
+            "sha256": hashlib.sha256(model.read_bytes()).hexdigest() if model.is_file() else None,
             "units": "mm",
             "up": (info.get("bodyOrientation") or {}).get("up"),
             "front": (info.get("bodyOrientation") or {}).get("front"),

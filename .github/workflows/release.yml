@@ -1,5 +1,5 @@
 # Release (03 §13): a v* tag builds every platform and publishes a GitHub Release
-# with ANet-Relay-<ver>-<os>-<arch>.<ext> packages, SHA256SUMS.txt and the notes
+# with ANet-Relay-<ver>[-full]-<os>-<arch>.<ext> packages (light and full editions, 15 §8), SHA256SUMS.txt and the notes
 # from the matching CHANGELOG.md section. Run by hand (workflow_dispatch) it only builds the packages and keeps
 # them as workflow artifacts: a dry run for packaging and macOS signing changes.
 name: Release
@@ -152,8 +152,12 @@ jobs:
             echo "Autopilot packs: ${count}"
           fi
 
+      # 15 §8: two editions from the same build. Light carries a few airframe models, full carries all of them.
       - name: Package (electron-builder)
         run: node scripts/dist.mjs ${{ matrix.platform }} --prebuilt --arch ${{ matrix.arch }}
+
+      - name: Package the full edition
+        run: node scripts/dist.mjs ${{ matrix.platform }} --prebuilt --arch ${{ matrix.arch }} --edition full
 
       # 05 §3: the DMG layout can only be checked on macOS. Mount the image, list .background/ and .DS_Store, and
       # capture the Finder window when the runner allows screen capture. Informational: never fails the build.
@@ -242,7 +246,9 @@ jobs:
         run: |
           version="${GITHUB_REF_NAME#v}"
           for f in mac-arm64.zip mac-x64.zip linux-x64.tar.gz linux-x64.AppImage; do
-            test -f "dist/ANet-Relay-${version}-${f}" || { echo "missing ANet-Relay-${version}-${f}" >&2; exit 1; }
+            for edition in "" "full-"; do
+              test -f "dist/ANet-Relay-${version}-${edition}${f}" || { echo "missing ANet-Relay-${version}-${edition}${f}" >&2; exit 1; }
+            done
           done
           ls -l dist
 

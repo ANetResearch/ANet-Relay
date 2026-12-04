@@ -67,3 +67,8 @@ export function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
   return dir;
 }
+
+/** Airframe models of this edition (15 §8): resources/framelib when packaged; undefined in development. */
+export function framelibDir() {
+  return app.isPackaged ? path.join(process.resourcesPath, "framelib") : undefined;
+}

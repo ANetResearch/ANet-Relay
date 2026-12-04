@@ -27,7 +27,7 @@ export class Backend extends EventEmitter {
    * @param {string|undefined} opts.explicitPort  RELAY_HTTP_PORT from the environment
    * @param {string|undefined} opts.autopilotsDir RELAY_AUTOPILOTS_DIR (packaged runtime packs, 11 §3.2)
    */
-  constructor({ launch, token, dataDir, logPath, portFile, explicitPort, autopilotsDir }) {
+  constructor({ launch, token, dataDir, logPath, portFile, explicitPort, autopilotsDir, framelibDir }) {
     super();
     this.launch = launch;
     this.token = token;
@@ -36,6 +36,7 @@ export class Backend extends EventEmitter {
     this.portFile = portFile;
     this.explicitPort = explicitPort;
     this.autopilotsDir = autopilotsDir;
+    this.framelibDir = framelibDir;
     this.port = null;
     this.child = null;
     this.stopping = false;
@@ -85,6 +86,7 @@ export class Backend extends EventEmitter {
         token: this.token,
         dataDir: this.dataDir,
         autopilotsDir: this.autopilotsDir,
+        framelibDir: this.framelibDir,
       }),
       // stdin stays open as a lifeline: it reaches EOF when this process dies.
       stdio: ["pipe", "pipe", "pipe"],
@@ -180,13 +182,14 @@ export class Backend extends EventEmitter {
  * Environment of the backend process. RELAY_AUTOPILOTS_DIR is set only when the shell knows where the runtime
  * packs are (a packaged build); otherwise an inherited value or the backend's own fallback applies.
  */
-export function backendEnv(base, { port, token, dataDir, autopilotsDir }) {
+export function backendEnv(base, { port, token, dataDir, autopilotsDir, framelibDir }) {
   return {
     ...base,
     RELAY_HTTP_PORT: String(port),
     RELAY_OPERATOR_TOKEN: token,
     RELAY_DATA_DIR: dataDir,
     ...(autopilotsDir ? { RELAY_AUTOPILOTS_DIR: autopilotsDir } : {}),
+    ...(framelibDir ? { RELAY_FRAMELIB_DIR: framelibDir } : {}),
     PYTHONUNBUFFERED: "1",
     RELAY_LIFELINE: "stdin",
   };

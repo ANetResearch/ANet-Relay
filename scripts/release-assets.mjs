@@ -1,7 +1,7 @@
 // Release helpers for .github/workflows/release.yml (03 §13).
 //   node scripts/release-assets.mjs collect <outDir>
 //       Copy this machine's packages from release/ to <outDir> under the canonical names
-//       ANet-Relay-<ver>-<os>-<arch>.<ext> (os: mac|linux|win, arch: arm64|x64).
+//       ANet-Relay-<ver>[-full]-<os>-<arch>.<ext> (os: mac|linux|win, arch: arm64|x64; full: 15 §8).
 //   node scripts/release-assets.mjs checksums <dir>
 //       Write <dir>/SHA256SUMS.txt for every other file in <dir> (sha256sum format).
 //   node scripts/release-assets.mjs notes <version> <outFile>
@@ -22,13 +22,13 @@ function collect(outDir) {
   if (!fs.existsSync(src)) fail("release/ does not exist: run a dist script first.");
   fs.mkdirSync(outDir, { recursive: true });
   const prefix = `ANet-Relay-${pkg.version}-`;
-  const pattern = new RegExp(`^(${Object.keys(OS).join("|")})-(${Object.keys(ARCH).join("|")})\\.(${EXTENSIONS.join("|").replace(".", "\\.")})$`);
+  const pattern = new RegExp(`^(full-)?(${Object.keys(OS).join("|")})-(${Object.keys(ARCH).join("|")})\\.(${EXTENSIONS.join("|").replace(".", "\\.")})$`);
   let count = 0;
   for (const name of fs.readdirSync(src)) {
     if (!name.startsWith(prefix)) continue;
     const m = pattern.exec(name.slice(prefix.length));
     if (!m) continue;
-    const canonical = `${prefix}${OS[m[1]]}-${ARCH[m[2]]}.${m[3]}`;
+    const canonical = `${prefix}${m[1] ?? ""}${OS[m[2]]}-${ARCH[m[3]]}.${m[4]}`;
     fs.copyFileSync(path.join(src, name), path.join(outDir, canonical));
     log(`${name} -> ${canonical}`);
     count += 1;
